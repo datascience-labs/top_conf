@@ -1,3 +1,25 @@
+# 2027 BK21 · 정보과학회(KIISE) 학술대회 캘린더 & Top Conference 도구
+
+## 📅 2027 BK21 · KIISE 인터랙티브 웹 캘린더
+
+- **GitHub Pages 배포 주소:** https://datascience-labs.github.io/top_conf/
+- **주요 기능:**
+  - **2달 이내 마감 임박 대시보드:** 기준일로부터 60일 이내 투고 마감·초록 마감·리버털 일정 D-Day 카운트다운 및 10개 CS 분야별 필터
+  - **연간 월별 컨퍼런스 타임라인:** 2027년 1월~12월 전체 일정을 색상(`SUB`, `ABS`, `REB`, `NOTI`, `CONF`)으로 구분, 월 클릭 시 구글 캘린더 스타일 월간 뷰로 즉시 이동
+  - **구글 캘린더 스타일 월간 뷰:** 미니 캘린더, 다일(Multi-day) 가로 스팬 바, 일정 구분·BK21 IF(4/3/2/1)·연구 분야 체크박스 필터, `+ 일정 추가`, `.ics` 내보내기
+  - **연간 컨퍼런스 전체 리스트:** BK21 IF 및 한국정보과학회(KIISE) 최우수/우수/국내주요 학회 실시간 검색·필터·정렬 테이블
+
+### 웹 캘린더 로컬 실행 및 빌드
+```bash
+npm install
+npm run dev      # 로컬 개발 서버 실행
+npm run build    # 배포용 정적 번들 생성 (dist/)
+```
+
+> `main` 브랜치에 푸시하면 `.github/workflows/deploy.yml` GitHub Actions가 자동으로 `dist/`를 빌드하여 GitHub Pages에 배포합니다.
+
+---
+
 # Top Conference 자동 발굴 도구
 
 이 도구는 **top-conf.md**에 기록된 216개 우수학술대회의 2026년 공식 웹사이트 및 CFP(Call For Papers) 정보를 자동으로 검색하고 추출합니다.
