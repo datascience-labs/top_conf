@@ -1,0 +1,48 @@
+name: Monthly Auto-Update (Estimated Conferences Only)
+
+on:
+  schedule:
+    # Runs on the 1st of every month at 00:00 UTC (09:00 KST)
+    - cron: '0 0 1 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-estimated:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run estimated-only conference updater (confirmed venues locked)
+        run: python scripts/update_estimated_conferences.py
+
+      - name: Verify production build
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install and build verification
+        run: |
+          npm ci
+          npm run build
+
+      - name: Commit and push updated schedules
+        run: |
+          git config user.name "AI Conference Watch Bot"
+          git config user.email "bot@datasciencelabs.org"
+          git add src/data/conferences.json src/data/updateMeta.json
+          if git diff --cached --quiet; then
+            echo "No schedule changes detected."
+          else
+            git commit -m "chore(data): monthly update for estimated conference deadlines"
+            git push
+          fi

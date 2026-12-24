@@ -1,4 +1,11 @@
-import type { CalendarEvent, Conference, CustomUserEvent } from '../types/conference';
+import type {
+  CalendarEvent,
+  Conference,
+  CustomUserEvent,
+  EventType,
+  Locale,
+} from '../types/conference';
+import { TRACK_TYPE_META } from '../types/conference';
 
 export function parseISODate(iso: string): Date {
   const [y, m, d] = iso.split('-').map(Number);
@@ -53,7 +60,8 @@ export function formatRangeKo(start?: string, end?: string): string {
 
 export function projectConferenceEvents(
   conferences: Conference[],
-  customEvents: CustomUserEvent[]
+  customEvents: CustomUserEvent[],
+  locale: Locale = 'ko'
 ): CalendarEvent[] {
   const events: CalendarEvent[] = [];
 
@@ -66,14 +74,19 @@ export function projectConferenceEvents(
         id: `${conf.id}-abs`,
         conferenceId: conf.id,
         acronym: conf.acronym,
-        title: `${conf.acronym} 초록 마감`,
-        shortLabel: `[초록] ${conf.acronym}`,
+        title:
+          locale === 'ko'
+            ? `${conf.acronym} 초록 마감`
+            : `${conf.acronym} Abstract Deadline`,
+        shortLabel: `[ABS] ${conf.acronym}`,
         type: 'abstract',
         startDate: ms.abstract,
         endDate: ms.abstract,
         domain: conf.domain,
         bk21If: conf.bk21If,
         kiiseTier: conf.kiiseTier,
+        coreRank: conf.coreRank,
+        ccfRank: conf.ccfRank,
         isEstimated: isEst,
         location: conf.location,
         note: conf.cycleNote,
@@ -85,14 +98,19 @@ export function projectConferenceEvents(
         id: `${conf.id}-sub`,
         conferenceId: conf.id,
         acronym: conf.acronym,
-        title: `${conf.acronym} 논문 투고 마감`,
-        shortLabel: `[마감] ${conf.acronym}`,
+        title:
+          locale === 'ko'
+            ? `${conf.acronym} 논문 투고 마감`
+            : `${conf.acronym} Submission Deadline`,
+        shortLabel: `[SUB] ${conf.acronym}`,
         type: 'submission',
         startDate: ms.submission,
         endDate: ms.submission,
         domain: conf.domain,
         bk21If: conf.bk21If,
         kiiseTier: conf.kiiseTier,
+        coreRank: conf.coreRank,
+        ccfRank: conf.ccfRank,
         isEstimated: isEst,
         location: conf.location,
         note: conf.cycleNote,
@@ -104,14 +122,19 @@ export function projectConferenceEvents(
         id: `${conf.id}-reb`,
         conferenceId: conf.id,
         acronym: conf.acronym,
-        title: `${conf.acronym} 리버털 기간`,
-        shortLabel: `[리버털] ${conf.acronym}`,
+        title:
+          locale === 'ko'
+            ? `${conf.acronym} 리버털 기간`
+            : `${conf.acronym} Rebuttal Period`,
+        shortLabel: `[REB] ${conf.acronym}`,
         type: 'rebuttal',
         startDate: ms.rebuttalStart,
         endDate: ms.rebuttalEnd || ms.rebuttalStart,
         domain: conf.domain,
         bk21If: conf.bk21If,
         kiiseTier: conf.kiiseTier,
+        coreRank: conf.coreRank,
+        ccfRank: conf.ccfRank,
         isEstimated: isEst,
         location: conf.location,
         note: conf.cycleNote,
@@ -123,14 +146,19 @@ export function projectConferenceEvents(
         id: `${conf.id}-noti`,
         conferenceId: conf.id,
         acronym: conf.acronym,
-        title: `${conf.acronym} 합격 통보`,
-        shortLabel: `[발표] ${conf.acronym}`,
+        title:
+          locale === 'ko'
+            ? `${conf.acronym} 합격 통보`
+            : `${conf.acronym} Author Notification`,
+        shortLabel: `[NOTI] ${conf.acronym}`,
         type: 'notification',
         startDate: ms.notification,
         endDate: ms.notification,
         domain: conf.domain,
         bk21If: conf.bk21If,
         kiiseTier: conf.kiiseTier,
+        coreRank: conf.coreRank,
+        ccfRank: conf.ccfRank,
         isEstimated: isEst,
         location: conf.location,
         note: conf.cycleNote,
@@ -142,7 +170,10 @@ export function projectConferenceEvents(
         id: `${conf.id}-conf`,
         conferenceId: conf.id,
         acronym: conf.acronym,
-        title: `${conf.acronym} 학회 행사 (${conf.location})`,
+        title:
+          locale === 'ko'
+            ? `${conf.acronym} 학회 행사 (${conf.location})`
+            : `${conf.acronym} Conference (${conf.location})`,
         shortLabel: `${conf.acronym} · ${conf.location.split(',')[0]}`,
         type: 'conference',
         startDate: ms.conferenceStart,
@@ -150,10 +181,39 @@ export function projectConferenceEvents(
         domain: conf.domain,
         bk21If: conf.bk21If,
         kiiseTier: conf.kiiseTier,
+        coreRank: conf.coreRank,
+        ccfRank: conf.ccfRank,
         isEstimated: isEst,
         location: conf.location,
         note: conf.cycleNote,
       });
+    }
+
+    if (conf.extraTracks && conf.extraTracks.length > 0) {
+      for (const tr of conf.extraTracks) {
+        const trackMeta = TRACK_TYPE_META[tr.type];
+        const trackTag = locale === 'ko' ? trackMeta.labelKo : trackMeta.labelEn;
+        const trackName = locale === 'ko' ? tr.nameKo : tr.nameEn;
+        events.push({
+          id: `${conf.id}-trk-${tr.id}`,
+          conferenceId: conf.id,
+          acronym: `${conf.acronym} (${trackTag})`,
+          title: `${conf.acronym} · ${trackName}`,
+          shortLabel: `[${trackTag}] ${conf.acronym}`,
+          type: 'track',
+          trackType: tr.type,
+          startDate: tr.deadline,
+          endDate: tr.deadline,
+          domain: conf.domain,
+          bk21If: conf.bk21If,
+          kiiseTier: conf.kiiseTier,
+          coreRank: conf.coreRank,
+          ccfRank: conf.ccfRank,
+          isEstimated: isEst,
+          location: conf.location,
+          note: trackName,
+        });
+      }
     }
   }
 
@@ -187,9 +247,8 @@ export interface MonthWeekGrid {
 }
 
 export function buildMonthGrid(year: number, monthIndex: number): MonthWeekGrid {
-  // monthIndex: 0-11
   const firstDayOfMonth = new Date(year, monthIndex, 1);
-  const startDow = firstDayOfMonth.getDay(); // 0 = SUN
+  const startDow = firstDayOfMonth.getDay();
   const startDate = new Date(year, monthIndex, 1 - startDow);
 
   const lastDayOfMonth = new Date(year, monthIndex + 1, 0);
@@ -219,19 +278,14 @@ export function buildMonthGrid(year: number, monthIndex: number): MonthWeekGrid 
 
 export interface PositionedWeekEvent {
   event: CalendarEvent;
-  startCol: number; // 0..6
-  span: number; // 1..7
-  lane: number; // 0, 1, 2...
+  startCol: number;
+  span: number;
+  lane: number;
   isStart: boolean;
   isEnd: boolean;
   isMultiDay: boolean;
 }
 
-/**
- * Google Calendar-style week layout algorithm:
- * Places multi-day spanning bars (and single-day deadline pills) into non-overlapping horizontal lanes
- * across the 7 columns of a week row, sorting longer spans & conferences/submissions cleanly first.
- */
 export function layoutWeekEvents(
   weekStartIso: string,
   weekEndIso: string,
@@ -241,13 +295,14 @@ export function layoutWeekEvents(
     (ev) => ev.startDate <= weekEndIso && ev.endDate >= weekStartIso
   );
 
-  const typePriority: Record<string, number> = {
+  const typePriority: Record<EventType, number> = {
     conference: 0,
     rebuttal: 1,
     custom: 2,
     submission: 3,
-    abstract: 4,
-    notification: 5,
+    track: 4,
+    abstract: 5,
+    notification: 6,
   };
 
   overlapping.sort((a, b) => {
@@ -255,7 +310,7 @@ export function layoutWeekEvents(
     const bSpan = diffDays(b.startDate, b.endDate);
     const aMulti = aSpan > 0 ? 1 : 0;
     const bMulti = bSpan > 0 ? 1 : 0;
-    if (aMulti !== bMulti) return bMulti - aMulti; // Multi-day bars on top like Google Calendar
+    if (aMulti !== bMulti) return bMulti - aMulti;
     if (a.startDate !== b.startDate) return a.startDate.localeCompare(b.startDate);
     if (bSpan !== aSpan) return bSpan - aSpan;
     return (typePriority[a.type] ?? 9) - (typePriority[b.type] ?? 9);
@@ -306,30 +361,35 @@ export function layoutWeekEvents(
   return placed;
 }
 
-export function generateICS(events: CalendarEvent[], calendarName = '2027 BK21 Academic Conference Calendar'): string {
+export function generateICS(
+  events: CalendarEvent[],
+  calendarName = 'AI Conference Watch 2027'
+): string {
   const formatIcsDate = (iso: string) => iso.replace(/-/g, '');
   const lines = [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',
-    'PRODID:-//BK21-2027-Conf-Calendar//KO',
+    'PRODID:-//AI-Conference-Watch//DongA-DSL//EN',
     `X-WR-CALNAME:${calendarName}`,
     'CALSCALE:GREGORIAN',
   ];
 
   for (const ev of events) {
     const dtStart = formatIcsDate(ev.startDate);
-    const dtEnd = formatIcsDate(addDays(ev.endDate, 1)); // ICS all-day DTEND is exclusive
+    const dtEnd = formatIcsDate(addDays(ev.endDate, 1));
     const descParts = [
       `Domain: ${ev.domain}`,
       ev.bk21If ? `BK21 IF: ${ev.bk21If}` : '',
+      ev.coreRank && ev.coreRank !== 'N/A' ? `CORE: ${ev.coreRank}` : '',
+      ev.ccfRank && ev.ccfRank !== 'N/A' ? `CCF: ${ev.ccfRank}` : '',
       ev.kiiseTier ? `KIISE: ${ev.kiiseTier}` : '',
-      ev.isEstimated ? 'Status: Estimated based on 2026 schedule' : 'Status: Confirmed 2027 schedule',
+      ev.isEstimated ? 'Status: Estimated (based on 2026)' : 'Status: Confirmed 2027',
       ev.note ? `Note: ${ev.note}` : '',
     ].filter(Boolean);
 
     lines.push(
       'BEGIN:VEVENT',
-      `UID:${ev.id}@bk21-2027-calendar`,
+      `UID:${ev.id}@ai-conference-watch.datasciencelabs.org`,
       `DTSTART;VALUE=DATE:${dtStart}`,
       `DTEND;VALUE=DATE:${dtEnd}`,
       `SUMMARY:${ev.title.replace(/,/g, '\\,')}`,

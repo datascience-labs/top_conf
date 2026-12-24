@@ -6,14 +6,18 @@ import {
   Clock,
   Download,
   ExternalLink,
+  Layers,
   MapPin,
   Star,
   X,
 } from 'lucide-react';
+import { formatKiiseTier, UI_TEXT } from '../i18n/translations';
 import {
   DOMAIN_MAP,
   EVENT_TYPE_META,
+  TRACK_TYPE_META,
   type Conference,
+  type Locale,
 } from '../types/conference';
 import {
   diffDays,
@@ -24,6 +28,7 @@ import {
 } from '../utils/calendarUtils';
 
 interface ConferenceDetailModalProps {
+  locale: Locale;
   conference: Conference | null;
   referenceDate: string;
   isStarred: boolean;
@@ -33,6 +38,7 @@ interface ConferenceDetailModalProps {
 }
 
 export const ConferenceDetailModal: React.FC<ConferenceDetailModalProps> = ({
+  locale,
   conference,
   referenceDate,
   isStarred,
@@ -42,6 +48,7 @@ export const ConferenceDetailModal: React.FC<ConferenceDetailModalProps> = ({
 }) => {
   if (!conference) return null;
 
+  const t = UI_TEXT[locale];
   const domainMeta = DOMAIN_MAP[conference.domain];
   const ms = conference.milestones;
 
@@ -53,7 +60,7 @@ export const ConferenceDetailModal: React.FC<ConferenceDetailModalProps> = ({
   };
 
   const handleDownloadSingleICS = () => {
-    const events = projectConferenceEvents([conference], []);
+    const events = projectConferenceEvents([conference], [], locale);
     downloadICS(events, `${conference.id}.ics`, `${conference.acronym} Schedule`);
   };
 
@@ -68,44 +75,44 @@ export const ConferenceDetailModal: React.FC<ConferenceDetailModalProps> = ({
     {
       key: 'abs',
       type: 'abstract',
-      label: '초록 등록 마감 (Abstract)',
-      dateText: ms.abstract ? formatFullKoDate(ms.abstract) : '별도 없음 / 미공고',
+      label: locale === 'ko' ? '초록 등록 마감 (Abstract)' : 'Abstract Deadline',
+      dateText: ms.abstract ? formatFullKoDate(ms.abstract) : '-',
       iso: ms.abstract,
       dday: ms.abstract ? diffDays(referenceDate, ms.abstract) : null,
     },
     {
       key: 'sub',
       type: 'submission',
-      label: '논문 제출 마감 (Submission)',
-      dateText: ms.submission ? formatFullKoDate(ms.submission) : '롤링 / 미공고',
+      label: locale === 'ko' ? '논문 제출 마감 (Submission)' : 'Full Paper Submission',
+      dateText: ms.submission ? formatFullKoDate(ms.submission) : '-',
       iso: ms.submission,
       dday: ms.submission ? diffDays(referenceDate, ms.submission) : null,
     },
     {
       key: 'reb',
       type: 'rebuttal',
-      label: '리버털 기간 (Rebuttal)',
-      dateText: ms.rebuttalStart
-        ? formatRangeKo(ms.rebuttalStart, ms.rebuttalEnd)
-        : '해당 없음 / 미공고',
+      label: locale === 'ko' ? '리버털 기간 (Rebuttal)' : 'Rebuttal Period',
+      dateText: ms.rebuttalStart ? formatRangeKo(ms.rebuttalStart, ms.rebuttalEnd) : '-',
       iso: ms.rebuttalStart,
       dday: ms.rebuttalStart ? diffDays(referenceDate, ms.rebuttalStart) : null,
     },
     {
       key: 'noti',
       type: 'notification',
-      label: '합격 통보 (Notification)',
-      dateText: ms.notification ? formatFullKoDate(ms.notification) : '미공고',
+      label: locale === 'ko' ? '합격 통보 (Notification)' : 'Author Notification',
+      dateText: ms.notification ? formatFullKoDate(ms.notification) : '-',
       iso: ms.notification,
       dday: ms.notification ? diffDays(referenceDate, ms.notification) : null,
     },
     {
       key: 'conf',
       type: 'conference',
-      label: '학회 본 행사 (Conference)',
+      label: locale === 'ko' ? '학회 본 행사 (Conference)' : 'Conference Dates',
       dateText: ms.conferenceStart
         ? formatRangeKo(ms.conferenceStart, ms.conferenceEnd)
-        : '2028년 개최 예정',
+        : locale === 'ko'
+        ? '2028년 개최 예정'
+        : 'Scheduled for 2028',
       iso: ms.conferenceStart,
       dday: ms.conferenceStart ? diffDays(referenceDate, ms.conferenceStart) : null,
     },
@@ -120,12 +127,12 @@ export const ConferenceDetailModal: React.FC<ConferenceDetailModalProps> = ({
         role="dialog"
         aria-modal="true"
         aria-label={conference.acronym}
-        className="w-full max-w-xl bg-white rounded-[24px] shadow-2xl border border-[#dadce0] overflow-hidden animate-in fade-in zoom-in-95 duration-150"
+        className="w-full max-w-xl bg-white rounded-[24px] shadow-2xl border border-[#dadce0] overflow-hidden"
         onClick={(e) => e.stopPropagation()}
       >
-        {/* Top Action Bar like Google Calendar Event Popover */}
-        <div className="flex items-center justify-between px-5 pt-4 pb-2 bg-[#f8fafd] border-b border-[#eceff1]">
-          <div className="flex items-center gap-2 flex-wrap">
+        {/* Top Action Bar */}
+        <div className="flex items-center justify-between px-5 pt-4 pb-2.5 bg-[#f8fafd] border-b border-[#eceff1]">
+          <div className="flex items-center gap-1.5 flex-wrap">
             <span
               className="px-2.5 py-0.5 rounded-full text-[11px] font-semibold"
               style={{
@@ -133,15 +140,25 @@ export const ConferenceDetailModal: React.FC<ConferenceDetailModalProps> = ({
                 color: domainMeta.textDark,
               }}
             >
-              {domainMeta.labelKo}
+              {locale === 'ko' ? domainMeta.shortKo : domainMeta.shortEn}
             </span>
             {conference.bk21If > 0 ? (
-              <span className="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-[#1a73e8] text-white">
+              <span className="px-2 py-0.5 rounded-full text-[11px] font-bold bg-[#1a73e8] text-white">
                 BK21 IF {conference.bk21If}
               </span>
             ) : (
-              <span className="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-[#546e7a] text-white">
-                KIISE 국내주요
+              <span className="px-2 py-0.5 rounded-full text-[11px] font-bold bg-[#00695c] text-white">
+                {conference.societyName || (locale === 'ko' ? '국내 주요 학회' : 'KR Domestic')}
+              </span>
+            )}
+            {conference.coreRank !== 'N/A' && (
+              <span className="px-2 py-0.5 rounded-full text-[11px] font-bold bg-[#f3e8fd] text-[#681da8]">
+                CORE {conference.coreRank}
+              </span>
+            )}
+            {conference.ccfRank !== 'N/A' && (
+              <span className="px-2 py-0.5 rounded-full text-[11px] font-bold bg-[#e0f2f1] text-[#00695c]">
+                CCF {conference.ccfRank}
               </span>
             )}
             <span
@@ -153,15 +170,15 @@ export const ConferenceDetailModal: React.FC<ConferenceDetailModalProps> = ({
                   : 'bg-[#eceff1] text-[#37474f]'
               }`}
             >
-              정보과학회 {conference.kiiseTier}
+              {formatKiiseTier(conference.kiiseTier, locale)}
             </span>
           </div>
 
-          <div className="flex items-center gap-1">
+          <div className="flex items-center gap-1 shrink-0">
             <button
               onClick={() => onToggleStar(conference.id)}
               className="p-2 rounded-full hover:bg-[#e8edf5] transition-colors cursor-pointer"
-              title="관심 학회 즐겨찾기"
+              title={t.starred}
             >
               <Star
                 className={`w-4 h-4 ${
@@ -172,14 +189,14 @@ export const ConferenceDetailModal: React.FC<ConferenceDetailModalProps> = ({
             <button
               onClick={handleDownloadSingleICS}
               className="p-2 rounded-full hover:bg-[#e8edf5] text-[#444746] transition-colors cursor-pointer"
-              title="이 학회 일정 .ics 다운로드"
+              title=".ics"
             >
               <Download className="w-4 h-4" />
             </button>
             <button
               onClick={onClose}
+              aria-label="Close"
               className="p-2 rounded-full hover:bg-[#e8edf5] text-[#444746] transition-colors cursor-pointer"
-              title="닫기"
             >
               <X className="w-4 h-4" />
             </button>
@@ -196,12 +213,12 @@ export const ConferenceDetailModal: React.FC<ConferenceDetailModalProps> = ({
               {conference.dateStatus === 'confirmed' ? (
                 <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-medium bg-[#e6f4ea] text-[#137333]">
                   <CheckCircle2 className="w-3 h-3" />
-                  2027 공식 확정
+                  {t.confirmedFull}
                 </span>
               ) : (
                 <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-medium bg-[#fef7e0] text-[#b06000]">
                   <Clock className="w-3 h-3" />
-                  2026 기준 예상
+                  {t.estimatedFull}
                 </span>
               )}
             </div>
@@ -215,15 +232,15 @@ export const ConferenceDetailModal: React.FC<ConferenceDetailModalProps> = ({
               </span>
               <span className="inline-flex items-center gap-1.5 text-[#5f6368]">
                 <Award className="w-4 h-4" />
-                {conference.basisNote}
+                {locale === 'ko' ? conference.basisNote : conference.basisNoteEn || conference.basisNote}
               </span>
             </div>
           </div>
 
-          {/* Color-coded Milestone Schedule */}
+          {/* Main Milestones */}
           <div className="space-y-2">
             <div className="text-[12px] font-semibold text-[#5f6368] uppercase tracking-wider">
-              주요 일정 타임라인 (클릭 시 월간 구글 캘린더 이동)
+              {t.timelineHeader}
             </div>
             <div className="divide-y divide-[#f1f3f4] border border-[#e0e3eb] rounded-2xl overflow-hidden">
               {timelineRows.map((row) => {
@@ -233,10 +250,8 @@ export const ConferenceDetailModal: React.FC<ConferenceDetailModalProps> = ({
                   <div
                     key={row.key}
                     onClick={() => clickable && handleJumpDate(row.iso)}
-                    className={`flex items-center justify-between px-4 py-3 text-[13px] transition-colors ${
-                      clickable
-                        ? 'hover:bg-[#f8fafd] cursor-pointer'
-                        : 'opacity-55 bg-[#fafafa]'
+                    className={`flex items-center justify-between px-4 py-2.5 text-[13px] transition-colors ${
+                      clickable ? 'hover:bg-[#f8fafd] cursor-pointer' : 'opacity-50 bg-[#fafafa]'
                     }`}
                   >
                     <div className="flex items-center gap-3 min-w-0">
@@ -244,9 +259,7 @@ export const ConferenceDetailModal: React.FC<ConferenceDetailModalProps> = ({
                         className="w-3 h-3 rounded-full shrink-0"
                         style={{ backgroundColor: meta.color }}
                       />
-                      <span className="font-medium text-[#1f1f1f] truncate">
-                        {row.label}
-                      </span>
+                      <span className="font-medium text-[#1f1f1f] truncate">{row.label}</span>
                     </div>
                     <div className="flex items-center gap-2 shrink-0 ml-2">
                       <span className="font-mono text-[13px] font-medium text-[#3c4043]">
@@ -278,6 +291,57 @@ export const ConferenceDetailModal: React.FC<ConferenceDetailModalProps> = ({
             </div>
           </div>
 
+          {/* Extra Tracks (Demo, Short, Student, Special, Industry, Workshop) */}
+          {conference.extraTracks && conference.extraTracks.length > 0 && (
+            <div className="space-y-2">
+              <div className="text-[12px] font-semibold text-[#00695c] uppercase tracking-wider flex items-center gap-1.5">
+                <Layers className="w-3.5 h-3.5" />
+                {t.extraTracksHeader}
+              </div>
+              <div className="divide-y divide-[#f1f3f4] border border-[#b2dfdb] rounded-2xl overflow-hidden bg-[#f8fdfc]">
+                {conference.extraTracks.map((tr) => {
+                  const tm = TRACK_TYPE_META[tr.type];
+                  const dday = diffDays(referenceDate, tr.deadline);
+                  return (
+                    <div
+                      key={tr.id}
+                      onClick={() => handleJumpDate(tr.deadline)}
+                      className="flex items-center justify-between px-4 py-2.5 text-[12.5px] hover:bg-[#e0f2f1]/50 transition-colors cursor-pointer"
+                    >
+                      <div className="flex items-center gap-2.5 min-w-0">
+                        <span
+                          className="px-2 py-0.5 rounded-md text-[10.5px] font-bold shrink-0"
+                          style={{ backgroundColor: tm.bg, color: tm.color }}
+                        >
+                          {locale === 'ko' ? tm.labelKo : tm.labelEn}
+                        </span>
+                        <span className="font-medium text-[#1f1f1f] truncate">
+                          {locale === 'ko' ? tr.nameKo : tr.nameEn}
+                        </span>
+                      </div>
+                      <div className="flex items-center gap-2 shrink-0 ml-2">
+                        <span className="font-mono text-[12.5px] font-semibold text-[#004d40]">
+                          {formatFullKoDate(tr.deadline)}
+                        </span>
+                        <span
+                          className={`px-2 py-0.5 rounded-full text-[10.5px] font-semibold ${
+                            dday < 0
+                              ? 'bg-[#f1f3f4] text-[#70757a]'
+                              : dday <= 60
+                              ? 'bg-[#e0f2f1] text-[#00695c]'
+                              : 'bg-[#e8f0fe] text-[#174ea6]'
+                          }`}
+                        >
+                          {dday === 0 ? 'D-Day' : dday > 0 ? `D-${dday}` : `D+${Math.abs(dday)}`}
+                        </span>
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+          )}
+
           {/* Sub Tags */}
           <div className="flex flex-wrap gap-1.5">
             {conference.subTags.map((tag) => (
@@ -299,19 +363,17 @@ export const ConferenceDetailModal: React.FC<ConferenceDetailModalProps> = ({
               className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-[13px] font-medium text-[#1a73e8] hover:bg-[#e8f0fe] transition-colors"
             >
               <ExternalLink className="w-4 h-4" />
-              공식 학회 홈페이지
+              {t.officialWebsite}
             </a>
-            <div className="flex items-center gap-2">
-              {(ms.submission || ms.conferenceStart) && (
-                <button
-                  onClick={() => handleJumpDate(ms.submission || ms.conferenceStart)}
-                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-[13px] font-medium bg-[#1a73e8] hover:bg-[#1557b0] text-white shadow-xs transition-colors cursor-pointer"
-                >
-                  <Calendar className="w-4 h-4" />
-                  월간 캘린더에서 보기
-                </button>
-              )}
-            </div>
+            {(ms.submission || ms.conferenceStart) && (
+              <button
+                onClick={() => handleJumpDate(ms.submission || ms.conferenceStart)}
+                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-[13px] font-medium bg-[#1a73e8] hover:bg-[#1557b0] text-white shadow-xs transition-colors cursor-pointer"
+              >
+                <Calendar className="w-4 h-4" />
+                {t.viewInMonthCal}
+              </button>
+            )}
           </div>
         </div>
       </div>

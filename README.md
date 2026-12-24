@@ -1,22 +1,30 @@
-# 2027 BK21 · 정보과학회(KIISE) 학술대회 캘린더 & Top Conference 도구
+# AI Conference Watch
 
-## 📅 2027 BK21 · KIISE 인터랙티브 웹 캘린더
+> **2027 BK21 · CORE · CCF · 한국정보과학회(KIISE) · 국내 주요 학술대회 인터랙티브 캘린더**  
+> **License:** MIT License — **동아대학교 데이터사이언스랩 (Data Science Lab, Dong-A University)**
 
-- **GitHub Pages 배포 주소:** https://datascience-labs.github.io/top_conf/
-- **주요 기능:**
-  - **2달 이내 마감 임박 대시보드:** 기준일로부터 60일 이내 투고 마감·초록 마감·리버털 일정 D-Day 카운트다운 및 10개 CS 분야별 필터
-  - **연간 월별 컨퍼런스 타임라인:** 2027년 1월~12월 전체 일정을 색상(`SUB`, `ABS`, `REB`, `NOTI`, `CONF`)으로 구분, 월 클릭 시 구글 캘린더 스타일 월간 뷰로 즉시 이동
-  - **구글 캘린더 스타일 월간 뷰:** 미니 캘린더, 다일(Multi-day) 가로 스팬 바, 일정 구분·BK21 IF(4/3/2/1)·연구 분야 체크박스 필터, `+ 일정 추가`, `.ics` 내보내기
-  - **연간 컨퍼런스 전체 리스트:** BK21 IF 및 한국정보과학회(KIISE) 최우수/우수/국내주요 학회 실시간 검색·필터·정렬 테이블
+## 🌐 라이브 배포 주소 (GitHub Pages)
 
-### 웹 캘린더 로컬 실행 및 빌드
+- **공식 공유 링크:** https://www.datasciencelabs.org/top_conf/
+- **GitHub Pages 주소:** https://datascience-labs.github.io/top_conf/
+
+## ✨ 주요 기능
+
+- **다중 권위 등급 통합:** BK21 인정 IF (4/3/2/1) · 한국정보과학회(KIISE 최우수/우수) · **CORE (`A*`/`A`/`B`/`C`)** · **CCF (`A`/`B`/`C`)**
+- **추가 트랙 지원:** **Demo · Short · Student/DC · Special · Industry · Workshop** 트랙 마감일 포함
+- **국내 주요 학술대회 포함:** 한국정보과학회(KIISE: KCC/KSC/KCSE), **한국콘텐츠학회(KOCONA/ICCC)**, **한국정보통신학회(KIICE)**, **한국통신학회(KICS)**, **한국멀티미디어학회(KMMS)**
+- **국문 / 영문 전환 (KO / EN):** 상단 언어 전환 버튼으로 전체 UI를 한국어·영어로 즉시 전환
+- **구글 캘린더 스타일 월간 뷰:** 미니 캘린더, 다일(Multi-day) 가로 스팬 바, 일정 구분·등급·분야 체크박스 필터, `+ 일정 추가`
+- **선택형 `.ics` 내보내기:** 즐겨찾기(관심 학회)만, 직접 선택한 일부 학회만, 또는 원하는 일정 유형(Submission/Demo·Short·Student/Rebuttal/행사)만 골라 `.ics` 다운로드
+- **월간 자동 업데이트 (추정 학회 전용):** 매월 1일 GitHub Actions([monthly-update.yml](.github/workflows/monthly-update.yml))가 [update_estimated_conferences.py](scripts/update_estimated_conferences.py)를 실행해 **이미 확정(`confirmed`)된 학회는 건드리지 않고 추정(`estimated`) 학회만 자동 점검·갱신** 후 GitHub Pages에 재배포합니다.
+
+### 로컬 실행 및 빌드
 ```bash
 npm install
 npm run dev      # 로컬 개발 서버 실행
 npm run build    # 배포용 정적 번들 생성 (dist/)
+python scripts/update_estimated_conferences.py --dry-run  # 월간 업데이터 점검
 ```
-
-> `main` 브랜치에 푸시하면 `.github/workflows/deploy.yml` GitHub Actions가 자동으로 `dist/`를 빌드하여 GitHub Pages에 배포합니다.
 
 ---
 

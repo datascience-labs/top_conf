@@ -1,35 +1,44 @@
 import { useEffect, useMemo, useState } from 'react';
+import { RefreshCw, ShieldCheck } from 'lucide-react';
 import { AnnualDirectoryView } from './components/AnnualDirectoryView';
 import { AnnualMonthsView } from './components/AnnualMonthsView';
 import { ConferenceDetailModal } from './components/ConferenceDetailModal';
 import { CustomEventModal } from './components/CustomEventModal';
 import { DashboardUpcomingView } from './components/DashboardUpcomingView';
 import { GoogleCalendarMonthView } from './components/GoogleCalendarMonthView';
+import { IcsExportModal } from './components/IcsExportModal';
 import { TopNavBar } from './components/TopNavBar';
-import { CONFERENCES_2027 } from './data/conferences2027';
+import { CONFERENCES_2027, UPDATE_META } from './data/conferences2027';
+import { UI_TEXT } from './i18n/translations';
 import type {
   AppView,
-  CalendarEvent,
   Conference,
   CustomUserEvent,
   DomainId,
+  Locale,
 } from './types/conference';
-import {
-  diffDays,
-  downloadICS,
-  projectConferenceEvents,
-} from './utils/calendarUtils';
+import { diffDays, projectConferenceEvents } from './utils/calendarUtils';
 
-const STORAGE_STARRED_KEY = 'bk21_2027_starred_ids_v1';
-const STORAGE_CUSTOM_EVENTS_KEY = 'bk21_2027_custom_events_v1';
+const STORAGE_STARRED_KEY = 'ai_conf_watch_starred_ids_v2';
+const STORAGE_CUSTOM_EVENTS_KEY = 'ai_conf_watch_custom_events_v2';
+const STORAGE_LOCALE_KEY = 'ai_conf_watch_locale_v1';
 
-// Default reference date matches current date (2026-12-23) so upcoming 2-month deadlines immediately showcase Jan-Feb 2027
-const DEFAULT_REF_DATE = '2026-12-23';
+const DEFAULT_REF_DATE = '2026-12-24';
 
 export function App() {
+  const [locale, setLocale] = useState<Locale>(() => {
+    try {
+      const saved = localStorage.getItem(STORAGE_LOCALE_KEY);
+      if (saved === 'ko' || saved === 'en') return saved;
+    } catch {
+      // ignore
+    }
+    return 'ko';
+  });
+
   const [activeView, setActiveView] = useState<AppView>('dashboard');
   const [currentYear, setCurrentYear] = useState<number>(2027);
-  const [currentMonth, setCurrentMonth] = useState<number>(0); // 0 = Jan 2027
+  const [currentMonth, setCurrentMonth] = useState<number>(0); // Jan 2027
   const [referenceDate, setReferenceDate] = useState<string>(DEFAULT_REF_DATE);
   const [searchQuery, setSearchQuery] = useState<string>('');
   const [starredOnly, setStarredOnly] = useState<boolean>(false);
@@ -38,26 +47,40 @@ export function App() {
 
   const [selectedConference, setSelectedConference] = useState<Conference | null>(null);
   const [createEventDate, setCreateEventDate] = useState<string | null>(null);
+  const [icsModalOpen, setIcsModalOpen] = useState<boolean>(false);
 
   const [starredIds, setStarredIds] = useState<Set<string>>(() => {
     try {
-      const saved = localStorage.getItem(STORAGE_STARRED_KEY);
+      const saved =
+        localStorage.getItem(STORAGE_STARRED_KEY) ||
+        localStorage.getItem('bk21_2027_starred_ids_v1');
       if (saved) return new Set(JSON.parse(saved));
     } catch {
-      // ignore storage errors
+      // ignore
     }
     return new Set(['icml-2027', 'cvpr-2027', 'acl-2027', 'kdd-2027', 'neurips-2027']);
   });
 
   const [customEvents, setCustomEvents] = useState<CustomUserEvent[]>(() => {
     try {
-      const saved = localStorage.getItem(STORAGE_CUSTOM_EVENTS_KEY);
+      const saved =
+        localStorage.getItem(STORAGE_CUSTOM_EVENTS_KEY) ||
+        localStorage.getItem('bk21_2027_custom_events_v1');
       if (saved) return JSON.parse(saved);
     } catch {
-      // ignore storage errors
+      // ignore
     }
     return [];
   });
+
+  useEffect(() => {
+    try {
+      localStorage.setItem(STORAGE_LOCALE_KEY, locale);
+      document.documentElement.lang = locale;
+    } catch {
+      // ignore
+    }
+  }, [locale]);
 
   useEffect(() => {
     try {
@@ -75,6 +98,8 @@ export function App() {
     }
   }, [customEvents]);
 
+  const t = UI_TEXT[locale];
+
   const conferenceMap = useMemo(() => {
     const map = new Map<string, Conference>();
     for (const c of CONFERENCES_2027) {
@@ -83,13 +108,15 @@ export function App() {
     return map;
   }, []);
 
-  // Global search + starred filter applied to base conferences
   const filteredConferences = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
     return CONFERENCES_2027.filter((c) => {
       if (starredOnly && !starredIds.has(c.id)) return false;
       if (q) {
-        const hay = `${c.acronym} ${c.fullName} ${c.domain} ${c.location} ${c.subTags.join(' ')} ${c.kiiseTier} IF${c.bk21If}`.toLowerCase();
+        const tracks = (c.extraTracks || [])
+          .map((tr) => `${tr.type} ${tr.nameKo} ${tr.nameEn}`)
+          .join(' ');
+        const hay = `${c.acronym} ${c.fullName} ${c.domain} ${c.location} ${c.subTags.join(' ')} ${c.kiiseTier} IF${c.bk21If} CORE ${c.coreRank} CCF ${c.ccfRank} ${c.societyName || ''} ${tracks}`.toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;
@@ -97,11 +124,10 @@ export function App() {
   }, [searchQuery, starredOnly, starredIds]);
 
   const allProjectedEvents = useMemo(
-    () => projectConferenceEvents(filteredConferences, customEvents),
-    [filteredConferences, customEvents]
+    () => projectConferenceEvents(filteredConferences, customEvents, locale),
+    [filteredConferences, customEvents, locale]
   );
 
-  // Badge count for top nav: upcoming submission/abstract/rebuttal within 62 days
   const upcomingCount = useMemo(() => {
     let count = 0;
     for (const c of filteredConferences) {
@@ -161,26 +187,11 @@ export function App() {
     setCustomEvents((prev) => prev.filter((e) => e.id !== id));
   };
 
-  const handleExportAllICS = () => {
-    downloadICS(
-      allProjectedEvents,
-      '2027-bk21-kiise-conferences.ics',
-      '2027 BK21 & KIISE Conference Calendar'
-    );
-  };
-
-  const handleExportMonthICS = (monthEvents: CalendarEvent[]) => {
-    const label = `${currentYear}-${String(currentMonth + 1).padStart(2, '0')}`;
-    downloadICS(
-      monthEvents,
-      `bk21-conferences-${label}.ics`,
-      `BK21 Conferences (${label})`
-    );
-  };
-
   return (
     <div className="min-h-screen flex flex-col bg-[#f8fafd] text-[#1f1f1f]">
       <TopNavBar
+        locale={locale}
+        onToggleLocale={() => setLocale((l) => (l === 'ko' ? 'en' : 'ko'))}
         activeView={activeView}
         onChangeView={setActiveView}
         currentYear={currentYear}
@@ -195,7 +206,7 @@ export function App() {
         starredOnly={starredOnly}
         onToggleStarredOnly={() => setStarredOnly((v) => !v)}
         starredCount={starredIds.size}
-        onExportICS={handleExportAllICS}
+        onOpenIcsModal={() => setIcsModalOpen(true)}
         sidebarOpen={sidebarOpen}
         onToggleSidebar={() => setSidebarOpen((v) => !v)}
         upcomingCount={upcomingCount}
@@ -204,6 +215,7 @@ export function App() {
       <div className="flex-1">
         {activeView === 'dashboard' && (
           <DashboardUpcomingView
+            locale={locale}
             conferences={filteredConferences}
             referenceDate={referenceDate}
             starredIds={starredIds}
@@ -219,6 +231,7 @@ export function App() {
 
         {activeView === 'annual-months' && (
           <AnnualMonthsView
+            locale={locale}
             year={2027}
             events={allProjectedEvents}
             conferenceMap={conferenceMap}
@@ -229,6 +242,7 @@ export function App() {
 
         {activeView === 'gcal-month' && (
           <GoogleCalendarMonthView
+            locale={locale}
             year={currentYear}
             monthIndex={currentMonth}
             referenceDate={referenceDate}
@@ -242,7 +256,7 @@ export function App() {
             onOpenCreateEvent={(dateIso) => setCreateEventDate(dateIso)}
             onDeleteCustomEvent={handleDeleteCustomEvent}
             onJumpAnnualMonths={() => setActiveView('annual-months')}
-            onExportMonthICS={handleExportMonthICS}
+            onOpenIcsModal={() => setIcsModalOpen(true)}
             starredOnly={starredOnly}
             onToggleStarredOnly={() => setStarredOnly((v) => !v)}
           />
@@ -250,6 +264,7 @@ export function App() {
 
         {activeView === 'directory' && (
           <AnnualDirectoryView
+            locale={locale}
             conferences={filteredConferences}
             referenceDate={referenceDate}
             initialDomainFilter={directoryDomainInit}
@@ -263,8 +278,33 @@ export function App() {
         )}
       </div>
 
+      {/* Footer: Dong-A Univ Data Science Lab License & Monthly Auto-Update Status */}
+      <footer className="bg-white border-t border-[#e0e3eb] px-4 py-2 text-[11px] text-[#5f6368]">
+        <div className="max-w-[1440px] mx-auto flex flex-wrap items-center justify-between gap-2">
+          <div className="flex items-center gap-2 font-medium text-[#3c4043]">
+            <ShieldCheck className="w-3.5 h-3.5 text-[#1a73e8] shrink-0" />
+            <span>
+              <strong>AI Conference Watch</strong> · {t.footerLicense}
+            </span>
+          </div>
+          <div className="flex flex-wrap items-center gap-3 text-[11px] text-[#5f6368]">
+            <span className="inline-flex items-center gap-1">
+              <RefreshCw className="w-3 h-3 text-[#0b8043]" />
+              {locale === 'ko' ? UPDATE_META.policyKo : UPDATE_META.policyEn}
+            </span>
+            <span className="font-mono text-[10.5px] px-2 py-0.5 rounded-full bg-[#f1f3f4] text-[#3c4043]">
+              {t.lastChecked}: {UPDATE_META.lastRunAt.slice(0, 10)} ·{' '}
+              {locale === 'ko'
+                ? `확정 ${UPDATE_META.confirmedLockedCount} / 추정 ${UPDATE_META.estimatedCheckedCount}`
+                : `Confirmed ${UPDATE_META.confirmedLockedCount} / Est. ${UPDATE_META.estimatedCheckedCount}`}
+            </span>
+          </div>
+        </div>
+      </footer>
+
       {/* Conference Detail Modal */}
       <ConferenceDetailModal
+        locale={locale}
         conference={selectedConference}
         referenceDate={referenceDate}
         isStarred={selectedConference ? starredIds.has(selectedConference.id) : false}
@@ -275,10 +315,22 @@ export function App() {
 
       {/* Create Custom Event Modal */}
       <CustomEventModal
+        locale={locale}
         isOpen={Boolean(createEventDate)}
         defaultDate={createEventDate || referenceDate}
         onClose={() => setCreateEventDate(null)}
         onSave={handleAddCustomEvent}
+      />
+
+      {/* Selective ICS Export Modal */}
+      <IcsExportModal
+        isOpen={icsModalOpen}
+        locale={locale}
+        allConferences={CONFERENCES_2027}
+        filteredConferences={filteredConferences}
+        starredIds={starredIds}
+        customEvents={customEvents}
+        onClose={() => setIcsModalOpen(false)}
       />
     </div>
   );

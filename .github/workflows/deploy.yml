@@ -1,4 +1,4 @@
-name: Deploy 2027 BK21 Conference Calendar to GitHub Pages
+name: AI Conference Watch — Deploy to GitHub Pages
 
 on:
   push:

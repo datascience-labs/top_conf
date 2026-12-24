@@ -8,12 +8,16 @@ import {
   Search,
   Star,
 } from 'lucide-react';
+import { formatKiiseTier, UI_TEXT } from '../i18n/translations';
 import {
   DOMAINS,
   DOMAIN_MAP,
+  TRACK_TYPE_META,
+  type CcfRank,
   type Conference,
+  type CoreRank,
   type DomainId,
-  type KiiseTier,
+  type Locale,
 } from '../types/conference';
 import {
   diffDays,
@@ -24,6 +28,7 @@ import {
 } from '../utils/calendarUtils';
 
 interface AnnualDirectoryViewProps {
+  locale: Locale;
   conferences: Conference[];
   referenceDate: string;
   initialDomainFilter: DomainId | 'ALL';
@@ -38,6 +43,7 @@ interface AnnualDirectoryViewProps {
 type SortKey = 'submission' | 'conference' | 'bk21' | 'acronym';
 
 export const AnnualDirectoryView: React.FC<AnnualDirectoryViewProps> = ({
+  locale,
   conferences,
   referenceDate,
   initialDomainFilter,
@@ -48,14 +54,15 @@ export const AnnualDirectoryView: React.FC<AnnualDirectoryViewProps> = ({
   onSelectConference,
   onJumpToMonth,
 }) => {
+  const t = UI_TEXT[locale];
   const [domainFilter, setDomainFilter] = useState<DomainId | 'ALL'>(initialDomainFilter);
   const [bk21Filter, setBk21Filter] = useState<number | 'ALL'>('ALL');
-  const [kiiseFilter, setKiiseFilter] = useState<KiiseTier | 'ALL'>('ALL');
-  const [editionFilter, setEditionFilter] = useState<'ALL' | 2027 | 2028>('ALL');
+  const [coreFilter, setCoreFilter] = useState<CoreRank | 'ALL'>('ALL');
+  const [ccfFilter, setCcfFilter] = useState<CcfRank | 'ALL'>('ALL');
   const [statusFilter, setStatusFilter] = useState<'ALL' | 'confirmed' | 'estimated'>('ALL');
+  const [onlyWithTracks, setOnlyWithTracks] = useState(false);
   const [sortBy, setSortBy] = useState<SortKey>('submission');
 
-  // Sync if user jumped here from Dashboard domain card
   React.useEffect(() => {
     setDomainFilter(initialDomainFilter);
   }, [initialDomainFilter]);
@@ -66,11 +73,15 @@ export const AnnualDirectoryView: React.FC<AnnualDirectoryViewProps> = ({
       .filter((c) => {
         if (domainFilter !== 'ALL' && c.domain !== domainFilter) return false;
         if (bk21Filter !== 'ALL' && c.bk21If !== bk21Filter) return false;
-        if (kiiseFilter !== 'ALL' && c.kiiseTier !== kiiseFilter) return false;
-        if (editionFilter !== 'ALL' && c.edition !== editionFilter) return false;
+        if (coreFilter !== 'ALL' && c.coreRank !== coreFilter) return false;
+        if (ccfFilter !== 'ALL' && c.ccfRank !== ccfFilter) return false;
         if (statusFilter !== 'ALL' && c.dateStatus !== statusFilter) return false;
+        if (onlyWithTracks && (!c.extraTracks || c.extraTracks.length === 0)) return false;
         if (q) {
-          const hay = `${c.acronym} ${c.fullName} ${c.domain} ${c.location} ${c.subTags.join(' ')} ${c.kiiseTier} IF${c.bk21If}`.toLowerCase();
+          const tracksText = (c.extraTracks || [])
+            .map((tr) => `${tr.type} ${tr.nameKo} ${tr.nameEn}`)
+            .join(' ');
+          const hay = `${c.acronym} ${c.fullName} ${c.domain} ${c.location} ${c.subTags.join(' ')} ${c.kiiseTier} IF${c.bk21If} CORE ${c.coreRank} CCF ${c.ccfRank} ${c.societyName || ''} ${tracksText}`.toLowerCase();
           if (!hay.includes(q)) return false;
         }
         return true;
@@ -96,9 +107,10 @@ export const AnnualDirectoryView: React.FC<AnnualDirectoryViewProps> = ({
     conferences,
     domainFilter,
     bk21Filter,
-    kiiseFilter,
-    editionFilter,
+    coreFilter,
+    ccfFilter,
     statusFilter,
+    onlyWithTracks,
     globalSearchQuery,
     sortBy,
   ]);
@@ -116,21 +128,19 @@ export const AnnualDirectoryView: React.FC<AnnualDirectoryViewProps> = ({
       <div className="bg-white rounded-[22px] border border-[#e0e3eb] p-4 sm:p-5 shadow-2xs space-y-3.5">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
-            <h1 className="text-[19px] font-semibold text-[#1f1f1f]">
-              2027 BK21 · 한국정보과학회(KIISE) 연간 컨퍼런스 전체 리스트
-            </h1>
+            <h1 className="text-[19px] font-semibold text-[#1f1f1f]">{t.dirTitle}</h1>
             <p className="text-[12px] text-[#5f6368] mt-0.5">
-              총 <strong>{filteredList.length}건</strong> 표시 중 · 날짜 배지를 클릭하면 해당 월의 구글 캘린더로 즉시 이동합니다.
+              {t.dirCountPrefix} <strong>{filteredList.length}</strong> {t.dirCountSuffix}
             </p>
           </div>
 
-          <div className="relative w-full sm:w-72">
+          <div className="relative w-full sm:w-80">
             <Search className="w-4 h-4 text-[#5f6368] absolute left-3 top-1/2 -translate-y-1/2" />
             <input
               type="text"
               value={globalSearchQuery}
               onChange={(e) => onChangeGlobalSearch(e.target.value)}
-              placeholder="학회명, 분야, 도시, 태그 검색..."
+              placeholder={t.dirSearchPlaceholder}
               className="w-full pl-9 pr-3 py-2 text-[13px] bg-[#f1f3f4] focus:bg-white focus:ring-2 focus:ring-[#1a73e8] rounded-full outline-none transition-all"
             />
           </div>
@@ -143,10 +153,10 @@ export const AnnualDirectoryView: React.FC<AnnualDirectoryViewProps> = ({
             onChange={(e) => setDomainFilter(e.target.value as DomainId | 'ALL')}
             className="px-3 py-1.5 rounded-full border border-[#dadce0] bg-white font-medium text-[#3c4043] outline-none cursor-pointer"
           >
-            <option value="ALL">모든 CS 분야 (10개)</option>
+            <option value="ALL">{t.filterAllDomains}</option>
             {DOMAINS.map((d) => (
               <option key={d.id} value={d.id}>
-                {d.shortKo} · {d.labelKo}
+                {locale === 'ko' ? `${d.shortKo} · ${d.labelKo}` : d.labelEn}
               </option>
             ))}
           </select>
@@ -158,37 +168,35 @@ export const AnnualDirectoryView: React.FC<AnnualDirectoryViewProps> = ({
             }
             className="px-3 py-1.5 rounded-full border border-[#dadce0] bg-white font-medium text-[#3c4043] outline-none cursor-pointer"
           >
-            <option value="ALL">BK21 인정 IF 전체</option>
-            <option value="4">BK21 IF 4 (최우수)</option>
+            <option value="ALL">{t.filterAllBk21}</option>
+            <option value="4">BK21 IF 4</option>
             <option value="3">BK21 IF 3</option>
             <option value="2">BK21 IF 2</option>
             <option value="1">BK21 IF 1</option>
-            <option value="0">KIISE 국내주요</option>
+            <option value="0">{locale === 'ko' ? '국내 주요 학회' : 'KR Domestic'}</option>
           </select>
 
           <select
-            value={kiiseFilter}
-            onChange={(e) => setKiiseFilter(e.target.value as KiiseTier | 'ALL')}
+            value={coreFilter}
+            onChange={(e) => setCoreFilter(e.target.value as CoreRank | 'ALL')}
             className="px-3 py-1.5 rounded-full border border-[#dadce0] bg-white font-medium text-[#3c4043] outline-none cursor-pointer"
           >
-            <option value="ALL">정보과학회(KIISE) 등급 전체</option>
-            <option value="최우수">KIISE 최우수</option>
-            <option value="우수">KIISE 우수</option>
-            <option value="국내주요">KIISE 국내주요</option>
+            <option value="ALL">{t.filterAllCore}</option>
+            <option value="A*">CORE A*</option>
+            <option value="A">CORE A</option>
+            <option value="B">CORE B</option>
+            <option value="C">CORE C</option>
           </select>
 
           <select
-            value={editionFilter === 'ALL' ? 'ALL' : String(editionFilter)}
-            onChange={(e) =>
-              setEditionFilter(
-                e.target.value === 'ALL' ? 'ALL' : (Number(e.target.value) as 2027 | 2028)
-              )
-            }
+            value={ccfFilter}
+            onChange={(e) => setCcfFilter(e.target.value as CcfRank | 'ALL')}
             className="px-3 py-1.5 rounded-full border border-[#dadce0] bg-white font-medium text-[#3c4043] outline-none cursor-pointer"
           >
-            <option value="ALL">전체 에디션 (2027+2028투고)</option>
-            <option value="2027">2027 개최 학회</option>
-            <option value="2028">2027 하반기 투고 (2028 개최)</option>
+            <option value="ALL">{t.filterAllCcf}</option>
+            <option value="A">CCF A</option>
+            <option value="B">CCF B</option>
+            <option value="C">CCF C</option>
           </select>
 
           <select
@@ -198,10 +206,20 @@ export const AnnualDirectoryView: React.FC<AnnualDirectoryViewProps> = ({
             }
             className="px-3 py-1.5 rounded-full border border-[#dadce0] bg-white font-medium text-[#3c4043] outline-none cursor-pointer"
           >
-            <option value="ALL">확정/예상 전체</option>
-            <option value="confirmed">2027 공식 확정</option>
-            <option value="estimated">2026 기준 예상</option>
+            <option value="ALL">{t.filterAllStatus}</option>
+            <option value="confirmed">{t.confirmedFull}</option>
+            <option value="estimated">{t.estimatedFull}</option>
           </select>
+
+          <label className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#e0f2f1] text-[#00695c] font-medium cursor-pointer select-none">
+            <input
+              type="checkbox"
+              checked={onlyWithTracks}
+              onChange={(e) => setOnlyWithTracks(e.target.checked)}
+              className="accent-[#00897b]"
+            />
+            {locale === 'ko' ? 'Demo/Short/Student 트랙 포함' : 'Has Demo/Short/Student Tracks'}
+          </label>
 
           <div className="ml-auto inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#f1f3f4] text-[#3c4043]">
             <ArrowUpDown className="w-3.5 h-3.5 text-[#5f6368]" />
@@ -210,10 +228,10 @@ export const AnnualDirectoryView: React.FC<AnnualDirectoryViewProps> = ({
               onChange={(e) => setSortBy(e.target.value as SortKey)}
               className="bg-transparent font-medium outline-none cursor-pointer"
             >
-              <option value="submission">투고 마감일순</option>
-              <option value="conference">학회 행사일순</option>
-              <option value="bk21">BK21 IF 높은순</option>
-              <option value="acronym">학회명 가나다순</option>
+              <option value="submission">{t.sortSub}</option>
+              <option value="conference">{t.sortConf}</option>
+              <option value="bk21">{t.sortBk21}</option>
+              <option value="acronym">{t.sortAcronym}</option>
             </select>
           </div>
         </div>
@@ -222,44 +240,44 @@ export const AnnualDirectoryView: React.FC<AnnualDirectoryViewProps> = ({
       {/* Responsive Table */}
       <div className="bg-white rounded-[22px] border border-[#e0e3eb] shadow-2xs overflow-hidden">
         <div className="overflow-x-auto">
-          <table className="w-full text-left border-collapse min-w-[980px]">
+          <table className="w-full text-left border-collapse min-w-[1060px]">
             <thead>
               <tr className="bg-[#f8fafd] border-b border-[#e0e3eb] text-[11px] font-semibold text-[#5f6368] uppercase tracking-wider">
-                <th className="py-3 pl-4 pr-2 w-10">관심</th>
-                <th className="py-3 px-3">학회명 / 분야</th>
-                <th className="py-3 px-2.5 text-center">BK21 / KIISE</th>
+                <th className="py-3 pl-4 pr-2 w-10">{t.colStar}</th>
+                <th className="py-3 px-3">{t.colConf}</th>
+                <th className="py-3 px-2.5 text-center">{t.colRank}</th>
                 <th className="py-3 px-3">
                   <span className="inline-flex items-center gap-1.5">
                     <span className="w-2 h-2 rounded-full bg-[#d93025]" />
-                    Submission 마감
+                    {t.colSub}
                   </span>
                 </th>
                 <th className="py-3 px-3">
                   <span className="inline-flex items-center gap-1.5">
                     <span className="w-2 h-2 rounded-full bg-[#8e24aa]" />
-                    Rebuttal
+                    {t.colReb}
                   </span>
                 </th>
                 <th className="py-3 px-3">
                   <span className="inline-flex items-center gap-1.5">
                     <span className="w-2 h-2 rounded-full bg-[#039be5]" />
-                    합격 통보
+                    {t.colNoti}
                   </span>
                 </th>
                 <th className="py-3 px-3">
                   <span className="inline-flex items-center gap-1.5">
                     <span className="w-2 h-2 rounded-full bg-[#0b8043]" />
-                    학회 행사 / 장소
+                    {t.colEvent}
                   </span>
                 </th>
-                <th className="py-3 pl-2 pr-4 text-right">링크 · ICS</th>
+                <th className="py-3 pl-2 pr-4 text-right">{t.colLinks}</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-[#f1f3f4] text-[13px]">
               {filteredList.length === 0 ? (
                 <tr>
                   <td colSpan={8} className="py-16 text-center text-[#5f6368]">
-                    검색 조건에 맞는 학술대회가 없습니다.
+                    {t.noDirResults}
                   </td>
                 </tr>
               ) : (
@@ -291,8 +309,8 @@ export const AnnualDirectoryView: React.FC<AnnualDirectoryViewProps> = ({
                         </button>
                       </td>
 
-                      <td className="py-3 px-3 max-w-[280px]">
-                        <div className="flex items-center gap-2 flex-wrap">
+                      <td className="py-3 px-3 max-w-[310px]">
+                        <div className="flex items-center gap-1.5 flex-wrap">
                           <span className="font-bold text-[#1f1f1f]">{conf.acronym}</span>
                           <span
                             className="px-2 py-0.5 rounded-full text-[10px] font-semibold"
@@ -301,50 +319,80 @@ export const AnnualDirectoryView: React.FC<AnnualDirectoryViewProps> = ({
                               color: dom.textDark,
                             }}
                           >
-                            {dom.shortKo}
+                            {locale === 'ko' ? dom.shortKo : dom.shortEn}
                           </span>
                           {conf.dateStatus === 'confirmed' ? (
                             <span
                               className="inline-flex items-center gap-0.5 text-[10px] font-medium text-[#137333]"
                               title={conf.basisNote}
                             >
-                              <CheckCircle2 className="w-3 h-3" /> 확정
+                              <CheckCircle2 className="w-3 h-3" /> {t.confirmed}
                             </span>
                           ) : (
                             <span
                               className="inline-flex items-center gap-0.5 text-[10px] font-medium text-[#b06000]"
                               title={conf.basisNote}
                             >
-                              <Clock className="w-3 h-3" /> 예상
+                              <Clock className="w-3 h-3" /> {t.estimated}
                             </span>
                           )}
                         </div>
                         <div className="text-[11.5px] text-[#5f6368] truncate mt-0.5">
                           {conf.fullName}
                         </div>
+                        {conf.extraTracks && conf.extraTracks.length > 0 && (
+                          <div className="flex flex-wrap gap-1 mt-1">
+                            {conf.extraTracks.map((tr) => {
+                              const tm = TRACK_TYPE_META[tr.type];
+                              return (
+                                <span
+                                  key={tr.id}
+                                  className="px-1.5 py-0.2 rounded text-[9.5px] font-semibold"
+                                  style={{ backgroundColor: tm.bg, color: tm.color }}
+                                  title={`${locale === 'ko' ? tr.nameKo : tr.nameEn} (${tr.deadline})`}
+                                >
+                                  {locale === 'ko' ? tm.labelKo : tm.labelEn}{' '}
+                                  {tr.deadline.slice(5)}
+                                </span>
+                              );
+                            })}
+                          </div>
+                        )}
                       </td>
 
                       <td className="py-3 px-2.5 text-center whitespace-nowrap">
                         <div className="flex flex-col items-center gap-1">
-                          {conf.bk21If > 0 ? (
-                            <span
-                              className={`px-2 py-0.5 rounded-full text-[11px] font-bold ${
-                                conf.bk21If === 4
-                                  ? 'bg-[#1a73e8] text-white'
-                                  : conf.bk21If === 3
-                                  ? 'bg-[#e0f2f1] text-[#00695c]'
-                                  : 'bg-[#fef7e0] text-[#b06000]'
-                              }`}
-                            >
-                              BK21 IF {conf.bk21If}
-                            </span>
-                          ) : (
-                            <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-[#eceff1] text-[#37474f]">
-                              국내학술
-                            </span>
-                          )}
-                          <span className="text-[10.5px] font-medium text-[#5f6368]">
-                            KIISE {conf.kiiseTier}
+                          <div className="flex items-center gap-1">
+                            {conf.bk21If > 0 ? (
+                              <span
+                                className={`px-1.5 py-0.5 rounded-full text-[10.5px] font-bold ${
+                                  conf.bk21If === 4
+                                    ? 'bg-[#1a73e8] text-white'
+                                    : conf.bk21If === 3
+                                    ? 'bg-[#e0f2f1] text-[#00695c]'
+                                    : 'bg-[#fef7e0] text-[#b06000]'
+                                }`}
+                              >
+                                IF {conf.bk21If}
+                              </span>
+                            ) : (
+                              <span className="px-1.5 py-0.5 rounded-full text-[10px] font-bold bg-[#00695c] text-white">
+                                {locale === 'ko' ? '국내' : 'KR'}
+                              </span>
+                            )}
+                            {conf.coreRank !== 'N/A' && (
+                              <span className="px-1.5 py-0.5 rounded-full text-[10px] font-bold bg-[#f3e8fd] text-[#681da8]">
+                                CORE {conf.coreRank}
+                              </span>
+                            )}
+                            {conf.ccfRank !== 'N/A' && (
+                              <span className="px-1.5 py-0.5 rounded-full text-[10px] font-bold bg-[#e0f2f1] text-[#00695c]">
+                                CCF {conf.ccfRank}
+                              </span>
+                            )}
+                          </div>
+                          <span className="text-[10px] font-medium text-[#5f6368]">
+                            {conf.societyName || formatKiiseTier(conf.kiiseTier, locale)}
                           </span>
                         </div>
                       </td>
@@ -369,7 +417,7 @@ export const AnnualDirectoryView: React.FC<AnnualDirectoryViewProps> = ({
                                 }`}
                               >
                                 {subDday < 0
-                                  ? '마감됨'
+                                  ? t.passed
                                   : subDday === 0
                                   ? 'D-Day'
                                   : `D-${subDday}`}
@@ -433,18 +481,18 @@ export const AnnualDirectoryView: React.FC<AnnualDirectoryViewProps> = ({
                             rel="noopener noreferrer"
                             onClick={(e) => e.stopPropagation()}
                             className="p-1.5 rounded-full hover:bg-[#e8edf5] text-[#5f6368] hover:text-[#1a73e8]"
-                            title="공식 홈페이지"
+                            title={t.officialWebsite}
                           >
                             <ExternalLink className="w-4 h-4" />
                           </a>
                           <button
                             onClick={(e) => {
                               e.stopPropagation();
-                              const evs = projectConferenceEvents([conf], []);
+                              const evs = projectConferenceEvents([conf], [], locale);
                               downloadICS(evs, `${conf.id}.ics`, `${conf.acronym}`);
                             }}
                             className="p-1.5 rounded-full hover:bg-[#e8edf5] text-[#5f6368] hover:text-[#0b8043] cursor-pointer"
-                            title=".ics 다운로드"
+                            title=".ics"
                           >
                             <Download className="w-4 h-4" />
                           </button>

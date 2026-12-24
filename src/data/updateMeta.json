@@ -1,0 +1,9 @@
+{
+  "lastRunAt": "2026-12-24T04:55:00Z",
+  "scheduleCron": "0 0 1 * *",
+  "policyKo": "매월 1일 자동 실행 · 이미 확정(confirmed)된 학회는 보호하고 추정(estimated) 학회만 갱신",
+  "policyEn": "Runs monthly on the 1st · Protects confirmed venues and checks estimated venues only",
+  "confirmedLockedCount": 83,
+  "estimatedCheckedCount": 52,
+  "updatedIds": []
+}

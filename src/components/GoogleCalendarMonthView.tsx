@@ -14,6 +14,7 @@ import {
   Trash2,
   X,
 } from 'lucide-react';
+import { MONTH_NAMES, UI_TEXT } from '../i18n/translations';
 import {
   DOMAINS,
   EVENT_TYPES_ORDER,
@@ -22,6 +23,7 @@ import {
   type Conference,
   type DomainId,
   type EventType,
+  type Locale,
 } from '../types/conference';
 import {
   buildMonthGrid,
@@ -31,8 +33,9 @@ import {
 } from '../utils/calendarUtils';
 
 interface GoogleCalendarMonthViewProps {
+  locale: Locale;
   year: number;
-  monthIndex: number; // 0-11
+  monthIndex: number;
   referenceDate: string;
   events: CalendarEvent[];
   conferenceMap: Map<string, Conference>;
@@ -44,7 +47,7 @@ interface GoogleCalendarMonthViewProps {
   onOpenCreateEvent: (dateIso: string) => void;
   onDeleteCustomEvent: (id: string) => void;
   onJumpAnnualMonths: () => void;
-  onExportMonthICS: (monthEvents: CalendarEvent[]) => void;
+  onOpenIcsModal: () => void;
   starredOnly: boolean;
   onToggleStarredOnly: () => void;
 }
@@ -52,26 +55,13 @@ interface GoogleCalendarMonthViewProps {
 const WEEKDAYS = ['SUN', 'MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT'];
 const MINI_WEEKDAYS = ['S', 'M', 'T', 'W', 'T', 'F', 'S'];
 const SHORT_MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-const FULL_MONTHS = [
-  'January',
-  'February',
-  'March',
-  'April',
-  'May',
-  'June',
-  'July',
-  'August',
-  'September',
-  'October',
-  'November',
-  'December',
-];
 
 const MAX_LANES_5_WEEKS = 4;
 const MAX_LANES_6_WEEKS = 3;
 const LANE_HEIGHT_PX = 21;
 
 export const GoogleCalendarMonthView: React.FC<GoogleCalendarMonthViewProps> = ({
+  locale,
   year,
   monthIndex,
   referenceDate,
@@ -85,13 +75,13 @@ export const GoogleCalendarMonthView: React.FC<GoogleCalendarMonthViewProps> = (
   onOpenCreateEvent,
   onDeleteCustomEvent,
   onJumpAnnualMonths,
-  onExportMonthICS,
+  onOpenIcsModal,
   starredOnly,
   onToggleStarredOnly,
 }) => {
-  // Sidebar local calendar filters (Google Calendar "My calendars" & "Other calendars")
+  const t = UI_TEXT[locale];
   const [enabledTypes, setEnabledTypes] = useState<Set<EventType>>(
-    new Set(['submission', 'abstract', 'rebuttal', 'notification', 'conference', 'custom'])
+    new Set(['submission', 'abstract', 'rebuttal', 'notification', 'conference', 'track', 'custom'])
   );
   const [enabledDomains, setEnabledDomains] = useState<Set<DomainId>>(
     new Set(DOMAINS.map((d) => d.id))
@@ -105,11 +95,11 @@ export const GoogleCalendarMonthView: React.FC<GoogleCalendarMonthViewProps> = (
   const [selectedDayPopover, setSelectedDayPopover] = useState<string | null>(null);
   const [selectedCustomEvent, setSelectedCustomEvent] = useState<CalendarEvent | null>(null);
 
-  const toggleType = (t: EventType) => {
+  const toggleType = (evType: EventType) => {
     setEnabledTypes((prev) => {
       const next = new Set(prev);
-      if (next.has(t)) next.delete(t);
-      else next.add(t);
+      if (next.has(evType)) next.delete(evType);
+      else next.add(evType);
       return next;
     });
   };
@@ -145,26 +135,15 @@ export const GoogleCalendarMonthView: React.FC<GoogleCalendarMonthViewProps> = (
 
   const monthGrid = useMemo(() => buildMonthGrid(year, monthIndex), [year, monthIndex]);
 
-  // Mini calendar busy date lookup
   const busyDates = useMemo(() => {
     const map = new Map<string, Set<EventType>>();
     for (const ev of filteredEvents) {
-      // mark start date for quick indicator
       if (!map.has(ev.startDate)) map.set(ev.startDate, new Set());
       map.get(ev.startDate)!.add(ev.type);
     }
     return map;
   }, [filteredEvents]);
 
-  // Events visible in the current displayed month (for ICS export & stats)
-  const currentMonthEvents = useMemo(() => {
-    const firstIso = monthGrid.weeks[0].dates[0].iso;
-    const lastWeek = monthGrid.weeks[monthGrid.weeks.length - 1];
-    const lastIso = lastWeek.dates[6].iso;
-    return filteredEvents.filter((ev) => ev.startDate <= lastIso && ev.endDate >= firstIso);
-  }, [filteredEvents, monthGrid]);
-
-  // Events for the active day popover
   const popoverEvents = useMemo(() => {
     if (!selectedDayPopover) return [];
     return filteredEvents
@@ -197,11 +176,10 @@ export const GoogleCalendarMonthView: React.FC<GoogleCalendarMonthViewProps> = (
   const allDomainsSelected = enabledDomains.size === DOMAINS.length;
 
   return (
-    <div className="flex h-[calc(100vh-61px)] bg-[#f8fafd] overflow-hidden">
-      {/* ==================== LEFT SIDEBAR (Google Calendar style) ==================== */}
+    <div className="flex h-[calc(100vh-96px)] bg-[#f8fafd] overflow-hidden">
+      {/* ==================== LEFT SIDEBAR ==================== */}
       {sidebarOpen && (
         <aside className="w-[256px] shrink-0 h-full overflow-y-auto px-3.5 py-3 space-y-5 hidden md:block select-none">
-          {/* "+ Create" Floating Pill Button */}
           <div>
             <button
               onClick={() =>
@@ -211,14 +189,13 @@ export const GoogleCalendarMonthView: React.FC<GoogleCalendarMonthViewProps> = (
               }
               className="inline-flex items-center gap-3 px-4 py-3.5 bg-white hover:bg-[#edf2fa] rounded-[16px] shadow-[0_1px_3px_0_rgba(60,64,67,0.3),0_4px_8px_3px_rgba(60,64,67,0.15)] hover:shadow-[0_2px_6px_2px_rgba(60,64,67,0.2)] transition-all cursor-pointer text-[14px] font-medium text-[#1f1f1f]"
             >
-              {/* Google 4-color Plus Icon */}
               <svg width="24" height="24" viewBox="0 0 36 36">
                 <path fill="#34A853" d="M16 16v14h4V20z" />
                 <path fill="#4285F4" d="M30 16H20l-4 4h14z" />
                 <path fill="#FBBC05" d="M6 16v4h10l4-4z" />
                 <path fill="#EA4335" d="M20 16V6h-4v14z" />
               </svg>
-              <span>일정 추가</span>
+              <span>{t.addEvent}</span>
               <ChevronDown className="w-4 h-4 text-[#5f6368]" />
             </button>
           </div>
@@ -227,7 +204,9 @@ export const GoogleCalendarMonthView: React.FC<GoogleCalendarMonthViewProps> = (
           <div className="px-1">
             <div className="flex items-center justify-between mb-2">
               <span className="text-[13px] font-medium text-[#1f1f1f] pl-1">
-                {FULL_MONTHS[monthIndex]} {year}
+                {locale === 'ko'
+                  ? `${year}년 ${monthIndex + 1}월`
+                  : `${MONTH_NAMES.en[monthIndex]} ${year}`}
               </span>
               <div className="flex items-center gap-0.5">
                 <button
@@ -293,10 +272,10 @@ export const GoogleCalendarMonthView: React.FC<GoogleCalendarMonthViewProps> = (
             </div>
           </div>
 
-          {/* Quick Month Jump Strip (2027 1월~12월) */}
+          {/* Quick Month Jump */}
           <div className="px-1">
             <div className="text-[11px] font-semibold text-[#5f6368] mb-1.5 px-1">
-              2027 빠른 월 이동
+              {t.quickMonthJump}
             </div>
             <div className="grid grid-cols-4 gap-1">
               {Array.from({ length: 12 }, (_, idx) => {
@@ -311,32 +290,32 @@ export const GoogleCalendarMonthView: React.FC<GoogleCalendarMonthViewProps> = (
                         : 'bg-[#e9eef6] text-[#3c4043] hover:bg-[#d2e3fc] hover:text-[#174ea6]'
                     }`}
                   >
-                    {idx + 1}월
+                    {locale === 'ko' ? `${idx + 1}월` : SHORT_MONTHS[idx]}
                   </button>
                 );
               })}
             </div>
           </div>
 
-          {/* Search box like Google Calendar "Search for people" */}
+          {/* Sidebar Search */}
           <div className="relative">
             <Search className="w-4 h-4 text-[#5f6368] absolute left-3 top-1/2 -translate-y-1/2" />
             <input
               type="text"
               value={searchQuery}
               onChange={(e) => onChangeSearch(e.target.value)}
-              placeholder="학회 검색..."
+              placeholder={t.sidebarSearch}
               className="w-full pl-9 pr-3 py-2 text-[13px] bg-[#e9eef6] focus:bg-white focus:ring-2 focus:ring-[#1a73e8] rounded-lg outline-none transition-all placeholder:text-[#5f6368]"
             />
           </div>
 
-          {/* My Calendars: Event Types */}
+          {/* Event Types */}
           <div>
             <button
               onClick={() => setMyCalExpanded((v) => !v)}
               className="w-full flex items-center justify-between px-1 py-1 text-[13px] font-medium text-[#1f1f1f] hover:bg-[#e8edf5] rounded-lg cursor-pointer"
             >
-              <span>일정 구분 (Event Types)</span>
+              <span>{t.eventTypesHeader}</span>
               {myCalExpanded ? (
                 <ChevronUp className="w-4 h-4 text-[#5f6368]" />
               ) : (
@@ -345,13 +324,13 @@ export const GoogleCalendarMonthView: React.FC<GoogleCalendarMonthViewProps> = (
             </button>
             {myCalExpanded && (
               <div className="mt-1 space-y-0.5">
-                {EVENT_TYPES_ORDER.map((t) => {
-                  const meta = EVENT_TYPE_META[t];
-                  const checked = enabledTypes.has(t);
+                {EVENT_TYPES_ORDER.map((evType) => {
+                  const meta = EVENT_TYPE_META[evType];
+                  const checked = enabledTypes.has(evType);
                   return (
                     <button
-                      key={t}
-                      onClick={() => toggleType(t)}
+                      key={evType}
+                      onClick={() => toggleType(evType)}
                       className="w-full flex items-center gap-2.5 px-1.5 py-1.5 rounded-lg hover:bg-[#e8edf5] text-left transition-colors cursor-pointer"
                     >
                       <span
@@ -363,18 +342,8 @@ export const GoogleCalendarMonthView: React.FC<GoogleCalendarMonthViewProps> = (
                       >
                         {checked && <Check className="w-3 h-3 text-white stroke-[3]" />}
                       </span>
-                      <span className="text-[12.5px] text-[#3c4043] truncate">
-                        {t === 'submission'
-                          ? 'Submission (투고 마감)'
-                          : t === 'abstract'
-                          ? 'Abstract (초록 마감)'
-                          : t === 'rebuttal'
-                          ? 'Rebuttal (리버털)'
-                          : t === 'notification'
-                          ? 'Notification (합격 통보)'
-                          : t === 'conference'
-                          ? 'Conference (학회 행사)'
-                          : '내 일정 (Custom)'}
+                      <span className="text-[12px] text-[#3c4043] truncate">
+                        {locale === 'ko' ? meta.labelKo : meta.labelEn}
                       </span>
                     </button>
                   );
@@ -383,13 +352,13 @@ export const GoogleCalendarMonthView: React.FC<GoogleCalendarMonthViewProps> = (
             )}
           </div>
 
-          {/* BK21 Tier Filter */}
+          {/* BK21 / Domestic Tiers */}
           <div>
             <button
               onClick={() => setIfExpanded((v) => !v)}
               className="w-full flex items-center justify-between px-1 py-1 text-[13px] font-medium text-[#1f1f1f] hover:bg-[#e8edf5] rounded-lg cursor-pointer"
             >
-              <span>BK21 · KIISE 등급</span>
+              <span>{t.tiersHeader}</span>
               {ifExpanded ? (
                 <ChevronUp className="w-4 h-4 text-[#5f6368]" />
               ) : (
@@ -399,11 +368,31 @@ export const GoogleCalendarMonthView: React.FC<GoogleCalendarMonthViewProps> = (
             {ifExpanded && (
               <div className="mt-1 space-y-0.5">
                 {[
-                  { score: 4, label: 'BK21 IF 4 (최우수)', color: '#1a73e8' },
-                  { score: 3, label: 'BK21 IF 3 (우수 상위)', color: '#00897b' },
-                  { score: 2, label: 'BK21 IF 2 (우수)', color: '#f29900' },
-                  { score: 1, label: 'BK21 IF 1 (전문)', color: '#795548' },
-                  { score: 0, label: 'KIISE 국내주요 (KCC/KSC)', color: '#546e7a' },
+                  {
+                    score: 4,
+                    label: locale === 'ko' ? 'BK21 IF 4 (최우수 · CORE A*)' : 'BK21 IF 4 (Top / A*)',
+                    color: '#1a73e8',
+                  },
+                  {
+                    score: 3,
+                    label: locale === 'ko' ? 'BK21 IF 3 (우수 상위)' : 'BK21 IF 3 (High)',
+                    color: '#00897b',
+                  },
+                  {
+                    score: 2,
+                    label: locale === 'ko' ? 'BK21 IF 2 (우수)' : 'BK21 IF 2',
+                    color: '#f29900',
+                  },
+                  {
+                    score: 1,
+                    label: locale === 'ko' ? 'BK21 IF 1 (전문)' : 'BK21 IF 1',
+                    color: '#795548',
+                  },
+                  {
+                    score: 0,
+                    label: locale === 'ko' ? '국내 주요 학회 (KIISE·콘텐츠·통신·멀티)' : 'KR Domestic Societies',
+                    color: '#00695c',
+                  },
                 ].map((tier) => {
                   const checked = enabledIfs.has(tier.score);
                   return (
@@ -421,7 +410,7 @@ export const GoogleCalendarMonthView: React.FC<GoogleCalendarMonthViewProps> = (
                       >
                         {checked && <Check className="w-3 h-3 text-white stroke-[3]" />}
                       </span>
-                      <span className="text-[12.5px] text-[#3c4043] truncate">{tier.label}</span>
+                      <span className="text-[12px] text-[#3c4043] truncate">{tier.label}</span>
                     </button>
                   );
                 })}
@@ -429,14 +418,14 @@ export const GoogleCalendarMonthView: React.FC<GoogleCalendarMonthViewProps> = (
             )}
           </div>
 
-          {/* Other Calendars: CS Research Domains */}
+          {/* Research Domains */}
           <div className="pb-4">
             <div className="flex items-center justify-between px-1 py-1">
               <button
                 onClick={() => setDomainExpanded((v) => !v)}
                 className="flex items-center gap-1 text-[13px] font-medium text-[#1f1f1f] cursor-pointer"
               >
-                <span>연구 분야 (Domains)</span>
+                <span>{t.domainsHeader}</span>
                 {domainExpanded ? (
                   <ChevronUp className="w-4 h-4 text-[#5f6368]" />
                 ) : (
@@ -451,7 +440,7 @@ export const GoogleCalendarMonthView: React.FC<GoogleCalendarMonthViewProps> = (
                 }
                 className="text-[11px] font-medium text-[#1a73e8] hover:underline cursor-pointer"
               >
-                {allDomainsSelected ? 'AI만' : '전체'}
+                {allDomainsSelected ? t.aiOnlyBtn : t.allBtn}
               </button>
             </div>
             {domainExpanded && (
@@ -473,7 +462,9 @@ export const GoogleCalendarMonthView: React.FC<GoogleCalendarMonthViewProps> = (
                       >
                         {checked && <Check className="w-3 h-3 text-white stroke-[3]" />}
                       </span>
-                      <span className="text-[12.5px] text-[#3c4043] truncate">{dom.labelKo}</span>
+                      <span className="text-[12px] text-[#3c4043] truncate">
+                        {locale === 'ko' ? dom.labelKo : dom.labelEn}
+                      </span>
                     </button>
                   );
                 })}
@@ -483,10 +474,9 @@ export const GoogleCalendarMonthView: React.FC<GoogleCalendarMonthViewProps> = (
         </aside>
       )}
 
-      {/* ==================== MAIN GOOGLE CALENDAR WHITE ROUNDED SURFACE ==================== */}
+      {/* ==================== MAIN WHITE ROUNDED GRID ==================== */}
       <main className="flex-1 flex flex-col min-w-0 p-2 sm:p-3 overflow-hidden">
         <div className="flex-1 flex flex-col bg-white rounded-[24px] border border-[#dadce0] shadow-2xs overflow-hidden">
-          {/* Weekday Header Row */}
           <div className="grid grid-cols-7 border-b border-[#dadce0] bg-white shrink-0">
             {WEEKDAYS.map((day, idx) => (
               <div
@@ -504,7 +494,6 @@ export const GoogleCalendarMonthView: React.FC<GoogleCalendarMonthViewProps> = (
             ))}
           </div>
 
-          {/* Month Weeks Grid */}
           <div
             className="flex-1 grid overflow-y-auto"
             style={{
@@ -522,7 +511,6 @@ export const GoogleCalendarMonthView: React.FC<GoogleCalendarMonthViewProps> = (
 
               const visiblePositioned = positioned.filter((p) => p.lane < maxLanes);
 
-              // Count hidden events per column for "+N more"
               const hiddenPerCol = Array(7).fill(0);
               for (const p of positioned) {
                 if (p.lane >= maxLanes) {
@@ -537,7 +525,6 @@ export const GoogleCalendarMonthView: React.FC<GoogleCalendarMonthViewProps> = (
                   key={wIdx}
                   className="relative grid grid-cols-7 border-b border-[#dadce0] last:border-b-0"
                 >
-                  {/* Layer 1: Background 7 Day Cells */}
                   {week.dates.map((cell, cIdx) => {
                     const isToday = cell.iso === referenceDate;
                     const showMonthPrefix = cell.day === 1;
@@ -549,7 +536,6 @@ export const GoogleCalendarMonthView: React.FC<GoogleCalendarMonthViewProps> = (
                           !cell.inCurrentMonth ? 'bg-[#fafbfd]/60' : 'bg-white'
                         }`}
                       >
-                        {/* Centered Date Number like Google Calendar screenshot */}
                         <div className="flex justify-center">
                           <span
                             className={`inline-flex items-center justify-center min-w-[24px] h-[24px] px-1.5 rounded-full text-[12px] font-medium leading-none ${
@@ -568,7 +554,6 @@ export const GoogleCalendarMonthView: React.FC<GoogleCalendarMonthViewProps> = (
                           </span>
                         </div>
 
-                        {/* "+N more" overflow trigger at bottom of cell */}
                         {hiddenPerCol[cIdx] > 0 && (
                           <button
                             onClick={(e) => {
@@ -584,7 +569,6 @@ export const GoogleCalendarMonthView: React.FC<GoogleCalendarMonthViewProps> = (
                     );
                   })}
 
-                  {/* Layer 2: Multi-day Spanning Bars & Single-day Event Pills */}
                   <div className="pointer-events-none absolute inset-x-0 top-[29px] bottom-[22px]">
                     {visiblePositioned.map((p) => {
                       const ev = p.event;
@@ -593,7 +577,6 @@ export const GoogleCalendarMonthView: React.FC<GoogleCalendarMonthViewProps> = (
                       const widthPct = (p.span / 7) * 100;
                       const topPx = p.lane * LANE_HEIGHT_PX;
 
-                      // Solid pill bar for multi-day events (Conference / Rebuttal / Custom) AND high-priority Submission Deadlines
                       const isSolidBar =
                         p.isMultiDay || ev.type === 'submission' || ev.type === 'custom';
 
@@ -602,7 +585,7 @@ export const GoogleCalendarMonthView: React.FC<GoogleCalendarMonthViewProps> = (
                           key={`${ev.id}-w${wIdx}`}
                           onClick={(e) => handleEventClick(ev, e)}
                           title={`${ev.title} (${formatRangeKo(ev.startDate, ev.endDate)})${
-                            ev.isEstimated ? ' [2026 기준 예상]' : ''
+                            ev.isEstimated ? ` [${t.estimatedFull}]` : ''
                           }`}
                           className={`pointer-events-auto absolute h-[19px] flex items-center gap-1 px-1.5 text-[11px] leading-none truncate transition-all cursor-pointer z-10 ${
                             isSolidBar
@@ -633,6 +616,8 @@ export const GoogleCalendarMonthView: React.FC<GoogleCalendarMonthViewProps> = (
                                 : ev.type === 'rebuttal'
                                 ? `[REB] ${ev.acronym}`
                                 : ev.shortLabel
+                              : ev.type === 'track'
+                              ? ev.shortLabel
                               : `${meta.shortTag} ${ev.acronym}`}
                           </span>
                         </button>
@@ -647,20 +632,20 @@ export const GoogleCalendarMonthView: React.FC<GoogleCalendarMonthViewProps> = (
       </main>
 
       {/* ==================== RIGHT GOOGLE WORKSPACE MINI RAIL ==================== */}
-      <aside className="hidden lg:flex flex-col items-center w-13 py-3 gap-3 bg-[#f8fafd] border-l border-[#eceff1] shrink-0">
+      <aside className="hidden lg:flex flex-col items-center w-12 py-3 gap-3 bg-[#f8fafd] border-l border-[#eceff1] shrink-0">
         <button
           onClick={() =>
             onOpenCreateEvent(`${year}-${String(monthIndex + 1).padStart(2, '0')}-15`)
           }
           className="w-9 h-9 rounded-full hover:bg-[#e8edf5] flex items-center justify-center text-[#1a73e8] cursor-pointer"
-          title="새 일정 추가"
+          title={t.addEvent}
         >
           <Plus className="w-5 h-5" />
         </button>
         <button
           onClick={onJumpAnnualMonths}
           className="w-9 h-9 rounded-full hover:bg-[#e8edf5] flex items-center justify-center text-[#444746] cursor-pointer"
-          title="12개월 연간 뷰로 돌아가기"
+          title={t.navAnnual}
         >
           <LayoutGrid className="w-4 h-4" />
         </button>
@@ -669,14 +654,14 @@ export const GoogleCalendarMonthView: React.FC<GoogleCalendarMonthViewProps> = (
           className={`w-9 h-9 rounded-full flex items-center justify-center cursor-pointer transition-colors ${
             starredOnly ? 'bg-[#fef7e0] text-[#f9ab00]' : 'hover:bg-[#e8edf5] text-[#444746]'
           }`}
-          title="관심 학회만 필터"
+          title={t.starred}
         >
           <Star className={`w-4 h-4 ${starredOnly ? 'fill-[#f9ab00]' : ''}`} />
         </button>
         <button
-          onClick={() => onExportMonthICS(currentMonthEvents)}
+          onClick={onOpenIcsModal}
           className="w-9 h-9 rounded-full hover:bg-[#e8edf5] flex items-center justify-center text-[#0b8043] cursor-pointer"
-          title="이번 달 일정 .ics 내보내기"
+          title={t.icsTitle}
         >
           <Download className="w-4 h-4" />
         </button>
@@ -689,6 +674,8 @@ export const GoogleCalendarMonthView: React.FC<GoogleCalendarMonthViewProps> = (
           onClick={() => setSelectedDayPopover(null)}
         >
           <div
+            role="dialog"
+            aria-modal="true"
             className="w-full max-w-md bg-white rounded-[24px] shadow-2xl border border-[#dadce0] overflow-hidden"
             onClick={(e) => e.stopPropagation()}
           >
@@ -696,11 +683,12 @@ export const GoogleCalendarMonthView: React.FC<GoogleCalendarMonthViewProps> = (
               <div className="flex items-center gap-2">
                 <CalendarIcon className="w-4 h-4 text-[#1a73e8]" />
                 <span className="text-[15px] font-semibold text-[#1f1f1f]">
-                  {formatFullKoDate(selectedDayPopover)} 일정 ({popoverEvents.length}건)
+                  {formatFullKoDate(selectedDayPopover)} {t.dayEventsTitle} ({popoverEvents.length})
                 </span>
               </div>
               <button
                 onClick={() => setSelectedDayPopover(null)}
+                aria-label="Close"
                 className="p-1.5 rounded-full hover:bg-[#e8edf5] text-[#444746] cursor-pointer"
               >
                 <X className="w-4 h-4" />
@@ -709,9 +697,7 @@ export const GoogleCalendarMonthView: React.FC<GoogleCalendarMonthViewProps> = (
 
             <div className="p-4 max-h-[60vh] overflow-y-auto space-y-2">
               {popoverEvents.length === 0 ? (
-                <div className="py-8 text-center text-[13px] text-[#5f6368]">
-                  등록된 학술대회 일정이 없습니다.
-                </div>
+                <div className="py-8 text-center text-[13px] text-[#5f6368]">{t.noDayEvents}</div>
               ) : (
                 popoverEvents.map((ev) => {
                   const meta = EVENT_TYPE_META[ev.type];
@@ -735,7 +721,7 @@ export const GoogleCalendarMonthView: React.FC<GoogleCalendarMonthViewProps> = (
                           </div>
                           <div className="text-[11px] text-[#5f6368]">
                             {formatRangeKo(ev.startDate, ev.endDate)}
-                            {ev.isEstimated ? ' · 2026 기준 예상' : ''}
+                            {ev.isEstimated ? ` · ${t.estimatedFull}` : ''}
                           </div>
                         </div>
                       </div>
@@ -760,7 +746,8 @@ export const GoogleCalendarMonthView: React.FC<GoogleCalendarMonthViewProps> = (
                 }}
                 className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-[12px] font-medium bg-[#1a73e8] hover:bg-[#1557b0] text-white cursor-pointer"
               >
-                <Plus className="w-3.5 h-3.5" />이 날짜에 일정 추가
+                <Plus className="w-3.5 h-3.5" />
+                {t.addEventOnDate}
               </button>
             </div>
           </div>
@@ -774,24 +761,29 @@ export const GoogleCalendarMonthView: React.FC<GoogleCalendarMonthViewProps> = (
           onClick={() => setSelectedCustomEvent(null)}
         >
           <div
+            role="dialog"
+            aria-modal="true"
             className="w-full max-w-sm bg-white rounded-[24px] shadow-2xl border border-[#dadce0] overflow-hidden"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-center justify-between px-5 py-3 bg-[#f8fafd] border-b border-[#eceff1]">
-              <span className="text-[12px] font-semibold text-[#5f6368]">내 일정 상세</span>
+              <span className="text-[12px] font-semibold text-[#5f6368]">
+                {t.customEventDetail}
+              </span>
               <div className="flex items-center gap-1">
                 <button
                   onClick={() => {
                     onDeleteCustomEvent(selectedCustomEvent.id);
                     setSelectedCustomEvent(null);
                   }}
+                  aria-label="Delete"
                   className="p-1.5 rounded-full hover:bg-[#fce8e6] text-[#d93025] cursor-pointer"
-                  title="일정 삭제"
                 >
                   <Trash2 className="w-4 h-4" />
                 </button>
                 <button
                   onClick={() => setSelectedCustomEvent(null)}
+                  aria-label="Close"
                   className="p-1.5 rounded-full hover:bg-[#e8edf5] text-[#444746] cursor-pointer"
                 >
                   <X className="w-4 h-4" />
