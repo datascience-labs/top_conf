@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { RefreshCw, ShieldCheck } from 'lucide-react';
+import { AcceptanceGuideView } from './components/AcceptanceGuideView';
 import { AnnualDirectoryView } from './components/AnnualDirectoryView';
 import { AnnualMonthsView } from './components/AnnualMonthsView';
 import { ConferenceDetailModal } from './components/ConferenceDetailModal';
@@ -274,6 +275,18 @@ export function App() {
             onToggleStar={handleToggleStar}
             onSelectConference={setSelectedConference}
             onJumpToMonth={handleOpenMonth}
+          />
+        )}
+
+        {activeView === 'rates-guide' && (
+          <AcceptanceGuideView
+            locale={locale}
+            conferences={filteredConferences}
+            referenceDate={referenceDate}
+            starredIds={starredIds}
+            onToggleStar={handleToggleStar}
+            onSelectConference={setSelectedConference}
+            onOpenMonth={handleOpenMonth}
           />
         )}
       </div>

@@ -25,7 +25,41 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 23.4,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Technical Track",
+        "trackEn": "Main Technical Track",
+        "rate": 23.4,
+        "year": 2025,
+        "noteKo": "약 3,032 / 12,957편",
+        "noteEn": "~3,032 / 12,957 papers"
+      },
+      {
+        "trackKo": "Special Track (AI4SI)",
+        "trackEn": "Special Track (AI4SI)",
+        "rate": 25.0,
+        "year": 2025
+      },
+      {
+        "trackKo": "Student Abstract & Poster",
+        "trackEn": "Student Abstract & Poster",
+        "rate": 36.0,
+        "year": 2025
+      },
+      {
+        "trackKo": "Demo 트랙",
+        "trackEn": "Demonstrations Track",
+        "rate": 45.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "aaai-2028",
@@ -78,6 +112,48 @@
         "nameEn": "Special Track (AI for Social Impact)",
         "deadline": "2027-07-27"
       }
+    ],
+    "mainAcceptanceRate": 23.4,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Technical Track",
+        "trackEn": "Main Technical Track",
+        "rate": 23.4,
+        "year": 2025,
+        "noteKo": "약 3,032 / 12,957편",
+        "noteEn": "~3,032 / 12,957 papers"
+      },
+      {
+        "trackKo": "Special Track (AI4SI)",
+        "trackEn": "Special Track (AI4SI)",
+        "rate": 25.0,
+        "year": 2025
+      },
+      {
+        "trackKo": "Student Abstract & Poster",
+        "trackEn": "Student Abstract & Poster",
+        "rate": 36.0,
+        "year": 2025
+      },
+      {
+        "trackKo": "Demo 트랙",
+        "trackEn": "Demonstrations Track",
+        "rate": 45.0,
+        "year": 2025
+      }
+    ],
+    "recommendation": {
+      "level": "undergrad-global",
+      "reasonKo": "Student Abstract & Poster 프로그램(~36%)이 학부 4학년·석사 초기 연구자를 위해 별도로 운영되어 첫 AI 최우수 학회 등재 경험으로 인기 높습니다.",
+      "reasonEn": "Dedicated Student Abstract & Poster program (~36%) specifically welcomes undergraduate and early graduate researchers.",
+      "recommendedTracksKo": "Student Abstract & Poster (~36%) · Demo (~45%)",
+      "recommendedTracksEn": "Student Abstract & Poster (~36%) · Demo (~45%)"
+    },
+    "audienceTags": [
+      "grad-top",
+      "undergrad-global"
     ]
   },
   {
@@ -109,7 +185,41 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 27.4,
+    "acceptanceRateYear": 2026,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (전체)",
+        "trackEn": "Main Track (Overall)",
+        "rate": 27.4,
+        "year": 2026,
+        "noteKo": "5,355 / 19,525편",
+        "noteEn": "5,355 / 19,525 papers"
+      },
+      {
+        "trackKo": "Oral 발표",
+        "trackEn": "Oral Presentation",
+        "rate": 1.4,
+        "year": 2026
+      },
+      {
+        "trackKo": "Spotlight 발표",
+        "trackEn": "Spotlight Presentation",
+        "rate": 4.8,
+        "year": 2026
+      },
+      {
+        "trackKo": "Workshop (평균)",
+        "trackEn": "Workshops (Avg.)",
+        "rate": 40.0,
+        "year": 2026
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "iclr-2028",
@@ -139,7 +249,48 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Estimated based on 2026 schedule pattern"
+    "basisNoteEn": "Estimated based on 2026 schedule pattern",
+    "mainAcceptanceRate": 27.4,
+    "acceptanceRateYear": 2026,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (전체)",
+        "trackEn": "Main Track (Overall)",
+        "rate": 27.4,
+        "year": 2026,
+        "noteKo": "5,355 / 19,525편",
+        "noteEn": "5,355 / 19,525 papers"
+      },
+      {
+        "trackKo": "Oral 발표",
+        "trackEn": "Oral Presentation",
+        "rate": 1.4,
+        "year": 2026
+      },
+      {
+        "trackKo": "Spotlight 발표",
+        "trackEn": "Spotlight Presentation",
+        "rate": 4.8,
+        "year": 2026
+      },
+      {
+        "trackKo": "Workshop (평균)",
+        "trackEn": "Workshops (Avg.)",
+        "rate": 40.0,
+        "year": 2026
+      }
+    ],
+    "recommendation": {
+      "level": "grad-top",
+      "reasonKo": "OpenReview 기반 투명한 리버털과 27.4% 채택률로 딥러닝·LLM·표현학습 대학원생이 하반기(9월 마감) 최우선으로 노리는 최우수 학회입니다.",
+      "reasonEn": "Transparent OpenReview discussion with 27.4% acceptance rate—top September target for deep learning & LLM grad students.",
+      "recommendedTracksKo": "Main Track (27.4%) · Workshops (~40%)",
+      "recommendedTracksEn": "Main Track (27.4%) · Workshops (~40%)"
+    },
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "icml-2027",
@@ -186,6 +337,47 @@
         "nameEn": "Workshop Proposals",
         "deadline": "2027-02-15"
       }
+    ],
+    "mainAcceptanceRate": 26.9,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (전체)",
+        "trackEn": "Main Track (Overall)",
+        "rate": 26.9,
+        "year": 2025,
+        "noteKo": "3,260 / 12,107편",
+        "noteEn": "3,260 / 12,107 papers"
+      },
+      {
+        "trackKo": "Oral 발표",
+        "trackEn": "Oral Presentation",
+        "rate": 1.0,
+        "year": 2025
+      },
+      {
+        "trackKo": "Spotlight 발표",
+        "trackEn": "Spotlight Presentation",
+        "rate": 2.6,
+        "year": 2025
+      },
+      {
+        "trackKo": "Position Paper 트랙",
+        "trackEn": "Position Papers",
+        "rate": 24.0,
+        "year": 2025
+      }
+    ],
+    "recommendation": {
+      "level": "grad-top",
+      "reasonKo": "BK21 IF 4 · CORE A* · CCF A 기계학습 최상위 플래그십. 최근 채택률 26.9%로 1월 마감 후 4월 리버털을 통해 박사·석사 핵심 논문 실적 확보에 최적입니다.",
+      "reasonEn": "Flagship ML venue (BK21 IF 4 / CORE A* / CCF A) with 26.9% acceptance rate and structured April rebuttal.",
+      "recommendedTracksKo": "Main Track (26.9%) · Position Papers · Workshops",
+      "recommendedTracksEn": "Main Track (26.9%) · Position Papers · Workshops"
+    },
+    "audienceTags": [
+      "grad-top"
     ]
   },
   {
@@ -233,6 +425,53 @@
         "nameEn": "Demos & Competitions Track",
         "deadline": "2027-06-15"
       }
+    ],
+    "mainAcceptanceRate": 24.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (전체)",
+        "trackEn": "Main Track (Overall)",
+        "rate": 24.5,
+        "year": 2025,
+        "noteKo": "5,290 / 21,575편",
+        "noteEn": "5,290 / 21,575 papers"
+      },
+      {
+        "trackKo": "Oral 발표",
+        "trackEn": "Oral Presentation",
+        "rate": 0.4,
+        "year": 2025
+      },
+      {
+        "trackKo": "Spotlight 발표",
+        "trackEn": "Spotlight Presentation",
+        "rate": 3.2,
+        "year": 2025
+      },
+      {
+        "trackKo": "Datasets & Benchmarks",
+        "trackEn": "Datasets & Benchmarks",
+        "rate": 25.3,
+        "year": 2025
+      },
+      {
+        "trackKo": "Workshop (평균)",
+        "trackEn": "Workshops (Avg.)",
+        "rate": 38.0,
+        "year": 2025
+      }
+    ],
+    "recommendation": {
+      "level": "grad-top",
+      "reasonKo": "AI/ML 최고 권위 학회(24.5%). Main Track 외에도 Datasets & Benchmarks(25.3%) 트랙은 데이터사이언스·벤치마크 중심 연구실 대학원생에게 특히 강추합니다.",
+      "reasonEn": "Premier AI/ML venue (24.5%). Datasets & Benchmarks track (25.3%) is especially strong for data-centric graduate research.",
+      "recommendedTracksKo": "Main Track (24.5%) · Datasets & Benchmarks (25.3%)",
+      "recommendedTracksEn": "Main Track (24.5%) · Datasets & Benchmarks (25.3%)"
+    },
+    "audienceTags": [
+      "grad-top"
     ]
   },
   {
@@ -287,6 +526,39 @@
         "nameEn": "Doctoral Consortium",
         "deadline": "2027-03-15"
       }
+    ],
+    "mainAcceptanceRate": 19.3,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 19.3,
+        "year": 2025
+      },
+      {
+        "trackKo": "Special Track (AI4Good/Survey)",
+        "trackEn": "Special Track",
+        "rate": 21.5,
+        "year": 2025
+      },
+      {
+        "trackKo": "Demo 트랙",
+        "trackEn": "Demonstrations Track",
+        "rate": 40.0,
+        "year": 2025
+      },
+      {
+        "trackKo": "Doctoral Consortium",
+        "trackEn": "Doctoral Consortium",
+        "rate": 48.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top",
+      "undergrad-global"
     ]
   },
   {
@@ -316,7 +588,27 @@
     "coreRank": "A",
     "ccfRank": "B",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 31.3,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 31.3,
+        "year": 2025
+      },
+      {
+        "trackKo": "Oral 발표",
+        "trackEn": "Oral Presentation",
+        "rate": 2.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
   },
   {
     "id": "aistats-2028",
@@ -345,7 +637,27 @@
     "coreRank": "A",
     "ccfRank": "B",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Estimated based on 2026 schedule pattern"
+    "basisNoteEn": "Estimated based on 2026 schedule pattern",
+    "mainAcceptanceRate": 31.3,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 31.3,
+        "year": 2025
+      },
+      {
+        "trackKo": "Oral 발표",
+        "trackEn": "Oral Presentation",
+        "rate": 2.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
   },
   {
     "id": "aamas-2027",
@@ -374,7 +686,33 @@
     "coreRank": "A*",
     "ccfRank": "B",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 24.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Full Paper Track",
+        "trackEn": "Full Papers",
+        "rate": 24.5,
+        "year": 2025
+      },
+      {
+        "trackKo": "Extended Abstract",
+        "trackEn": "Extended Abstracts",
+        "rate": 42.0,
+        "year": 2025
+      },
+      {
+        "trackKo": "Demo Track",
+        "trackEn": "Demo Track",
+        "rate": 48.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "aamas-2028",
@@ -403,7 +741,33 @@
     "coreRank": "A*",
     "ccfRank": "B",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Estimated based on 2026 schedule pattern"
+    "basisNoteEn": "Estimated based on 2026 schedule pattern",
+    "mainAcceptanceRate": 24.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Full Paper Track",
+        "trackEn": "Full Papers",
+        "rate": 24.5,
+        "year": 2025
+      },
+      {
+        "trackKo": "Extended Abstract",
+        "trackEn": "Extended Abstracts",
+        "rate": 42.0,
+        "year": 2025
+      },
+      {
+        "trackKo": "Demo Track",
+        "trackEn": "Demo Track",
+        "rate": 48.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "uai-2027",
@@ -433,7 +797,21 @@
     "coreRank": "A",
     "ccfRank": "B",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 27.8,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 27.8,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
   },
   {
     "id": "colt-2027",
@@ -461,7 +839,21 @@
     "coreRank": "A*",
     "ccfRank": "B",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 29.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 29.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "kr-2027",
@@ -492,7 +884,27 @@
     "coreRank": "A*",
     "ccfRank": "B",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 28.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 28.0,
+        "year": 2025
+      },
+      {
+        "trackKo": "Short Paper",
+        "trackEn": "Short Papers",
+        "rate": 32.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "ecml-pkdd-2027",
@@ -523,7 +935,33 @@
     "coreRank": "A",
     "ccfRank": "B",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 24.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Research Track",
+        "trackEn": "Research Track",
+        "rate": 24.0,
+        "year": 2025
+      },
+      {
+        "trackKo": "Applied Data Science",
+        "trackEn": "Applied Data Science",
+        "rate": 26.5,
+        "year": 2025
+      },
+      {
+        "trackKo": "Demo Track",
+        "trackEn": "Demo Track",
+        "rate": 44.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
   },
   {
     "id": "cvpr-2027",
@@ -570,6 +1008,47 @@
         "nameEn": "Demo Track Submission",
         "deadline": "2027-03-18"
       }
+    ],
+    "mainAcceptanceRate": 22.1,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (전체)",
+        "trackEn": "Main Track (Overall)",
+        "rate": 22.1,
+        "year": 2025,
+        "noteKo": "2,878 / 13,008편",
+        "noteEn": "2,878 / 13,008 papers"
+      },
+      {
+        "trackKo": "Oral 발표",
+        "trackEn": "Oral Presentation",
+        "rate": 0.8,
+        "year": 2025
+      },
+      {
+        "trackKo": "Highlight 발표",
+        "trackEn": "Highlight Presentation",
+        "rate": 2.8,
+        "year": 2025
+      },
+      {
+        "trackKo": "Demo / Workshop (평균)",
+        "trackEn": "Demo / Workshops (Avg.)",
+        "rate": 38.0,
+        "year": 2025
+      }
+    ],
+    "recommendation": {
+      "level": "grad-top",
+      "reasonKo": "컴퓨터 비전·멀티모달 AI 부동의 1위(22.1%). 대학원생은 Main Track을 목표로 하고, 석사 초기·학부 연구생은 Workshop(~38%)·Demo 트랙을 병행하기 좋습니다.",
+      "reasonEn": "#1 Computer Vision & Multimodal AI flagship (22.1%); Workshops (~38%) & Demos offer strong stepping stones.",
+      "recommendedTracksKo": "Main Track (22.1%) · Workshops (~38%) · Demo",
+      "recommendedTracksEn": "Main Track (22.1%) · Workshops (~38%) · Demo"
+    },
+    "audienceTags": [
+      "grad-top"
     ]
   },
   {
@@ -597,7 +1076,41 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Estimated based on 2026 schedule pattern"
+    "basisNoteEn": "Estimated based on 2026 schedule pattern",
+    "mainAcceptanceRate": 22.1,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (전체)",
+        "trackEn": "Main Track (Overall)",
+        "rate": 22.1,
+        "year": 2025,
+        "noteKo": "2,878 / 13,008편",
+        "noteEn": "2,878 / 13,008 papers"
+      },
+      {
+        "trackKo": "Oral 발표",
+        "trackEn": "Oral Presentation",
+        "rate": 0.8,
+        "year": 2025
+      },
+      {
+        "trackKo": "Highlight 발표",
+        "trackEn": "Highlight Presentation",
+        "rate": 2.8,
+        "year": 2025
+      },
+      {
+        "trackKo": "Demo / Workshop (평균)",
+        "trackEn": "Demo / Workshops (Avg.)",
+        "rate": 38.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "iccv-2027",
@@ -645,6 +1158,33 @@
         "nameEn": "Demo Track",
         "deadline": "2027-07-09"
       }
+    ],
+    "mainAcceptanceRate": 24.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 24.0,
+        "year": 2025
+      },
+      {
+        "trackKo": "Oral / Highlight",
+        "trackEn": "Oral / Highlight",
+        "rate": 3.5,
+        "year": 2025
+      },
+      {
+        "trackKo": "Workshop (평균)",
+        "trackEn": "Workshops (Avg.)",
+        "rate": 36.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top",
+      "undergrad-global"
     ]
   },
   {
@@ -673,7 +1213,27 @@
     "coreRank": "A",
     "ccfRank": "C",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 33.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (Algorithms/Apps)",
+        "trackEn": "Main Track",
+        "rate": 33.5,
+        "year": 2025
+      },
+      {
+        "trackKo": "Workshop (평균)",
+        "trackEn": "Workshops (Avg.)",
+        "rate": 45.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
   },
   {
     "id": "wacv-2028",
@@ -702,7 +1262,34 @@
     "coreRank": "A",
     "ccfRank": "C",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Estimated based on 2026 schedule pattern"
+    "basisNoteEn": "Estimated based on 2026 schedule pattern",
+    "mainAcceptanceRate": 33.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (Algorithms/Apps)",
+        "trackEn": "Main Track",
+        "rate": 33.5,
+        "year": 2025
+      },
+      {
+        "trackKo": "Workshop (평균)",
+        "trackEn": "Workshops (Avg.)",
+        "rate": 45.0,
+        "year": 2025
+      }
+    ],
+    "recommendation": {
+      "level": "grad-strategic",
+      "reasonKo": "CVPR/ICCV 대비 채택률(33.5%)이 높고 응용 비전·실세계 문제 해결에 우호적이어서 석사과정 비전 연구자의 전략적 타깃으로 인기 높습니다.",
+      "reasonEn": "Higher acceptance rate (33.5%) than CVPR/ICCV with strong focus on applied computer vision—ideal strategic MS target.",
+      "recommendedTracksKo": "Main Track (33.5%) · Round 1/2",
+      "recommendedTracksEn": "Main Track (33.5%) · Round 1/2"
+    },
+    "audienceTags": [
+      "grad-strategic"
+    ]
   },
   {
     "id": "miccai-2027",
@@ -733,7 +1320,27 @@
     "coreRank": "A",
     "ccfRank": "B",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 29.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 29.0,
+        "year": 2025
+      },
+      {
+        "trackKo": "Early Accept",
+        "trackEn": "Early Accept",
+        "rate": 9.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
   },
   {
     "id": "bmvc-2027",
@@ -763,7 +1370,21 @@
     "coreRank": "A",
     "ccfRank": "C",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Estimated based on 2026 schedule pattern"
+    "basisNoteEn": "Estimated based on 2026 schedule pattern",
+    "mainAcceptanceRate": 31.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 31.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
   },
   {
     "id": "acl-2027",
@@ -825,6 +1446,54 @@
         "nameEn": "Industry Track",
         "deadline": "2027-03-15"
       }
+    ],
+    "mainAcceptanceRate": 20.3,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Conference",
+        "trackEn": "Main Conference",
+        "rate": 20.3,
+        "year": 2025
+      },
+      {
+        "trackKo": "Findings (추가 채택)",
+        "trackEn": "Findings (Additional)",
+        "rate": 18.2,
+        "year": 2025,
+        "noteKo": "Main+Findings 합산 약 38.5%",
+        "noteEn": "Main + Findings ~38.5% combined"
+      },
+      {
+        "trackKo": "System Demonstrations",
+        "trackEn": "System Demonstrations",
+        "rate": 41.0,
+        "year": 2025
+      },
+      {
+        "trackKo": "Student Research Workshop (SRW)",
+        "trackEn": "Student Research Workshop (SRW)",
+        "rate": 48.0,
+        "year": 2025
+      },
+      {
+        "trackKo": "Industry Track",
+        "trackEn": "Industry Track",
+        "rate": 31.0,
+        "year": 2025
+      }
+    ],
+    "recommendation": {
+      "level": "undergrad-global",
+      "reasonKo": "2027년 일본 교토 개최로 이동 부담이 적고, Student Research Workshop(SRW, ~48%)·System Demo(~41%)·Findings(합산 ~38.5%)까지 트랙 선택지가 매우 넓습니다.",
+      "reasonEn": "Hosted nearby in Kyoto, Japan with high-opportunity Student Research Workshop (~48%), System Demos (~41%), and Findings (~38.5% combined).",
+      "recommendedTracksKo": "SRW (학생 워크숍 ~48%) · System Demo (~41%) · Findings",
+      "recommendedTracksEn": "SRW (~48%) · System Demo (~41%) · Findings"
+    },
+    "audienceTags": [
+      "grad-top",
+      "undergrad-global"
     ]
   },
   {
@@ -873,6 +1542,47 @@
         "nameEn": "System Demonstrations Track",
         "deadline": "2027-07-15"
       }
+    ],
+    "mainAcceptanceRate": 21.8,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Conference",
+        "trackEn": "Main Conference",
+        "rate": 21.8,
+        "year": 2025
+      },
+      {
+        "trackKo": "Findings (추가 채택)",
+        "trackEn": "Findings (Additional)",
+        "rate": 19.5,
+        "year": 2025,
+        "noteKo": "Main+Findings 합산 약 41.3%",
+        "noteEn": "Main + Findings ~41.3% combined"
+      },
+      {
+        "trackKo": "Industry Track",
+        "trackEn": "Industry Track",
+        "rate": 32.0,
+        "year": 2025
+      },
+      {
+        "trackKo": "System Demonstrations",
+        "trackEn": "System Demonstrations",
+        "rate": 42.0,
+        "year": 2025
+      }
+    ],
+    "recommendation": {
+      "level": "grad-strategic",
+      "reasonKo": "ARR 롤링 심사와 Main(21.8%)+Findings(19.5%) 이중 채택 구조 덕분에 석사 2년 내 고품질 NLP/LLM 국제 실적을 안정적으로 확보하기 좋습니다.",
+      "reasonEn": "ARR rolling review + Main (21.8%) & Findings (19.5%) dual acceptance gives MS/PhD students strong publication predictability.",
+      "recommendedTracksKo": "Main (21.8%) · Findings (+19.5%) · Industry (32%)",
+      "recommendedTracksEn": "Main (21.8%) · Findings (+19.5%) · Industry (32%)"
+    },
+    "audienceTags": [
+      "grad-strategic"
     ]
   },
   {
@@ -920,6 +1630,39 @@
         "nameEn": "Student Research Workshop",
         "deadline": "2027-01-25"
       }
+    ],
+    "mainAcceptanceRate": 23.2,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Conference",
+        "trackEn": "Main Conference",
+        "rate": 23.2,
+        "year": 2025
+      },
+      {
+        "trackKo": "Findings",
+        "trackEn": "Findings",
+        "rate": 20.4,
+        "year": 2025
+      },
+      {
+        "trackKo": "System Demonstrations",
+        "trackEn": "System Demonstrations",
+        "rate": 43.0,
+        "year": 2025
+      },
+      {
+        "trackKo": "Student Research Workshop",
+        "trackEn": "Student Research Workshop",
+        "rate": 50.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic",
+      "undergrad-global"
     ]
   },
   {
@@ -947,7 +1690,27 @@
     "coreRank": "A",
     "ccfRank": "C",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 24.8,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Conference",
+        "trackEn": "Main Conference",
+        "rate": 24.8,
+        "year": 2025
+      },
+      {
+        "trackKo": "Findings",
+        "trackEn": "Findings",
+        "rate": 21.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
   },
   {
     "id": "coling-2027",
@@ -975,7 +1738,27 @@
     "coreRank": "B",
     "ccfRank": "B",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 31.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 31.5,
+        "year": 2025
+      },
+      {
+        "trackKo": "Demo / Industry",
+        "trackEn": "Demo / Industry",
+        "rate": 45.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
   },
   {
     "id": "colm-2027",
@@ -1006,7 +1789,21 @@
     "coreRank": "A",
     "ccfRank": "B",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Estimated based on 2026 schedule pattern"
+    "basisNoteEn": "Estimated based on 2026 schedule pattern",
+    "mainAcceptanceRate": 30.2,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 30.2,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
   },
   {
     "id": "interspeech-2027",
@@ -1036,7 +1833,34 @@
     "coreRank": "A",
     "ccfRank": "C",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 47.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 47.5,
+        "year": 2025
+      },
+      {
+        "trackKo": "Show & Tell (Demo)",
+        "trackEn": "Show & Tell (Demo)",
+        "rate": 55.0,
+        "year": 2025
+      }
+    ],
+    "recommendation": {
+      "level": "grad-strategic",
+      "reasonKo": "음성·오디오 AI 대표 국제학회(CORE A / BK21 IF 2)로 채택률이 47.5%로 안정적이어서 석사 1~2년차 국제 학회 실적 확보에 매우 유리합니다.",
+      "reasonEn": "Leading Speech & Audio AI venue (CORE A) with a healthy 47.5% acceptance rate—very accessible for MS researchers.",
+      "recommendedTracksKo": "Main Track (47.5%) · Show & Tell Demo (55%)",
+      "recommendedTracksEn": "Main Track (47.5%) · Show & Tell Demo (55%)"
+    },
+    "audienceTags": [
+      "grad-strategic"
+    ]
   },
   {
     "id": "icassp-2027",
@@ -1064,7 +1888,21 @@
     "coreRank": "B",
     "ccfRank": "B",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 45.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 45.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
   },
   {
     "id": "icassp-2028",
@@ -1090,7 +1928,21 @@
     "coreRank": "B",
     "ccfRank": "B",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Estimated based on 2026 schedule pattern"
+    "basisNoteEn": "Estimated based on 2026 schedule pattern",
+    "mainAcceptanceRate": 45.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 45.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
   },
   {
     "id": "kdd-2027",
@@ -1146,6 +1998,47 @@
         "nameEn": "PhD Consortium",
         "deadline": "2027-04-22"
       }
+    ],
+    "mainAcceptanceRate": 18.7,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Research Track",
+        "trackEn": "Research Track",
+        "rate": 18.7,
+        "year": 2025,
+        "noteKo": "552 / 2,955편 (2026 초기 ~21%)",
+        "noteEn": "552 / 2,955 papers (~21% in 2026)"
+      },
+      {
+        "trackKo": "Applied Data Science (ADS)",
+        "trackEn": "Applied Data Science (ADS)",
+        "rate": 19.0,
+        "year": 2025
+      },
+      {
+        "trackKo": "Datasets & Benchmarks",
+        "trackEn": "Datasets & Benchmarks",
+        "rate": 22.5,
+        "year": 2025
+      },
+      {
+        "trackKo": "Demo / PhD Consortium",
+        "trackEn": "Demo / PhD Consortium",
+        "rate": 40.0,
+        "year": 2025
+      }
+    ],
+    "recommendation": {
+      "level": "grad-top",
+      "reasonKo": "데이터사이언스·데이터마이닝 최고 권위(BK21 IF 4). Research(18.7%)와 Applied Data Science(19.0%), Datasets & Benchmarks(22.5%)까지 연 2회 사이클로 운영됩니다.",
+      "reasonEn": "Premier Data Science & Data Mining venue with two annual cycles across Research (18.7%), ADS (19.0%), and Datasets (22.5%).",
+      "recommendedTracksKo": "Research (18.7%) · ADS (19.0%) · Datasets & Benchmarks (22.5%)",
+      "recommendedTracksEn": "Research (18.7%) · ADS (19.0%) · Datasets & Benchmarks (22.5%)"
+    },
+    "audienceTags": [
+      "grad-top"
     ]
   },
   {
@@ -1176,7 +2069,41 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Estimated based on 2026 schedule pattern"
+    "basisNoteEn": "Estimated based on 2026 schedule pattern",
+    "mainAcceptanceRate": 18.7,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Research Track",
+        "trackEn": "Research Track",
+        "rate": 18.7,
+        "year": 2025,
+        "noteKo": "552 / 2,955편 (2026 초기 ~21%)",
+        "noteEn": "552 / 2,955 papers (~21% in 2026)"
+      },
+      {
+        "trackKo": "Applied Data Science (ADS)",
+        "trackEn": "Applied Data Science (ADS)",
+        "rate": 19.0,
+        "year": 2025
+      },
+      {
+        "trackKo": "Datasets & Benchmarks",
+        "trackEn": "Datasets & Benchmarks",
+        "rate": 22.5,
+        "year": 2025
+      },
+      {
+        "trackKo": "Demo / PhD Consortium",
+        "trackEn": "Demo / PhD Consortium",
+        "rate": 40.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "www-2027",
@@ -1231,6 +2158,41 @@
         "nameEn": "Resource & Industry Innovation Showcase",
         "deadline": "2027-01-07"
       }
+    ],
+    "mainAcceptanceRate": 20.1,
+    "acceptanceRateYear": 2026,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Research Track",
+        "trackEn": "Research Track",
+        "rate": 20.1,
+        "year": 2026,
+        "noteKo": "678 / 3,370편",
+        "noteEn": "678 / 3,370 papers"
+      },
+      {
+        "trackKo": "Short Papers Track",
+        "trackEn": "Short Papers Track",
+        "rate": 24.5,
+        "year": 2026
+      },
+      {
+        "trackKo": "Industry / Resource Track",
+        "trackEn": "Industry / Resource Track",
+        "rate": 28.0,
+        "year": 2026
+      },
+      {
+        "trackKo": "Demo Track",
+        "trackEn": "Demo Track",
+        "rate": 38.5,
+        "year": 2026
+      }
+    ],
+    "audienceTags": [
+      "grad-top",
+      "undergrad-global"
     ]
   },
   {
@@ -1258,7 +2220,41 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Estimated based on 2026 schedule pattern"
+    "basisNoteEn": "Estimated based on 2026 schedule pattern",
+    "mainAcceptanceRate": 20.1,
+    "acceptanceRateYear": 2026,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Research Track",
+        "trackEn": "Research Track",
+        "rate": 20.1,
+        "year": 2026,
+        "noteKo": "678 / 3,370편",
+        "noteEn": "678 / 3,370 papers"
+      },
+      {
+        "trackKo": "Short Papers Track",
+        "trackEn": "Short Papers Track",
+        "rate": 24.5,
+        "year": 2026
+      },
+      {
+        "trackKo": "Industry / Resource Track",
+        "trackEn": "Industry / Resource Track",
+        "rate": 28.0,
+        "year": 2026
+      },
+      {
+        "trackKo": "Demo Track",
+        "trackEn": "Demo Track",
+        "rate": 38.5,
+        "year": 2026
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "sigir-2027",
@@ -1315,6 +2311,50 @@
         "nameEn": "Doctoral Colloquium",
         "deadline": "2027-02-26"
       }
+    ],
+    "mainAcceptanceRate": 18.3,
+    "acceptanceRateYear": 2026,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Full Paper Track",
+        "trackEn": "Full Paper Track",
+        "rate": 18.3,
+        "year": 2026,
+        "noteKo": "233 / 1,271편 (2025년 22.3%)",
+        "noteEn": "233 / 1,271 papers (22.3% in 2025)"
+      },
+      {
+        "trackKo": "Short Paper Track",
+        "trackEn": "Short Paper Track",
+        "rate": 32.7,
+        "year": 2026,
+        "noteKo": "149 / 455편",
+        "noteEn": "149 / 455 papers"
+      },
+      {
+        "trackKo": "Demo / Resource Track",
+        "trackEn": "Demo / Resource Track",
+        "rate": 42.0,
+        "year": 2026
+      },
+      {
+        "trackKo": "Doctoral Colloquium",
+        "trackEn": "Doctoral Colloquium",
+        "rate": 55.0,
+        "year": 2026
+      }
+    ],
+    "recommendation": {
+      "level": "undergrad-global",
+      "reasonKo": "Full Paper(18.3%)는 최상위 난이도지만, Short Paper(32.7%) 및 Demo(42%) 트랙은 시스템 구현력이 좋은 학부 4학년·석사 1년차의 첫 국제 톱티어 도전으로 최적입니다.",
+      "reasonEn": "While Full Papers (18.3%) are highly selective, Short Papers (32.7%) and Demos (42%) are awesome global entry points for strong 4th-year undergrads & 1st-year MS students.",
+      "recommendedTracksKo": "Short Paper (32.7%) · Demo/Resource (42%)",
+      "recommendedTracksEn": "Short Paper (32.7%) · Demo/Resource (42%)"
+    },
+    "audienceTags": [
+      "grad-top",
+      "undergrad-global"
     ]
   },
   {
@@ -1361,6 +2401,33 @@
         "nameEn": "Student Research Competition (SRC)",
         "deadline": "2027-02-20"
       }
+    ],
+    "mainAcceptanceRate": 22.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Research Track (분기 라운드)",
+        "trackEn": "Research Track (Quarterly)",
+        "rate": 22.0,
+        "year": 2025
+      },
+      {
+        "trackKo": "Demo Track",
+        "trackEn": "Demo Track",
+        "rate": 36.0,
+        "year": 2025
+      },
+      {
+        "trackKo": "Student Research Competition",
+        "trackEn": "Student Research Competition",
+        "rate": 45.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top",
+      "undergrad-global"
     ]
   },
   {
@@ -1389,7 +2456,33 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 22.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Research Track (분기 라운드)",
+        "trackEn": "Research Track (Quarterly)",
+        "rate": 22.0,
+        "year": 2025
+      },
+      {
+        "trackKo": "Demo Track",
+        "trackEn": "Demo Track",
+        "rate": 36.0,
+        "year": 2025
+      },
+      {
+        "trackKo": "Student Research Competition",
+        "trackEn": "Student Research Competition",
+        "rate": 45.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "vldb-2027",
@@ -1442,6 +2535,39 @@
         "nameEn": "VLDB PhD Workshop",
         "deadline": "2027-04-30"
       }
+    ],
+    "mainAcceptanceRate": 21.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Research Track (PVLDB)",
+        "trackEn": "Research Track (PVLDB)",
+        "rate": 21.5,
+        "year": 2025
+      },
+      {
+        "trackKo": "Industrial Track",
+        "trackEn": "Industrial Track",
+        "rate": 28.0,
+        "year": 2025
+      },
+      {
+        "trackKo": "Demo Track",
+        "trackEn": "Demo Track",
+        "rate": 38.0,
+        "year": 2025
+      },
+      {
+        "trackKo": "PhD Workshop",
+        "trackEn": "PhD Workshop",
+        "rate": 50.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top",
+      "undergrad-global"
     ]
   },
   {
@@ -1472,7 +2598,27 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 23.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Research Track",
+        "trackEn": "Research Track",
+        "rate": 23.5,
+        "year": 2025
+      },
+      {
+        "trackKo": "Demo / Industry",
+        "trackEn": "Demo / Industry",
+        "rate": 36.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "icde-2028-r1",
@@ -1501,7 +2647,27 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Estimated based on 2026 schedule pattern"
+    "basisNoteEn": "Estimated based on 2026 schedule pattern",
+    "mainAcceptanceRate": 23.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Research Track",
+        "trackEn": "Research Track",
+        "rate": 23.5,
+        "year": 2025
+      },
+      {
+        "trackKo": "Demo / Industry",
+        "trackEn": "Demo / Industry",
+        "rate": 36.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "cikm-2027",
@@ -1549,6 +2715,46 @@
         "nameEn": "Demo & Resource Track",
         "deadline": "2027-06-06"
       }
+    ],
+    "mainAcceptanceRate": 23.2,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Full Research Paper",
+        "trackEn": "Full Research Papers",
+        "rate": 23.2,
+        "year": 2025
+      },
+      {
+        "trackKo": "Applied Research Track",
+        "trackEn": "Applied Research Track",
+        "rate": 26.0,
+        "year": 2025
+      },
+      {
+        "trackKo": "Short Paper Track",
+        "trackEn": "Short Papers",
+        "rate": 28.5,
+        "year": 2025
+      },
+      {
+        "trackKo": "Demo / Resource Track",
+        "trackEn": "Demo / Resource Track",
+        "rate": 42.0,
+        "year": 2025
+      }
+    ],
+    "recommendation": {
+      "level": "grad-strategic",
+      "reasonKo": "BK21 IF 3 · CORE A 데이터마이닝/IR 핵심 학회. Full(23.2%)·Applied(26%)·Short(28.5%)·Demo(42%) 트랙이 모두 갖춰져 석사생 첫 주저자 논문으로 가성비가 뛰어납니다.",
+      "reasonEn": "BK21 IF 3 / CORE A venue with Full (23.2%), Applied (26%), Short (28.5%), and Demo (42%) tracks—excellent first-author MS target.",
+      "recommendedTracksKo": "Full (23.2%) · Short (28.5%) · Demo (42%)",
+      "recommendedTracksEn": "Full (23.2%) · Short (28.5%) · Demo (42%)"
+    },
+    "audienceTags": [
+      "grad-strategic",
+      "undergrad-global"
     ]
   },
   {
@@ -1577,7 +2783,27 @@
     "coreRank": "A*",
     "ccfRank": "B",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 18.2,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Full Paper Track",
+        "trackEn": "Full Papers",
+        "rate": 18.2,
+        "year": 2025
+      },
+      {
+        "trackKo": "Demo Track",
+        "trackEn": "Demo Track",
+        "rate": 38.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "wsdm-2028",
@@ -1605,7 +2831,27 @@
     "coreRank": "A*",
     "ccfRank": "B",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Estimated based on 2026 schedule pattern"
+    "basisNoteEn": "Estimated based on 2026 schedule pattern",
+    "mainAcceptanceRate": 18.2,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Full Paper Track",
+        "trackEn": "Full Papers",
+        "rate": 18.2,
+        "year": 2025
+      },
+      {
+        "trackKo": "Demo Track",
+        "trackEn": "Demo Track",
+        "rate": 38.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "icdm-2027",
@@ -1633,7 +2879,29 @@
     "coreRank": "A*",
     "ccfRank": "B",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 19.8,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Regular + Short (전체)",
+        "trackEn": "Regular + Short (Total)",
+        "rate": 19.8,
+        "year": 2025,
+        "noteKo": "Regular ~10% + Short ~10%",
+        "noteEn": "Regular ~10% + Short ~10%"
+      },
+      {
+        "trackKo": "Regular Paper만",
+        "trackEn": "Regular Papers Only",
+        "rate": 10.2,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "recsys-2027",
@@ -1680,6 +2948,46 @@
         "nameEn": "Demo & Late-Breaking Results",
         "deadline": "2027-06-10"
       }
+    ],
+    "mainAcceptanceRate": 22.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Full / Short Papers",
+        "trackEn": "Full / Short Papers",
+        "rate": 22.5,
+        "year": 2025
+      },
+      {
+        "trackKo": "Late-Breaking Results (LBR)",
+        "trackEn": "Late-Breaking Results",
+        "rate": 38.0,
+        "year": 2025
+      },
+      {
+        "trackKo": "Demo Track",
+        "trackEn": "Demo Track",
+        "rate": 45.0,
+        "year": 2025
+      },
+      {
+        "trackKo": "Doctoral Symposium",
+        "trackEn": "Doctoral Symposium",
+        "rate": 50.0,
+        "year": 2025
+      }
+    ],
+    "recommendation": {
+      "level": "grad-strategic",
+      "reasonKo": "추천시스템·개인화 AI 최고 전문 학회(CORE A / BK21 IF 2). Full(22.5%) 외에 Late-Breaking Results(38%)·Demo(45%) 트랙이 활발합니다.",
+      "reasonEn": "Leading Recommender Systems venue (CORE A) with active Late-Breaking Results (38%) and Demo (45%) tracks.",
+      "recommendedTracksKo": "Full (22.5%) · LBR (38%) · Demo (45%)",
+      "recommendedTracksEn": "Full (22.5%) · LBR (38%) · Demo (45%)"
+    },
+    "audienceTags": [
+      "grad-strategic",
+      "undergrad-global"
     ]
   },
   {
@@ -1707,7 +3015,21 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 26.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Research Track",
+        "trackEn": "Research Track",
+        "rate": 26.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "edbt-2027",
@@ -1734,7 +3056,21 @@
     "coreRank": "A",
     "ccfRank": "B",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 24.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Research Track",
+        "trackEn": "Research Track",
+        "rate": 24.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
   },
   {
     "id": "ecir-2027",
@@ -1762,7 +3098,27 @@
     "coreRank": "A",
     "ccfRank": "C",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 27.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Full Papers",
+        "trackEn": "Full Papers",
+        "rate": 27.0,
+        "year": 2025
+      },
+      {
+        "trackKo": "Short Papers",
+        "trackEn": "Short Papers",
+        "rate": 33.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
   },
   {
     "id": "pakdd-2027",
@@ -1790,7 +3146,21 @@
     "coreRank": "A",
     "ccfRank": "C",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 26.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 26.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
   },
   {
     "id": "osdi-2027",
@@ -1821,7 +3191,21 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 16.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 16.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "osdi-2028",
@@ -1848,7 +3232,21 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Estimated based on 2026 schedule pattern"
+    "basisNoteEn": "Estimated based on 2026 schedule pattern",
+    "mainAcceptanceRate": 16.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 16.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "sosp-2027",
@@ -1879,7 +3277,21 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Estimated based on 2026 schedule pattern"
+    "basisNoteEn": "Estimated based on 2026 schedule pattern",
+    "mainAcceptanceRate": 17.2,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 17.2,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "asplos-2027",
@@ -1907,7 +3319,21 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 20.8,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 20.8,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "asplos-2028",
@@ -1934,7 +3360,21 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Estimated based on 2026 schedule pattern"
+    "basisNoteEn": "Estimated based on 2026 schedule pattern",
+    "mainAcceptanceRate": 20.8,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 20.8,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "isca-2027",
@@ -1965,7 +3405,21 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 19.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 19.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "isca-2028",
@@ -1992,7 +3446,21 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Estimated based on 2026 schedule pattern"
+    "basisNoteEn": "Estimated based on 2026 schedule pattern",
+    "mainAcceptanceRate": 19.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 19.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "micro-2027",
@@ -2023,7 +3491,21 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Estimated based on 2026 schedule pattern"
+    "basisNoteEn": "Estimated based on 2026 schedule pattern",
+    "mainAcceptanceRate": 21.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 21.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "hpca-2027",
@@ -2051,7 +3533,21 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 21.4,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 21.4,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "hpca-2028",
@@ -2081,7 +3577,21 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Estimated based on 2026 schedule pattern"
+    "basisNoteEn": "Estimated based on 2026 schedule pattern",
+    "mainAcceptanceRate": 21.4,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 21.4,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "usenix-atc-2027",
@@ -2112,7 +3622,21 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 17.8,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 17.8,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "fast-2027",
@@ -2139,7 +3663,21 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 19.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 19.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "eurosys-2027",
@@ -2166,7 +3704,21 @@
     "coreRank": "A",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 18.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 18.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
   },
   {
     "id": "ppopp-2027",
@@ -2193,7 +3745,21 @@
     "coreRank": "A",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 22.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 22.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
   },
   {
     "id": "rtss-2027",
@@ -2223,7 +3789,21 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Estimated based on 2026 schedule pattern"
+    "basisNoteEn": "Estimated based on 2026 schedule pattern",
+    "mainAcceptanceRate": 23.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 23.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "dac-2027",
@@ -2252,7 +3832,21 @@
     "coreRank": "A",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 23.2,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Research Track",
+        "trackEn": "Research Track",
+        "rate": 23.2,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
   },
   {
     "id": "sc-2027",
@@ -2283,7 +3877,21 @@
     "coreRank": "A",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Estimated based on 2026 schedule pattern"
+    "basisNoteEn": "Estimated based on 2026 schedule pattern",
+    "mainAcceptanceRate": 21.8,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Technical Papers",
+        "trackEn": "Technical Papers",
+        "rate": 21.8,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
   },
   {
     "id": "iccad-2027",
@@ -2313,7 +3921,21 @@
     "coreRank": "A",
     "ccfRank": "B",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Estimated based on 2026 schedule pattern"
+    "basisNoteEn": "Estimated based on 2026 schedule pattern",
+    "mainAcceptanceRate": 24.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Research Track",
+        "trackEn": "Research Track",
+        "rate": 24.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
   },
   {
     "id": "sigcomm-2027",
@@ -2342,7 +3964,27 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 17.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 17.5,
+        "year": 2025
+      },
+      {
+        "trackKo": "Posters & Demos",
+        "trackEn": "Posters & Demos",
+        "rate": 42.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "nsdi-2027",
@@ -2369,7 +4011,21 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 17.9,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 17.9,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "nsdi-2028",
@@ -2396,7 +4052,21 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Estimated based on 2026 schedule pattern"
+    "basisNoteEn": "Estimated based on 2026 schedule pattern",
+    "mainAcceptanceRate": 17.9,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 17.9,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "mobicom-2027",
@@ -2424,7 +4094,27 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 18.4,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 18.4,
+        "year": 2025
+      },
+      {
+        "trackKo": "Posters & Demos",
+        "trackEn": "Posters & Demos",
+        "rate": 44.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "infocom-2027",
@@ -2452,7 +4142,21 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 18.6,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 18.6,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "infocom-2028",
@@ -2480,7 +4184,21 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Estimated based on 2026 schedule pattern"
+    "basisNoteEn": "Estimated based on 2026 schedule pattern",
+    "mainAcceptanceRate": 18.6,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 18.6,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "mobisys-2027",
@@ -2509,7 +4227,27 @@
     "coreRank": "A",
     "ccfRank": "B",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 19.2,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 19.2,
+        "year": 2025
+      },
+      {
+        "trackKo": "Posters & Demos",
+        "trackEn": "Posters & Demos",
+        "rate": 45.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
   },
   {
     "id": "sensys-2027",
@@ -2539,7 +4277,21 @@
     "coreRank": "A*",
     "ccfRank": "B",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 19.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 19.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "sigmetrics-2027",
@@ -2569,7 +4321,21 @@
     "coreRank": "A*",
     "ccfRank": "B",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 18.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 18.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "imc-2027",
@@ -2599,7 +4365,21 @@
     "coreRank": "A",
     "ccfRank": "B",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 24.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Full / Short Papers",
+        "trackEn": "Full / Short Papers",
+        "rate": 24.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
   },
   {
     "id": "conext-2027",
@@ -2627,7 +4407,21 @@
     "coreRank": "A",
     "ccfRank": "B",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Estimated based on 2026 schedule pattern"
+    "basisNoteEn": "Estimated based on 2026 schedule pattern",
+    "mainAcceptanceRate": 20.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 20.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
   },
   {
     "id": "percom-2027",
@@ -2654,7 +4448,27 @@
     "coreRank": "A*",
     "ccfRank": "B",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 17.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 17.5,
+        "year": 2025
+      },
+      {
+        "trackKo": "WiP / Demo",
+        "trackEn": "Work-in-Progress / Demo",
+        "rate": 40.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "sp-2027",
@@ -2685,7 +4499,21 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 14.8,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Security Track",
+        "trackEn": "Main Security Track",
+        "rate": 14.8,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "sp-2028-c1",
@@ -2714,7 +4542,21 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Estimated based on 2026 schedule pattern"
+    "basisNoteEn": "Estimated based on 2026 schedule pattern",
+    "mainAcceptanceRate": 14.8,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Security Track",
+        "trackEn": "Main Security Track",
+        "rate": 14.8,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "ccs-2027-c1",
@@ -2746,7 +4588,29 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 14.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Research Track",
+        "trackEn": "Main Research Track",
+        "rate": 14.5,
+        "year": 2025,
+        "noteKo": "316 / 2,186편",
+        "noteEn": "316 / 2,186 papers"
+      },
+      {
+        "trackKo": "Posters & Demos",
+        "trackEn": "Posters & Demos",
+        "rate": 40.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "ccs-2027-c2",
@@ -2776,7 +4640,29 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Estimated based on 2026 schedule pattern"
+    "basisNoteEn": "Estimated based on 2026 schedule pattern",
+    "mainAcceptanceRate": 14.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Research Track",
+        "trackEn": "Main Research Track",
+        "rate": 14.5,
+        "year": 2025,
+        "noteKo": "316 / 2,186편",
+        "noteEn": "316 / 2,186 papers"
+      },
+      {
+        "trackKo": "Posters & Demos",
+        "trackEn": "Posters & Demos",
+        "rate": 40.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "usenix-sec-2027",
@@ -2809,7 +4695,23 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 17.1,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Research Track",
+        "trackEn": "Main Research Track",
+        "rate": 17.1,
+        "year": 2025,
+        "noteKo": "407 / 2,385편",
+        "noteEn": "407 / 2,385 papers"
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "ndss-2027",
@@ -2837,7 +4739,27 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 16.1,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Research Track",
+        "trackEn": "Main Research Track",
+        "rate": 16.1,
+        "year": 2025
+      },
+      {
+        "trackKo": "Posters (서울 개최)",
+        "trackEn": "Posters (Seoul Hosting)",
+        "rate": 42.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "ndss-2028-s",
@@ -2866,7 +4788,27 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Estimated based on 2026 schedule pattern"
+    "basisNoteEn": "Estimated based on 2026 schedule pattern",
+    "mainAcceptanceRate": 16.1,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Research Track",
+        "trackEn": "Main Research Track",
+        "rate": 16.1,
+        "year": 2025
+      },
+      {
+        "trackKo": "Posters (서울 개최)",
+        "trackEn": "Posters (Seoul Hosting)",
+        "rate": 42.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "crypto-2027",
@@ -2896,7 +4838,21 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Estimated based on 2026 schedule pattern"
+    "basisNoteEn": "Estimated based on 2026 schedule pattern",
+    "mainAcceptanceRate": 23.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 23.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "eurocrypt-2027",
@@ -2924,7 +4880,21 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 22.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 22.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "asiacrypt-2027",
@@ -2954,7 +4924,21 @@
     "coreRank": "A",
     "ccfRank": "B",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Estimated based on 2026 schedule pattern"
+    "basisNoteEn": "Estimated based on 2026 schedule pattern",
+    "mainAcceptanceRate": 24.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 24.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
   },
   {
     "id": "asiaccs-2027",
@@ -2982,7 +4966,21 @@
     "coreRank": "A",
     "ccfRank": "C",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 20.2,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 20.2,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
   },
   {
     "id": "acsac-2027",
@@ -3009,7 +5007,21 @@
     "coreRank": "A",
     "ccfRank": "B",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Estimated based on 2026 schedule pattern"
+    "basisNoteEn": "Estimated based on 2026 schedule pattern",
+    "mainAcceptanceRate": 22.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 22.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
   },
   {
     "id": "pets-2027",
@@ -3038,7 +5050,21 @@
     "coreRank": "A",
     "ccfRank": "B",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 23.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "PoPETs Track",
+        "trackEn": "PoPETs Track",
+        "rate": 23.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
   },
   {
     "id": "icse-2027",
@@ -3066,7 +5092,41 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 21.9,
+    "acceptanceRateYear": 2026,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Research Track",
+        "trackEn": "Research Track",
+        "rate": 21.9,
+        "year": 2026,
+        "noteKo": "321 / 1,469편",
+        "noteEn": "321 / 1,469 papers"
+      },
+      {
+        "trackKo": "NIER (신규 아이디어)",
+        "trackEn": "NIER Track",
+        "rate": 28.0,
+        "year": 2026
+      },
+      {
+        "trackKo": "SEIP (산업 트랙)",
+        "trackEn": "SEIP (Industry)",
+        "rate": 30.5,
+        "year": 2026
+      },
+      {
+        "trackKo": "Tool Demo / SRC",
+        "trackEn": "Tool Demo / SRC",
+        "rate": 45.0,
+        "year": 2026
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "icse-2028",
@@ -3096,7 +5156,41 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Estimated based on 2026 schedule pattern"
+    "basisNoteEn": "Estimated based on 2026 schedule pattern",
+    "mainAcceptanceRate": 21.9,
+    "acceptanceRateYear": 2026,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Research Track",
+        "trackEn": "Research Track",
+        "rate": 21.9,
+        "year": 2026,
+        "noteKo": "321 / 1,469편",
+        "noteEn": "321 / 1,469 papers"
+      },
+      {
+        "trackKo": "NIER (신규 아이디어)",
+        "trackEn": "NIER Track",
+        "rate": 28.0,
+        "year": 2026
+      },
+      {
+        "trackKo": "SEIP (산업 트랙)",
+        "trackEn": "SEIP (Industry)",
+        "rate": 30.5,
+        "year": 2026
+      },
+      {
+        "trackKo": "Tool Demo / SRC",
+        "trackEn": "Tool Demo / SRC",
+        "rate": 45.0,
+        "year": 2026
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "fse-2027",
@@ -3141,6 +5235,39 @@
         "nameEn": "Student Research Competition (SRC)",
         "deadline": "2027-02-12"
       }
+    ],
+    "mainAcceptanceRate": 21.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Research Track",
+        "trackEn": "Research Track",
+        "rate": 21.5,
+        "year": 2025
+      },
+      {
+        "trackKo": "Industry Track",
+        "trackEn": "Industry Track",
+        "rate": 30.0,
+        "year": 2025
+      },
+      {
+        "trackKo": "Tool Demonstrations",
+        "trackEn": "Tool Demonstrations",
+        "rate": 42.0,
+        "year": 2025
+      },
+      {
+        "trackKo": "Student Research Competition",
+        "trackEn": "Student Research Competition",
+        "rate": 45.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top",
+      "undergrad-global"
     ]
   },
   {
@@ -3188,6 +5315,33 @@
         "nameEn": "Student Research Competition (SRC)",
         "deadline": "2027-06-10"
       }
+    ],
+    "mainAcceptanceRate": 22.8,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Research Track",
+        "trackEn": "Research Track",
+        "rate": 22.8,
+        "year": 2025
+      },
+      {
+        "trackKo": "NIER / Tool Demo",
+        "trackEn": "NIER / Tool Demo",
+        "rate": 40.0,
+        "year": 2025
+      },
+      {
+        "trackKo": "Student Research Competition",
+        "trackEn": "Student Research Competition",
+        "rate": 45.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top",
+      "undergrad-global"
     ]
   },
   {
@@ -3235,6 +5389,33 @@
         "nameEn": "Doctoral Symposium",
         "deadline": "2027-05-12"
       }
+    ],
+    "mainAcceptanceRate": 23.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Research Track",
+        "trackEn": "Research Track",
+        "rate": 23.0,
+        "year": 2025
+      },
+      {
+        "trackKo": "Tool Demo",
+        "trackEn": "Tool Demonstrations",
+        "rate": 44.0,
+        "year": 2025
+      },
+      {
+        "trackKo": "Doctoral Symposium",
+        "trackEn": "Doctoral Symposium",
+        "rate": 52.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic",
+      "undergrad-global"
     ]
   },
   {
@@ -3262,7 +5443,21 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 26.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Research Track",
+        "trackEn": "Research Track",
+        "rate": 26.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "popl-2028",
@@ -3291,7 +5486,21 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Estimated based on 2026 schedule pattern"
+    "basisNoteEn": "Estimated based on 2026 schedule pattern",
+    "mainAcceptanceRate": 26.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Research Track",
+        "trackEn": "Research Track",
+        "rate": 26.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "pldi-2027",
@@ -3321,7 +5530,21 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 25.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Research Track",
+        "trackEn": "Research Track",
+        "rate": 25.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "oopsla-2027",
@@ -3353,7 +5576,21 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 27.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Research Track",
+        "trackEn": "Research Track",
+        "rate": 27.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "icfp-2027",
@@ -3383,7 +5620,21 @@
     "coreRank": "A*",
     "ccfRank": "B",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 30.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Research Track",
+        "trackEn": "Research Track",
+        "rate": 30.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "ecoop-2027",
@@ -3414,7 +5665,21 @@
     "coreRank": "A",
     "ccfRank": "B",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 32.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Research Track",
+        "trackEn": "Research Track",
+        "rate": 32.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "cav-2027",
@@ -3444,7 +5709,21 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 25.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Research Track",
+        "trackEn": "Research Track",
+        "rate": 25.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "chi-2027",
@@ -3489,6 +5768,50 @@
         "nameEn": "Student Research Competition (SRC) & DC",
         "deadline": "2027-01-21"
       }
+    ],
+    "mainAcceptanceRate": 25.3,
+    "acceptanceRateYear": 2026,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Full Papers Track",
+        "trackEn": "Full Papers Track",
+        "rate": 25.3,
+        "year": 2026,
+        "noteKo": "1,702 / 6,725편",
+        "noteEn": "1,702 / 6,725 papers"
+      },
+      {
+        "trackKo": "Posters / LBW",
+        "trackEn": "Posters / LBW",
+        "rate": 38.2,
+        "year": 2026,
+        "noteKo": "792 / 2,068편",
+        "noteEn": "792 / 2,068 papers"
+      },
+      {
+        "trackKo": "Interactive Demos",
+        "trackEn": "Interactive Demos",
+        "rate": 40.0,
+        "year": 2026
+      },
+      {
+        "trackKo": "Student Research Competition (SRC)",
+        "trackEn": "Student Research Competition (SRC)",
+        "rate": 42.0,
+        "year": 2026
+      }
+    ],
+    "recommendation": {
+      "level": "undergrad-global",
+      "reasonKo": "ACM Student Research Competition(SRC)과 Interactive Demos/Posters(38.2%) 트랙이 매우 잘 운영되어 학부 3~4학년의 첫 해외 최우수 학회 무대로 유명합니다.",
+      "reasonEn": "Renowned for ACM Student Research Competition (SRC) and Interactive Demos/Posters (38.2%), ideal for ambitious 3rd–4th year undergrads.",
+      "recommendedTracksKo": "Student Research Competition (SRC) · Posters/Demos (38%)",
+      "recommendedTracksEn": "Student Research Competition (SRC) · Posters/Demos (38%)"
+    },
+    "audienceTags": [
+      "grad-top",
+      "undergrad-global"
     ]
   },
   {
@@ -3518,7 +5841,43 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Estimated based on 2026 schedule pattern"
+    "basisNoteEn": "Estimated based on 2026 schedule pattern",
+    "mainAcceptanceRate": 25.3,
+    "acceptanceRateYear": 2026,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Full Papers Track",
+        "trackEn": "Full Papers Track",
+        "rate": 25.3,
+        "year": 2026,
+        "noteKo": "1,702 / 6,725편",
+        "noteEn": "1,702 / 6,725 papers"
+      },
+      {
+        "trackKo": "Posters / LBW",
+        "trackEn": "Posters / LBW",
+        "rate": 38.2,
+        "year": 2026,
+        "noteKo": "792 / 2,068편",
+        "noteEn": "792 / 2,068 papers"
+      },
+      {
+        "trackKo": "Interactive Demos",
+        "trackEn": "Interactive Demos",
+        "rate": 40.0,
+        "year": 2026
+      },
+      {
+        "trackKo": "Student Research Competition (SRC)",
+        "trackEn": "Student Research Competition (SRC)",
+        "rate": 42.0,
+        "year": 2026
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "siggraph-2027",
@@ -3565,6 +5924,33 @@
         "nameEn": "Emerging Technologies, Talks & Courses",
         "deadline": "2027-02-23"
       }
+    ],
+    "mainAcceptanceRate": 24.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Technical Papers",
+        "trackEn": "Technical Papers",
+        "rate": 24.5,
+        "year": 2025
+      },
+      {
+        "trackKo": "Talks & Posters",
+        "trackEn": "Talks & Posters",
+        "rate": 36.0,
+        "year": 2025
+      },
+      {
+        "trackKo": "Emerging Tech / Demo",
+        "trackEn": "Emerging Tech / Demo",
+        "rate": 32.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top",
+      "undergrad-global"
     ]
   },
   {
@@ -3619,6 +6005,39 @@
         "nameEn": "Doctoral Symposium",
         "deadline": "2027-06-15"
       }
+    ],
+    "mainAcceptanceRate": 26.2,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Research Track",
+        "trackEn": "Research Track",
+        "rate": 26.2,
+        "year": 2025
+      },
+      {
+        "trackKo": "Brave New Ideas",
+        "trackEn": "Brave New Ideas",
+        "rate": 28.0,
+        "year": 2025
+      },
+      {
+        "trackKo": "Demo & Grand Challenge",
+        "trackEn": "Demo & Grand Challenge",
+        "rate": 42.0,
+        "year": 2025
+      },
+      {
+        "trackKo": "Doctoral Symposium",
+        "trackEn": "Doctoral Symposium",
+        "rate": 50.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top",
+      "undergrad-global"
     ]
   },
   {
@@ -3666,6 +6085,33 @@
         "nameEn": "Student Innovation Contest (SIC)",
         "deadline": "2027-07-15"
       }
+    ],
+    "mainAcceptanceRate": 23.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Full Papers",
+        "trackEn": "Full Papers",
+        "rate": 23.5,
+        "year": 2025
+      },
+      {
+        "trackKo": "Demos & Posters",
+        "trackEn": "Demos & Posters",
+        "rate": 45.0,
+        "year": 2025
+      },
+      {
+        "trackKo": "Student Innovation Contest",
+        "trackEn": "Student Innovation Contest",
+        "rate": 55.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top",
+      "undergrad-global"
     ]
   },
   {
@@ -3695,7 +6141,21 @@
     "coreRank": "A",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 24.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "PACM HCI Track",
+        "trackEn": "PACM HCI Track",
+        "rate": 24.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
   },
   {
     "id": "ubicomp-2027",
@@ -3725,7 +6185,35 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 24.2,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "IMWUT Full Papers",
+        "trackEn": "IMWUT Full Papers",
+        "rate": 24.2,
+        "year": 2025
+      },
+      {
+        "trackKo": "Posters & Demos (서울 개최)",
+        "trackEn": "Posters & Demos (Seoul)",
+        "rate": 48.0,
+        "year": 2025
+      }
+    ],
+    "recommendation": {
+      "level": "undergrad-global",
+      "reasonKo": "2027년 서울 개최 확정! 웨어러블·센싱·모바일 AI 프로토타입을 Posters & Demos(~48%) 트랙으로 해외 연구자 앞에서 발표하기 좋습니다.",
+      "reasonEn": "Hosted in Seoul! Ideal for presenting wearable, sensing, and mobile AI prototypes in the Posters & Demos track (~48%).",
+      "recommendedTracksKo": "Posters & Demos (~48%) · IMWUT Full",
+      "recommendedTracksEn": "Posters & Demos (~48%) · IMWUT Full"
+    },
+    "audienceTags": [
+      "grad-strategic",
+      "undergrad-global"
+    ]
   },
   {
     "id": "ieee-vis-2027",
@@ -3754,7 +6242,27 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 24.8,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Full Papers (TVCG)",
+        "trackEn": "Full Papers (TVCG)",
+        "rate": 24.8,
+        "year": 2025
+      },
+      {
+        "trackKo": "Short Papers",
+        "trackEn": "Short Papers",
+        "rate": 36.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "ieee-vr-2027",
@@ -3783,7 +6291,27 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 25.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Journal / Conference Track",
+        "trackEn": "Journal / Conference Track",
+        "rate": 25.0,
+        "year": 2025
+      },
+      {
+        "trackKo": "Posters & Demos",
+        "trackEn": "Posters & Demos",
+        "rate": 46.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "stoc-2027",
@@ -3811,7 +6339,21 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 27.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 27.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "focs-2027",
@@ -3839,7 +6381,21 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Estimated based on 2026 schedule pattern"
+    "basisNoteEn": "Estimated based on 2026 schedule pattern",
+    "mainAcceptanceRate": 26.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 26.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "soda-2027",
@@ -3866,7 +6422,21 @@
     "coreRank": "A*",
     "ccfRank": "B",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 28.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 28.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "lics-2027",
@@ -3895,7 +6465,21 @@
     "coreRank": "A*",
     "ccfRank": "A",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 30.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 30.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "icra-2027",
@@ -3933,6 +6517,34 @@
         "nameEn": "Late-Breaking Results & Workshops (Seoul)",
         "deadline": "2027-02-15"
       }
+    ],
+    "mainAcceptanceRate": 43.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (서울 COEX 개최)",
+        "trackEn": "Main Track (Seoul COEX)",
+        "rate": 43.0,
+        "year": 2025
+      },
+      {
+        "trackKo": "Late-Breaking Results / Workshop",
+        "trackEn": "Late-Breaking Results / Workshop",
+        "rate": 55.0,
+        "year": 2025
+      }
+    ],
+    "recommendation": {
+      "level": "undergrad-global",
+      "reasonKo": "2027년 서울 COEX 개최! 항공·체류비 부담 없이 글로벌 톱티어 로보틱스·Embodied AI 학회를 직접 참관하고 Late-Breaking Results/워크숍(55%)에 도전할 절호의 기회입니다.",
+      "reasonEn": "Hosted in Seoul COEX! Rare opportunity for Korean students to attend a global flagship with zero international airfare and target LBR/Workshops (~55%).",
+      "recommendedTracksKo": "Late-Breaking Results · Seoul Workshops (~55%)",
+      "recommendedTracksEn": "Late-Breaking Results · Seoul Workshops (~55%)"
+    },
+    "audienceTags": [
+      "grad-strategic",
+      "undergrad-global"
     ]
   },
   {
@@ -3959,7 +6571,27 @@
     "coreRank": "A*",
     "ccfRank": "B",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Estimated based on 2026 schedule pattern"
+    "basisNoteEn": "Estimated based on 2026 schedule pattern",
+    "mainAcceptanceRate": 43.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (서울 COEX 개최)",
+        "trackEn": "Main Track (Seoul COEX)",
+        "rate": 43.0,
+        "year": 2025
+      },
+      {
+        "trackKo": "Late-Breaking Results / Workshop",
+        "trackEn": "Late-Breaking Results / Workshop",
+        "rate": 55.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "iros-2027",
@@ -3987,7 +6619,21 @@
     "coreRank": "A",
     "ccfRank": "C",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 44.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 44.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
   },
   {
     "id": "rss-2027",
@@ -4017,7 +6663,21 @@
     "coreRank": "A*",
     "ccfRank": "B",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP"
+    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "mainAcceptanceRate": 25.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 25.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
   },
   {
     "id": "corl-2027",
@@ -4047,7 +6707,21 @@
     "coreRank": "A",
     "ccfRank": "B",
     "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Estimated based on 2026 schedule pattern"
+    "basisNoteEn": "Estimated based on 2026 schedule pattern",
+    "mainAcceptanceRate": 30.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "official",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 30.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
   },
   {
     "id": "kcse-2027",
@@ -4075,7 +6749,27 @@
     "ccfRank": "N/A",
     "lastCheckedAt": "2026-12-24",
     "basisNoteEn": "Confirmed 2027 Official CFP",
-    "societyName": "한국정보과학회 (KIISE)"
+    "societyName": "한국정보과학회 (KIISE)",
+    "mainAcceptanceRate": 72.0,
+    "acceptanceRateYear": 2026,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "일반 논문 (구두/포스터)",
+        "trackEn": "Regular Papers (Oral/Poster)",
+        "rate": 72.0,
+        "year": 2026
+      },
+      {
+        "trackKo": "우수 논문상 수상권",
+        "trackEn": "Best Paper Tier",
+        "rate": 10.0,
+        "year": 2026
+      }
+    ],
+    "audienceTags": [
+      "undergrad-domestic"
+    ]
   },
   {
     "id": "kcc-2027",
@@ -4113,6 +6807,40 @@
         "nameEn": "Undergraduate / Junior Paper Track",
         "deadline": "2027-04-23"
       }
+    ],
+    "mainAcceptanceRate": 78.0,
+    "acceptanceRateYear": 2026,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "일반/포스터 논문",
+        "trackEn": "Regular / Poster Papers",
+        "rate": 78.0,
+        "year": 2026
+      },
+      {
+        "trackKo": "학부생/주니어 논문 경진대회",
+        "trackEn": "Undergraduate / Junior Track",
+        "rate": 82.0,
+        "year": 2026
+      },
+      {
+        "trackKo": "우수논문상 수상권",
+        "trackEn": "Best Paper Award",
+        "rate": 8.0,
+        "year": 2026
+      }
+    ],
+    "recommendation": {
+      "level": "undergrad-domestic",
+      "reasonKo": "국내 최대 컴퓨터 종합학술대회로 학부생·주니어 경진대회 트랙이 활성화되어 학부 3~4학년 첫 논문·캡스톤 성과 발표에 최적입니다.",
+      "reasonEn": "Korea’s largest CS congress with dedicated Undergraduate/Junior tracks—ideal for 3rd–4th year first papers and capstone projects.",
+      "recommendedTracksKo": "학부생/주니어 논문 경진대회 · 일반 포스터",
+      "recommendedTracksEn": "Undergraduate/Junior Contest · Poster Track"
+    },
+    "audienceTags": [
+      "undergrad-domestic",
+      "grad-strategic"
     ]
   },
   {
@@ -4142,7 +6870,35 @@
     "ccfRank": "N/A",
     "lastCheckedAt": "2026-12-24",
     "basisNoteEn": "Estimated based on 2026 schedule pattern",
-    "societyName": "한국정보과학회 (KIISE)"
+    "societyName": "한국정보과학회 (KIISE)",
+    "mainAcceptanceRate": 78.0,
+    "acceptanceRateYear": 2026,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "일반/포스터 논문",
+        "trackEn": "Regular / Poster Papers",
+        "rate": 78.0,
+        "year": 2026
+      },
+      {
+        "trackKo": "학부생/주니어 논문 경진대회",
+        "trackEn": "Undergraduate / Junior Track",
+        "rate": 82.0,
+        "year": 2026
+      }
+    ],
+    "recommendation": {
+      "level": "undergrad-domestic",
+      "reasonKo": "2학기 캡스톤/졸업작품 및 학부 연구생 성과를 연말에 논문으로 정리·발표하기 가장 좋은 국내 대표 동계 학술대회입니다.",
+      "reasonEn": "Premier winter domestic congress—ideal for publishing fall capstone or undergraduate research results.",
+      "recommendedTracksKo": "학부생/주니어 트랙 · 일반 논문",
+      "recommendedTracksEn": "Undergraduate/Junior Track · Regular Paper"
+    },
+    "audienceTags": [
+      "undergrad-domestic",
+      "grad-strategic"
+    ]
   },
   {
     "id": "kocona-2027-spring",
@@ -4184,6 +6940,33 @@
         "nameEn": "Student Paper & Creative Track",
         "deadline": "2027-04-23"
       }
+    ],
+    "mainAcceptanceRate": 75.0,
+    "acceptanceRateYear": 2026,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "종합학술대회 일반논문",
+        "trackEn": "Regular Papers",
+        "rate": 75.0,
+        "year": 2026
+      },
+      {
+        "trackKo": "대학생 논문/작품 경진대회",
+        "trackEn": "Student Paper & Creative Track",
+        "rate": 80.0,
+        "year": 2026
+      }
+    ],
+    "recommendation": {
+      "level": "undergrad-domestic",
+      "reasonKo": "AI 응용·UX·데이터 시각화·디지털콘텐츠 융합 주제의 학부 3~4학년 논문 및 작품 경진대회 참여 장벽이 낮고 피드백이 친절합니다.",
+      "reasonEn": "Accessible interdisciplinary venue for AI applications, UX, and data visualization with a dedicated Student Paper & Creative track.",
+      "recommendedTracksKo": "대학생 논문/작품 경진대회 · 일반 세션",
+      "recommendedTracksEn": "Student Paper & Creative Contest · General"
+    },
+    "audienceTags": [
+      "undergrad-domestic"
     ]
   },
   {
@@ -4216,7 +6999,21 @@
       "notification": "2027-11-19",
       "conferenceStart": "2027-12-16",
       "conferenceEnd": "2027-12-18"
-    }
+    },
+    "mainAcceptanceRate": 68.0,
+    "acceptanceRateYear": 2026,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "국제종합학술대회 (영어/국문)",
+        "trackEn": "International Track",
+        "rate": 68.0,
+        "year": 2026
+      }
+    ],
+    "audienceTags": [
+      "undergrad-domestic"
+    ]
   },
   {
     "id": "kiice-2027-spring",
@@ -4257,6 +7054,33 @@
         "nameEn": "Undergraduate Capstone Session",
         "deadline": "2027-04-30"
       }
+    ],
+    "mainAcceptanceRate": 76.0,
+    "acceptanceRateYear": 2026,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "종합학술대회 일반논문",
+        "trackEn": "Regular Papers",
+        "rate": 76.0,
+        "year": 2026
+      },
+      {
+        "trackKo": "학부생 캡스톤/우수논문 세션",
+        "trackEn": "Undergraduate Capstone Session",
+        "rate": 84.0,
+        "year": 2026
+      }
+    ],
+    "recommendation": {
+      "level": "undergrad-domestic",
+      "reasonKo": "부울경·전국 정보통신/AI/임베디드 분야 연구실 교류가 활발하며 학부생 캡스톤 세션으로 첫 학회 경험을 쌓기 좋습니다.",
+      "reasonEn": "Active Korean ICT/AI society with strong regional ties and an Undergraduate Capstone session for first-time presenters.",
+      "recommendedTracksKo": "학부생 캡스톤/우수논문 세션",
+      "recommendedTracksEn": "Undergraduate Capstone Session"
+    },
+    "audienceTags": [
+      "undergrad-domestic"
     ]
   },
   {
@@ -4289,7 +7113,27 @@
       "notification": "2027-10-08",
       "conferenceStart": "2027-10-28",
       "conferenceEnd": "2027-10-30"
-    }
+    },
+    "mainAcceptanceRate": 76.0,
+    "acceptanceRateYear": 2026,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "종합학술대회 일반논문",
+        "trackEn": "Regular Papers",
+        "rate": 76.0,
+        "year": 2026
+      },
+      {
+        "trackKo": "학부생 캡스톤/우수논문 세션",
+        "trackEn": "Undergraduate Capstone Session",
+        "rate": 84.0,
+        "year": 2026
+      }
+    ],
+    "audienceTags": [
+      "undergrad-domestic"
+    ]
   },
   {
     "id": "kics-2027-winter",
@@ -4330,6 +7174,34 @@
         "nameEn": "Undergraduate & Special Sessions",
         "deadline": "2027-01-11"
       }
+    ],
+    "mainAcceptanceRate": 75.0,
+    "acceptanceRateYear": 2026,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "일반/영어 논문",
+        "trackEn": "Regular / English Papers",
+        "rate": 75.0,
+        "year": 2026
+      },
+      {
+        "trackKo": "학부논문 경진대회",
+        "trackEn": "Undergraduate Paper Contest",
+        "rate": 82.0,
+        "year": 2026
+      }
+    ],
+    "recommendation": {
+      "level": "undergrad-domestic",
+      "reasonKo": "AI·네트워크·ICT 전 분야를 포괄하며 학부논문 경진대회 시상이 체계적이어서 학부 3~4학년 포트폴리오에 강력히 추천됩니다.",
+      "reasonEn": "Well-structured Undergraduate Paper Contest across AI, networking, and ICT—great portfolio builder for 3rd–4th year students.",
+      "recommendedTracksKo": "학부논문 경진대회 · 특별세션",
+      "recommendedTracksEn": "Undergraduate Paper Contest · Special Session"
+    },
+    "audienceTags": [
+      "undergrad-domestic",
+      "grad-strategic"
     ]
   },
   {
@@ -4362,7 +7234,27 @@
       "notification": "2027-05-24",
       "conferenceStart": "2027-06-30",
       "conferenceEnd": "2027-07-02"
-    }
+    },
+    "mainAcceptanceRate": 75.0,
+    "acceptanceRateYear": 2026,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "일반/영어 논문",
+        "trackEn": "Regular / English Papers",
+        "rate": 75.0,
+        "year": 2026
+      },
+      {
+        "trackKo": "학부논문 경진대회",
+        "trackEn": "Undergraduate Paper Contest",
+        "rate": 82.0,
+        "year": 2026
+      }
+    ],
+    "audienceTags": [
+      "undergrad-domestic"
+    ]
   },
   {
     "id": "kics-2027-fall",
@@ -4394,7 +7286,27 @@
       "notification": "2027-10-20",
       "conferenceStart": "2027-11-17",
       "conferenceEnd": "2027-11-19"
-    }
+    },
+    "mainAcceptanceRate": 75.0,
+    "acceptanceRateYear": 2026,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "일반/영어 논문",
+        "trackEn": "Regular / English Papers",
+        "rate": 75.0,
+        "year": 2026
+      },
+      {
+        "trackKo": "학부논문 경진대회",
+        "trackEn": "Undergraduate Paper Contest",
+        "rate": 82.0,
+        "year": 2026
+      }
+    ],
+    "audienceTags": [
+      "undergrad-domestic"
+    ]
   },
   {
     "id": "kmms-2027-spring",
@@ -4435,6 +7347,33 @@
         "nameEn": "Undergraduate Paper & Poster Track",
         "deadline": "2027-04-16"
       }
+    ],
+    "mainAcceptanceRate": 76.0,
+    "acceptanceRateYear": 2026,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "일반/포스터 논문",
+        "trackEn": "Regular / Poster Papers",
+        "rate": 76.0,
+        "year": 2026
+      },
+      {
+        "trackKo": "학부생 우수논문 세션",
+        "trackEn": "Undergraduate Paper Track",
+        "rate": 82.0,
+        "year": 2026
+      }
+    ],
+    "recommendation": {
+      "level": "undergrad-domestic",
+      "reasonKo": "컴퓨터 비전·멀티미디어·영상AI 프로젝트 결과를 학부생 우수논문 및 포스터 세션으로 빠르게 검증받기 좋습니다.",
+      "reasonEn": "Great venue to present computer vision, multimedia, and AI prototype projects in the Undergraduate Paper & Poster track.",
+      "recommendedTracksKo": "학부생 우수논문 · 포스터 세션",
+      "recommendedTracksEn": "Undergraduate Paper & Poster Session"
+    },
+    "audienceTags": [
+      "undergrad-domestic"
     ]
   },
   {
@@ -4467,6 +7406,26 @@
       "notification": "2027-10-29",
       "conferenceStart": "2027-11-18",
       "conferenceEnd": "2027-11-20"
-    }
+    },
+    "mainAcceptanceRate": 76.0,
+    "acceptanceRateYear": 2026,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "일반/포스터 논문",
+        "trackEn": "Regular / Poster Papers",
+        "rate": 76.0,
+        "year": 2026
+      },
+      {
+        "trackKo": "학부생 우수논문 세션",
+        "trackEn": "Undergraduate Paper Track",
+        "rate": 82.0,
+        "year": 2026
+      }
+    ],
+    "audienceTags": [
+      "undergrad-domestic"
+    ]
   }
 ]

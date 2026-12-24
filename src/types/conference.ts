@@ -49,6 +49,25 @@ export interface ConferenceMilestones {
   conferenceEnd?: string; // YYYY-MM-DD
 }
 
+export interface TrackAcceptanceRate {
+  trackKo: string;
+  trackEn: string;
+  rate: number; // percentage e.g. 22.1
+  year: number; // reference year e.g. 2025 or 2026
+  noteKo?: string;
+  noteEn?: string;
+}
+
+export type AudienceTag = 'grad-top' | 'grad-strategic' | 'undergrad-global' | 'undergrad-domestic';
+
+export interface AudienceRecommendation {
+  level: AudienceTag;
+  reasonKo: string;
+  reasonEn: string;
+  recommendedTracksKo: string;
+  recommendedTracksEn: string;
+}
+
 export interface Conference {
   id: string;
   acronym: string;
@@ -71,6 +90,12 @@ export interface Conference {
   lastCheckedAt?: string;
   milestones: ConferenceMilestones;
   extraTracks?: ExtraTrack[];
+  mainAcceptanceRate?: number;
+  acceptanceRateYear?: number;
+  acceptanceRateBasis?: 'official' | 'typical';
+  acceptanceRates?: TrackAcceptanceRate[];
+  audienceTags?: AudienceTag[];
+  recommendation?: AudienceRecommendation;
 }
 
 export interface UpdateMeta {
@@ -112,7 +137,7 @@ export interface CustomUserEvent {
   note?: string;
 }
 
-export type AppView = 'dashboard' | 'annual-months' | 'directory' | 'gcal-month';
+export type AppView = 'dashboard' | 'annual-months' | 'directory' | 'gcal-month' | 'rates-guide';
 
 export interface DomainMeta {
   id: DomainId;

@@ -1,16 +1,19 @@
 import React from 'react';
 import {
   Award,
+  BarChart3,
   Calendar,
   CheckCircle2,
   Clock,
   Download,
   ExternalLink,
+  GraduationCap,
   Layers,
   MapPin,
   Star,
   X,
 } from 'lucide-react';
+import { getRateColor } from './AcceptanceGuideView';
 import { formatKiiseTier, UI_TEXT } from '../i18n/translations';
 import {
   DOMAIN_MAP,
@@ -338,6 +341,84 @@ export const ConferenceDetailModal: React.FC<ConferenceDetailModalProps> = ({
                     </div>
                   );
                 })}
+              </div>
+            </div>
+          )}
+
+          {/* Per-Track Acceptance Rates */}
+          {conference.acceptanceRates && conference.acceptanceRates.length > 0 && (
+            <div className="space-y-2">
+              <div className="flex items-center justify-between text-[12px] font-semibold text-[#174ea6] uppercase tracking-wider">
+                <span className="inline-flex items-center gap-1.5">
+                  <BarChart3 className="w-3.5 h-3.5" />
+                  {locale === 'ko'
+                    ? '트랙별 채택률 (Acceptance Rate)'
+                    : 'Acceptance Rate by Track'}
+                </span>
+                <span className="text-[11px] font-normal text-[#5f6368] normal-case">
+                  {conference.acceptanceRateYear}{' '}
+                  {conference.acceptanceRateBasis === 'official'
+                    ? locale === 'ko'
+                      ? '공식 통계'
+                      : 'official stats'
+                    : locale === 'ko'
+                    ? '예년 평균'
+                    : 'historical avg'}
+                </span>
+              </div>
+              <div className="p-3.5 rounded-2xl border border-[#d2e3fc] bg-[#f8fbff] space-y-2">
+                {conference.acceptanceRates.map((tr, idx) => {
+                  const col = getRateColor(tr.rate);
+                  return (
+                    <div key={idx} className="space-y-0.5">
+                      <div className="flex items-center justify-between text-[12px]">
+                        <span className="font-medium text-[#1f1f1f]">
+                          {locale === 'ko' ? tr.trackKo : tr.trackEn}
+                          {(locale === 'ko' ? tr.noteKo : tr.noteEn) && (
+                            <span className="text-[10.5px] text-[#5f6368] ml-1.5">
+                              ({locale === 'ko' ? tr.noteKo : tr.noteEn})
+                            </span>
+                          )}
+                        </span>
+                        <span className="font-mono font-bold" style={{ color: col.text }}>
+                          {tr.rate.toFixed(1)}%
+                        </span>
+                      </div>
+                      <div className="h-2 w-full bg-[#e8edf5] rounded-full overflow-hidden">
+                        <div
+                          className="h-full rounded-full"
+                          style={{
+                            width: `${Math.min(100, Math.max(3, tr.rate))}%`,
+                            backgroundColor: col.bar,
+                          }}
+                        />
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+          )}
+
+          {/* Student Recommendation Box if curated */}
+          {conference.recommendation && (
+            <div className="p-3.5 rounded-2xl border border-[#a8dab5] bg-[#f4fbf6] space-y-1 text-[12.5px]">
+              <div className="font-semibold text-[#137333] flex items-center gap-1.5">
+                <GraduationCap className="w-4 h-4" />
+                {locale === 'ko'
+                  ? '대학원생 · 학부생(3–4학년) 참가 가이드'
+                  : 'Graduate / Undergrad (3rd–4th Yr) Guide'}
+              </div>
+              <p className="text-[#3c4043] leading-relaxed">
+                {locale === 'ko'
+                  ? conference.recommendation.reasonKo
+                  : conference.recommendation.reasonEn}
+              </p>
+              <div className="text-[11.5px] font-medium text-[#137333]">
+                {locale === 'ko' ? '추천 트랙: ' : 'Recommended Tracks: '}
+                {locale === 'ko'
+                  ? conference.recommendation.recommendedTracksKo
+                  : conference.recommendation.recommendedTracksEn}
               </div>
             </div>
           )}

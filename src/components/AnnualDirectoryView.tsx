@@ -9,6 +9,7 @@ import {
   Star,
 } from 'lucide-react';
 import { formatKiiseTier, UI_TEXT } from '../i18n/translations';
+import { getRateColor } from './AcceptanceGuideView';
 import {
   DOMAINS,
   DOMAIN_MAP,
@@ -40,7 +41,7 @@ interface AnnualDirectoryViewProps {
   onJumpToMonth: (year: number, monthIndex: number) => void;
 }
 
-type SortKey = 'submission' | 'conference' | 'bk21' | 'acronym';
+type SortKey = 'submission' | 'conference' | 'bk21' | 'rate-asc' | 'acronym';
 
 export const AnnualDirectoryView: React.FC<AnnualDirectoryViewProps> = ({
   locale,
@@ -100,6 +101,9 @@ export const AnnualDirectoryView: React.FC<AnnualDirectoryViewProps> = ({
         if (sortBy === 'bk21') {
           if (b.bk21If !== a.bk21If) return b.bk21If - a.bk21If;
           return a.acronym.localeCompare(b.acronym);
+        }
+        if (sortBy === 'rate-asc') {
+          return (a.mainAcceptanceRate ?? 100) - (b.mainAcceptanceRate ?? 100);
         }
         return a.acronym.localeCompare(b.acronym);
       });
@@ -231,6 +235,9 @@ export const AnnualDirectoryView: React.FC<AnnualDirectoryViewProps> = ({
               <option value="submission">{t.sortSub}</option>
               <option value="conference">{t.sortConf}</option>
               <option value="bk21">{t.sortBk21}</option>
+              <option value="rate-asc">
+                {locale === 'ko' ? '채택률 낮은순 (고경쟁)' : 'Acceptance Rate (Low→High)'}
+              </option>
               <option value="acronym">{t.sortAcronym}</option>
             </select>
           </div>
@@ -391,9 +398,27 @@ export const AnnualDirectoryView: React.FC<AnnualDirectoryViewProps> = ({
                               </span>
                             )}
                           </div>
-                          <span className="text-[10px] font-medium text-[#5f6368]">
-                            {conf.societyName || formatKiiseTier(conf.kiiseTier, locale)}
-                          </span>
+                          <div className="flex items-center gap-1.5">
+                            <span className="text-[10px] font-medium text-[#5f6368]">
+                              {conf.societyName || formatKiiseTier(conf.kiiseTier, locale)}
+                            </span>
+                            {conf.mainAcceptanceRate !== undefined && (
+                              <span
+                                className="px-1.5 py-0.2 rounded-full text-[10px] font-bold"
+                                style={{
+                                  backgroundColor: getRateColor(conf.mainAcceptanceRate).bg,
+                                  color: getRateColor(conf.mainAcceptanceRate).text,
+                                }}
+                                title={
+                                  locale === 'ko'
+                                    ? `메인 트랙 채택률 (${conf.acceptanceRateYear} 기준)`
+                                    : `Main track acceptance rate (${conf.acceptanceRateYear})`
+                                }
+                              >
+                                {conf.mainAcceptanceRate.toFixed(1)}%
+                              </span>
+                            )}
+                          </div>
                         </div>
                       </td>
 

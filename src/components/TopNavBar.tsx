@@ -1,5 +1,6 @@
 import React from 'react';
 import {
+  BarChart3,
   Calendar as CalendarIcon,
   ChevronLeft,
   ChevronRight,
@@ -184,6 +185,18 @@ export const TopNavBar: React.FC<TopNavBarProps> = ({
         >
           <List className="w-3.5 h-3.5" />
           <span>{t.navDirectory}</span>
+        </button>
+
+        <button
+          onClick={() => onChangeView('rates-guide')}
+          className={`flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-full text-[12.5px] font-medium whitespace-nowrap transition-all cursor-pointer ${
+            activeView === 'rates-guide'
+              ? 'bg-white text-[#1a73e8] shadow-xs'
+              : 'text-[#444746] hover:text-[#1f1f1f] hover:bg-white/50'
+          }`}
+        >
+          <BarChart3 className="w-3.5 h-3.5 text-[#0b8043]" />
+          <span>{t.navRatesGuide}</span>
         </button>
       </nav>
 
