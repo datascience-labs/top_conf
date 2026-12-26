@@ -20,6 +20,7 @@ import {
   EVENT_TYPE_META,
   TRACK_TYPE_META,
   type Conference,
+  type DeadlineTiming,
   type Locale,
 } from '../types/conference';
 import {
@@ -29,6 +30,7 @@ import {
   formatRangeKo,
   projectConferenceEvents,
 } from '../utils/calendarUtils';
+import { deadlineKstLabel, deadlineOfficialLabel } from '../utils/deadlineUtils';
 
 interface ConferenceDetailModalProps {
   locale: Locale;
@@ -74,6 +76,7 @@ export const ConferenceDetailModal: React.FC<ConferenceDetailModalProps> = ({
     dateText: string;
     iso?: string;
     dday?: number | null;
+    timing?: DeadlineTiming;
   }[] = [
     {
       key: 'abs',
@@ -81,6 +84,7 @@ export const ConferenceDetailModal: React.FC<ConferenceDetailModalProps> = ({
       label: locale === 'ko' ? '초록 등록 마감 (Abstract)' : 'Abstract Deadline',
       dateText: ms.abstract ? formatFullKoDate(ms.abstract) : '-',
       iso: ms.abstract,
+      timing: ms.abstractTiming,
       dday: ms.abstract ? diffDays(referenceDate, ms.abstract) : null,
     },
     {
@@ -89,6 +93,7 @@ export const ConferenceDetailModal: React.FC<ConferenceDetailModalProps> = ({
       label: locale === 'ko' ? '논문 제출 마감 (Submission)' : 'Full Paper Submission',
       dateText: ms.submission ? formatFullKoDate(ms.submission) : '-',
       iso: ms.submission,
+      timing: ms.submissionTiming,
       dday: ms.submission ? diffDays(referenceDate, ms.submission) : null,
     },
     {
@@ -265,8 +270,13 @@ export const ConferenceDetailModal: React.FC<ConferenceDetailModalProps> = ({
                       <span className="font-medium text-[#1f1f1f] truncate">{row.label}</span>
                     </div>
                     <div className="flex items-center gap-2 shrink-0 ml-2">
-                      <span className="font-mono text-[13px] font-medium text-[#3c4043]">
-                        {row.dateText}
+                      <span className="font-mono text-[13px] font-medium text-[#3c4043] text-right">
+                        {row.timing ? deadlineKstLabel(row.timing) : row.dateText}
+                        {row.timing && (
+                          <span className="block text-[10px] text-[#5f6368]">
+                            {deadlineOfficialLabel(row.timing)}
+                          </span>
+                        )}
                       </span>
                       {row.dday !== null && row.dday !== undefined && (
                         <span
@@ -323,8 +333,18 @@ export const ConferenceDetailModal: React.FC<ConferenceDetailModalProps> = ({
                         </span>
                       </div>
                       <div className="flex items-center gap-2 shrink-0 ml-2">
-                        <span className="font-mono text-[12.5px] font-semibold text-[#004d40]">
-                          {formatFullKoDate(tr.deadline)}
+                        <span className="font-mono text-[12.5px] font-semibold text-[#004d40] text-right">
+                          {tr.deadlineTiming ? deadlineKstLabel(tr.deadlineTiming) : formatFullKoDate(tr.deadline)}
+                          {tr.deadlineTiming && (
+                            <span className="block text-[10px] text-[#5f6368]">
+                              {deadlineOfficialLabel(tr.deadlineTiming)}
+                            </span>
+                          )}
+                          {tr.abstractTiming && (
+                            <span className="block text-[10px] text-[#5f6368]" title={deadlineOfficialLabel(tr.abstractTiming)}>
+                              {locale === 'ko' ? '초록: ' : 'Abstract: '}{deadlineKstLabel(tr.abstractTiming)}
+                            </span>
+                          )}
                         </span>
                         <span
                           className={`px-2 py-0.5 rounded-full text-[10.5px] font-semibold ${

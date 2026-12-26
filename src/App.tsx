@@ -213,6 +213,11 @@ export function App() {
         upcomingCount={upcomingCount}
       />
 
+      <div className="px-4 py-1.5 bg-[#f8fafd] border-b border-[#e0e3eb] text-[11px] text-[#5f6368] text-center">
+        {locale === 'ko'
+          ? '시간이 확인된 마감은 한국시간(KST) 기준 · 그 외 일정은 공지 날짜 기준'
+          : 'Verified deadline times use Korea Standard Time (KST); other events use the published dates.'}
+      </div>
       <div className="flex-1">
         {activeView === 'dashboard' && (
           <DashboardUpcomingView

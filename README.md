@@ -17,6 +17,7 @@
 - **국문 / 영문 전환 (KO / EN):** 상단 언어 전환 버튼으로 전체 UI를 한국어·영어로 즉시 전환
 - **구글 캘린더 스타일 월간 뷰:** 미니 캘린더, 다일(Multi-day) 가로 스팬 바, 일정 구분·등급·분야 체크박스 필터, `+ 일정 추가`
 - **선택형 `.ics` 내보내기:** 즐겨찾기(관심 학회)만, 직접 선택한 일부 학회만, 또는 원하는 일정 유형(Submission/Demo·Short·Student/Rebuttal/행사)만 골라 `.ics` 다운로드
+- **마감 시간대 및 ICS:** 공식 시각이 검증된 SIGIR·WWW 2027 제출 마감은 원문 날짜(23:59 AoE, UTC−12)와 한국시간(다음 날 20:59 KST)을 구분합니다. 캘린더/카운트다운은 KST 날짜, 상세 화면은 두 날짜, ICS는 동일 시각의 UTC 타임스탬프를 사용합니다. 시각이 확인되지 않은 일정(통보, 행사, 기간, 다른 학회의 날짜 등)은 종일 일정으로 유지합니다. 출처: [SIGIR Full CFP](https://sigir2027.org/pages/submit-full.html) · [SIGIR 공식 마감 정책](https://sigir2027.org/pages/policies) · [WWW Important Dates](https://www2027.thewebconf.org/important-dates/).
 - **월간 자동 업데이트 (추정 학회 전용):** 매월 1일 GitHub Actions([monthly-update.yml](.github/workflows/monthly-update.yml))가 [update_estimated_conferences.py](scripts/update_estimated_conferences.py)를 실행해 **이미 확정(`confirmed`)된 학회는 건드리지 않고 추정(`estimated`) 학회만 자동 점검·갱신** 후 GitHub Pages에 재배포합니다.
 
 ### 로컬 실행 및 빌드
@@ -24,6 +25,7 @@
 npm install
 npm run dev      # 로컬 개발 서버 실행
 npm run build    # 배포용 정적 번들 생성 (dist/)
+npm run test:deadlines  # 공식일자/KST/ICS 회귀 검증
 python scripts/update_estimated_conferences.py --dry-run  # 월간 업데이터 점검
 ```
 

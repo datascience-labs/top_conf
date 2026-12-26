@@ -128,7 +128,7 @@ export const UI_TEXT = {
     viewInMonthCal: '월간 캘린더에서 보기',
     // ICS Modal
     icsTitle: 'Google 캘린더 (.ics) 선택 내보내기',
-    icsSub: '즐겨찾기 또는 원하는 컨퍼런스와 일정 유형만 골라 .ics 파일로 다운로드하세요.',
+    icsSub: '즐겨찾기 또는 원하는 컨퍼런스와 일정 유형을 골라 내보내세요. 확인된 마감은 실제 시간, 그 외 일정은 종일 일정입니다.',
     icsScopeStarred: '즐겨찾기(관심 학회)만',
     icsScopeCustom: '직접 선택한 학회만',
     icsScopeFiltered: '현재 필터된 전체 학회',
@@ -251,7 +251,7 @@ export const UI_TEXT = {
     viewInMonthCal: 'Open in Month Calendar',
     // ICS Modal
     icsTitle: 'Selective Google Calendar (.ics) Export',
-    icsSub: 'Export only your starred conferences or hand-picked venues and milestone types.',
+    icsSub: 'Export selected venues and milestones. Verified deadlines use their actual time; other events stay all-day.',
     icsScopeStarred: 'Starred Conferences Only',
     icsScopeCustom: 'Hand-Picked Selection',
     icsScopeFiltered: 'All Currently Filtered',

@@ -6,6 +6,7 @@ import type {
   Locale,
 } from '../types/conference';
 import { TRACK_TYPE_META } from '../types/conference';
+import { deadlineInstant, deadlineKstLabel, deadlineOfficialLabel } from './deadlineUtils';
 
 export function parseISODate(iso: string): Date {
   const [y, m, d] = iso.split('-').map(Number);
@@ -80,6 +81,7 @@ export function projectConferenceEvents(
             : `${conf.acronym} Abstract Deadline`,
         shortLabel: `[ABS] ${conf.acronym}`,
         type: 'abstract',
+        deadlineTiming: ms.abstractTiming,
         startDate: ms.abstract,
         endDate: ms.abstract,
         domain: conf.domain,
@@ -104,6 +106,7 @@ export function projectConferenceEvents(
             : `${conf.acronym} Submission Deadline`,
         shortLabel: `[SUB] ${conf.acronym}`,
         type: 'submission',
+        deadlineTiming: ms.submissionTiming,
         startDate: ms.submission,
         endDate: ms.submission,
         domain: conf.domain,
@@ -194,6 +197,28 @@ export function projectConferenceEvents(
         const trackMeta = TRACK_TYPE_META[tr.type];
         const trackTag = locale === 'ko' ? trackMeta.labelKo : trackMeta.labelEn;
         const trackName = locale === 'ko' ? tr.nameKo : tr.nameEn;
+        if (tr.abstractDeadline && tr.abstractTiming) {
+          events.push({
+            id: `${conf.id}-trk-${tr.id}-abs`,
+            conferenceId: conf.id,
+            acronym: `${conf.acronym} (${trackTag})`,
+            title: `${conf.acronym} · ${trackName} ${locale === 'ko' ? '초록 마감' : 'Abstract Deadline'}`,
+            shortLabel: `[ABS/${trackTag}] ${conf.acronym}`,
+            type: 'track',
+            trackType: tr.type,
+            startDate: tr.abstractDeadline,
+            endDate: tr.abstractDeadline,
+            deadlineTiming: tr.abstractTiming,
+            domain: conf.domain,
+            bk21If: conf.bk21If,
+            kiiseTier: conf.kiiseTier,
+            coreRank: conf.coreRank,
+            ccfRank: conf.ccfRank,
+            isEstimated: isEst,
+            location: conf.location,
+            note: trackName,
+          });
+        }
         events.push({
           id: `${conf.id}-trk-${tr.id}`,
           conferenceId: conf.id,
@@ -202,6 +227,7 @@ export function projectConferenceEvents(
           shortLabel: `[${trackTag}] ${conf.acronym}`,
           type: 'track',
           trackType: tr.type,
+          deadlineTiming: tr.deadlineTiming,
           startDate: tr.deadline,
           endDate: tr.deadline,
           domain: conf.domain,
@@ -366,17 +392,28 @@ export function generateICS(
   calendarName = 'AI Conference Watch 2027'
 ): string {
   const formatIcsDate = (iso: string) => iso.replace(/-/g, '');
+  const formatIcsInstant = (date: Date) =>
+    date.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}Z$/, 'Z');
+  const escapeText = (value: string) => value
+    .replace(/\\/g, '\\\\')
+    .replace(/\r?\n/g, '\\n')
+    .replace(/,/g, '\\,')
+    .replace(/;/g, '\\;');
+  const stamp = formatIcsInstant(new Date());
   const lines = [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',
     'PRODID:-//AI-Conference-Watch//DongA-DSL//EN',
-    `X-WR-CALNAME:${calendarName}`,
+    `X-WR-CALNAME:${escapeText(calendarName)}`,
     'CALSCALE:GREGORIAN',
   ];
 
   for (const ev of events) {
     const dtStart = formatIcsDate(ev.startDate);
     const dtEnd = formatIcsDate(addDays(ev.endDate, 1));
+    const instant = ev.deadlineTiming && !ev.isEstimated
+      ? deadlineInstant(ev.deadlineTiming)
+      : undefined;
     const descParts = [
       `Domain: ${ev.domain}`,
       ev.bk21If ? `BK21 IF: ${ev.bk21If}` : '',
@@ -384,23 +421,28 @@ export function generateICS(
       ev.ccfRank && ev.ccfRank !== 'N/A' ? `CCF: ${ev.ccfRank}` : '',
       ev.kiiseTier ? `KIISE: ${ev.kiiseTier}` : '',
       ev.isEstimated ? 'Status: Estimated (based on 2026)' : 'Status: Confirmed 2027',
+      instant && ev.deadlineTiming
+        ? `Official deadline: ${deadlineOfficialLabel(ev.deadlineTiming)}; KST: ${deadlineKstLabel(ev.deadlineTiming)}; Source: ${ev.deadlineTiming.sourceUrl}`
+        : '',
       ev.note ? `Note: ${ev.note}` : '',
     ].filter(Boolean);
 
     lines.push(
       'BEGIN:VEVENT',
       `UID:${ev.id}@ai-conference-watch.datasciencelabs.org`,
-      `DTSTART;VALUE=DATE:${dtStart}`,
-      `DTEND;VALUE=DATE:${dtEnd}`,
-      `SUMMARY:${ev.title.replace(/,/g, '\\,')}`,
-      `DESCRIPTION:${descParts.join(' | ').replace(/,/g, '\\,')}`,
-      ev.location ? `LOCATION:${ev.location.replace(/,/g, '\\,')}` : '',
+      `DTSTAMP:${stamp}`,
+      ...(instant
+        ? [`DTSTART:${formatIcsInstant(instant)}`, 'DURATION:PT1M']
+        : [`DTSTART;VALUE=DATE:${dtStart}`, `DTEND;VALUE=DATE:${dtEnd}`]),
+      `SUMMARY:${escapeText(ev.title)}`,
+      `DESCRIPTION:${escapeText(descParts.join(' | '))}`,
+      ev.location ? `LOCATION:${escapeText(ev.location)}` : '',
       'END:VEVENT'
     );
   }
 
   lines.push('END:VCALENDAR');
-  return lines.filter(Boolean).join('\r\n');
+  return lines.filter(Boolean).join('\r\n') + '\r\n';
 }
 
 export function downloadICS(events: CalendarEvent[], filename: string, calendarName?: string) {
