@@ -104,6 +104,20 @@ export const DashboardUpcomingView: React.FC<DashboardUpcomingViewProps> = ({
       }
       if (includeAux && conf.extraTracks) {
         for (const tr of conf.extraTracks) {
+          if (tr.abstractDeadline && tr.abstractTiming) {
+            const d = diffDays(referenceDate, tr.abstractDeadline);
+            if (d >= 0 && d <= 62) {
+              list.push({
+                id: `${conf.id}-trk-${tr.id}-abs`,
+                conference: conf,
+                eventType: 'track',
+                trackType: tr.type,
+                trackLabel: `${locale === 'ko' ? tr.nameKo : tr.nameEn} ${locale === 'ko' ? '초록 마감' : 'Abstract Deadline'}`,
+                dateIso: tr.abstractDeadline,
+                dday: d,
+              });
+            }
+          }
           const d = diffDays(referenceDate, tr.deadline);
           if (d >= 0 && d <= 62) {
             list.push({

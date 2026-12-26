@@ -20,6 +20,14 @@ export type DateStatus = 'confirmed' | 'estimated';
 
 export type TrackType = 'demo' | 'short' | 'student' | 'special' | 'industry' | 'workshop';
 
+// Verified time on the publisher's calendar, separate from the app's KST planning date.
+export interface DeadlineTiming {
+  officialDate: string; // YYYY-MM-DD, published date
+  time: '23:59';
+  zone: 'AoE'; // UTC-12
+  sourceUrl: string;
+}
+
 export interface ExtraTrack {
   id: string;
   type: TrackType;
@@ -27,6 +35,8 @@ export interface ExtraTrack {
   nameEn: string;
   deadline: string; // YYYY-MM-DD
   abstractDeadline?: string;
+  deadlineTiming?: DeadlineTiming;
+  abstractTiming?: DeadlineTiming;
   notification?: string;
 }
 
@@ -42,6 +52,8 @@ export type EventType =
 export interface ConferenceMilestones {
   abstract?: string; // YYYY-MM-DD
   submission?: string; // YYYY-MM-DD
+  abstractTiming?: DeadlineTiming;
+  submissionTiming?: DeadlineTiming;
   rebuttalStart?: string; // YYYY-MM-DD
   rebuttalEnd?: string; // YYYY-MM-DD
   notification?: string; // YYYY-MM-DD
@@ -124,6 +136,7 @@ export interface CalendarEvent {
   coreRank?: CoreRank;
   ccfRank?: CcfRank;
   isEstimated?: boolean;
+  deadlineTiming?: DeadlineTiming;
   location?: string;
   note?: string;
 }

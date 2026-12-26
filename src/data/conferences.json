@@ -2120,43 +2120,97 @@
     "bk21If": 4,
     "kiiseTier": "최우수",
     "dateStatus": "confirmed",
-    "basisNote": "2027 공식 일정 확정",
+    "basisNote": "2027 공식 Research & Industry 일정 (마감 AoE)",
     "location": "Dublin, Ireland",
-    "website": "https://www2027.thewebconf.org/",
+    "website": "https://www2027.thewebconf.org/important-dates/",
     "milestones": {
       "abstract": "2026-10-18",
       "submission": "2026-10-25",
-      "rebuttalStart": "2027-01-06",
-      "rebuttalEnd": "2027-01-12",
-      "notification": "2027-01-22",
+      "rebuttalStart": "2026-12-15",
+      "rebuttalEnd": "2026-12-20",
+      "notification": "2027-01-04",
       "conferenceStart": "2027-05-10",
-      "conferenceEnd": "2027-05-14"
+      "conferenceEnd": "2027-05-14",
+      "abstractTiming": {
+        "officialDate": "2026-10-18",
+        "time": "23:59",
+        "zone": "AoE",
+        "sourceUrl": "https://www2027.thewebconf.org/important-dates/"
+      },
+      "submissionTiming": {
+        "officialDate": "2026-10-25",
+        "time": "23:59",
+        "zone": "AoE",
+        "sourceUrl": "https://www2027.thewebconf.org/important-dates/"
+      }
     },
     "coreRank": "A*",
     "ccfRank": "A",
-    "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "lastCheckedAt": "2026-12-26",
+    "basisNoteEn": "Official 2027 research & industry dates (AoE deadlines)",
     "extraTracks": [
       {
         "id": "www27-short",
         "type": "short",
         "nameKo": "Short Papers 트랙",
         "nameEn": "Short Papers Track",
-        "deadline": "2026-11-16"
+        "deadline": "2026-11-16",
+        "deadlineTiming": {
+          "officialDate": "2026-11-16",
+          "time": "23:59",
+          "zone": "AoE",
+          "sourceUrl": "https://www2027.thewebconf.org/important-dates/"
+        },
+        "abstractDeadline": "2026-11-09",
+        "abstractTiming": {
+          "officialDate": "2026-11-09",
+          "time": "23:59",
+          "zone": "AoE",
+          "sourceUrl": "https://www2027.thewebconf.org/important-dates/"
+        },
+        "notification": "2027-01-04"
       },
       {
         "id": "www27-demo",
         "type": "demo",
         "nameKo": "Demo 트랙",
         "nameEn": "Demo Track",
-        "deadline": "2026-11-16"
+        "deadline": "2026-11-16",
+        "deadlineTiming": {
+          "officialDate": "2026-11-16",
+          "time": "23:59",
+          "zone": "AoE",
+          "sourceUrl": "https://www2027.thewebconf.org/important-dates/"
+        },
+        "notification": "2027-01-04"
+      },
+      {
+        "id": "www27-resource",
+        "type": "special",
+        "nameKo": "Resource Submissions",
+        "nameEn": "Resource Submissions",
+        "deadline": "2026-12-17",
+        "deadlineTiming": {
+          "officialDate": "2026-12-17",
+          "time": "23:59",
+          "zone": "AoE",
+          "sourceUrl": "https://www2027.thewebconf.org/important-dates/"
+        },
+        "notification": "2027-01-20"
       },
       {
         "id": "www27-special",
         "type": "special",
-        "nameKo": "Resource & Industry Innovation Showcase",
-        "nameEn": "Resource & Industry Innovation Showcase",
-        "deadline": "2027-01-07"
+        "nameKo": "Industry Showcase / Innovation Forum",
+        "nameEn": "Industry Showcase / Innovation Forum",
+        "deadline": "2027-01-07",
+        "deadlineTiming": {
+          "officialDate": "2027-01-07",
+          "time": "23:59",
+          "zone": "AoE",
+          "sourceUrl": "https://www2027.thewebconf.org/important-dates/"
+        },
+        "notification": "2027-01-31"
       }
     ],
     "mainAcceptanceRate": 20.1,
@@ -2271,45 +2325,130 @@
     "bk21If": 4,
     "kiiseTier": "최우수",
     "dateStatus": "confirmed",
-    "basisNote": "2027 공식 CFP 확정",
+    "basisNote": "2027 공식 Full CFP (마감 AoE, 리버털 날짜 미공개)",
     "location": "San Jose, CA, USA",
-    "website": "https://sigir.org/",
+    "website": "https://sigir2027.org/pages/submit-full.html",
     "milestones": {
       "abstract": "2027-01-14",
-      "submission": "2027-01-22",
-      "rebuttalStart": "2027-03-15",
-      "rebuttalEnd": "2027-03-19",
-      "notification": "2027-04-08",
+      "submission": "2027-01-21",
+      "notification": "2027-04-05",
       "conferenceStart": "2027-07-19",
-      "conferenceEnd": "2027-07-24"
+      "conferenceEnd": "2027-07-24",
+      "abstractTiming": {
+        "officialDate": "2027-01-14",
+        "time": "23:59",
+        "zone": "AoE",
+        "sourceUrl": "https://sigir2027.org/pages/submit-full.html"
+      },
+      "submissionTiming": {
+        "officialDate": "2027-01-21",
+        "time": "23:59",
+        "zone": "AoE",
+        "sourceUrl": "https://sigir2027.org/pages/submit-full.html"
+      }
     },
     "coreRank": "A*",
     "ccfRank": "A",
-    "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "lastCheckedAt": "2026-12-26",
+    "basisNoteEn": "Official 2027 full CFP (AoE deadlines; rebuttal dates not announced)",
     "extraTracks": [
       {
         "id": "sigir27-short",
         "type": "short",
-        "nameKo": "Short Papers 트랙 (초록 1/31)",
-        "nameEn": "Short Papers Track (Abs Jan 31)",
-        "deadline": "2027-02-05",
-        "abstractDeadline": "2027-01-31"
+        "nameKo": "Short Papers 트랙",
+        "nameEn": "Short Papers Track",
+        "deadline": "2027-02-04",
+        "abstractDeadline": "2027-01-30",
+        "deadlineTiming": {
+          "officialDate": "2027-02-04",
+          "time": "23:59",
+          "zone": "AoE",
+          "sourceUrl": "https://sigir2027.org/pages/submit-short.html"
+        },
+        "abstractTiming": {
+          "officialDate": "2027-01-30",
+          "time": "23:59",
+          "zone": "AoE",
+          "sourceUrl": "https://sigir2027.org/pages/submit-short.html"
+        },
+        "notification": "2027-04-19"
       },
       {
         "id": "sigir27-demo",
         "type": "demo",
-        "nameKo": "Demo / Resource / Reproducibility 트랙",
-        "nameEn": "Demo, Resource & Reproducibility Track",
-        "deadline": "2027-02-12",
-        "abstractDeadline": "2027-02-05"
+        "nameKo": "Demo 트랙",
+        "nameEn": "Demonstrations Track",
+        "deadline": "2027-02-11",
+        "abstractDeadline": "2027-02-04",
+        "deadlineTiming": {
+          "officialDate": "2027-02-11",
+          "time": "23:59",
+          "zone": "AoE",
+          "sourceUrl": "https://sigir2027.org/pages/submit-demo.html"
+        },
+        "abstractTiming": {
+          "officialDate": "2027-02-04",
+          "time": "23:59",
+          "zone": "AoE",
+          "sourceUrl": "https://sigir2027.org/pages/submit-demo.html"
+        },
+        "notification": "2027-04-05"
+      },
+      {
+        "id": "sigir27-resource",
+        "type": "special",
+        "nameKo": "Resources 트랙",
+        "nameEn": "Resources Track",
+        "deadline": "2027-02-11",
+        "deadlineTiming": {
+          "officialDate": "2027-02-11",
+          "time": "23:59",
+          "zone": "AoE",
+          "sourceUrl": "https://sigir2027.org/pages/submit-resource.html"
+        },
+        "abstractDeadline": "2027-02-04",
+        "abstractTiming": {
+          "officialDate": "2027-02-04",
+          "time": "23:59",
+          "zone": "AoE",
+          "sourceUrl": "https://sigir2027.org/pages/submit-resource.html"
+        },
+        "notification": "2027-04-05"
+      },
+      {
+        "id": "sigir27-reproducibility",
+        "type": "special",
+        "nameKo": "Reproducibility & Replicability 트랙",
+        "nameEn": "Reproducibility & Replicability Track",
+        "deadline": "2027-02-11",
+        "deadlineTiming": {
+          "officialDate": "2027-02-11",
+          "time": "23:59",
+          "zone": "AoE",
+          "sourceUrl": "https://sigir2027.org/pages/submit-reproducibility.html"
+        },
+        "abstractDeadline": "2027-02-04",
+        "abstractTiming": {
+          "officialDate": "2027-02-04",
+          "time": "23:59",
+          "zone": "AoE",
+          "sourceUrl": "https://sigir2027.org/pages/submit-reproducibility.html"
+        },
+        "notification": "2027-04-05"
       },
       {
         "id": "sigir27-student",
         "type": "student",
         "nameKo": "Doctoral Colloquium (박사과정)",
         "nameEn": "Doctoral Colloquium",
-        "deadline": "2027-02-26"
+        "deadline": "2027-02-25",
+        "deadlineTiming": {
+          "officialDate": "2027-02-25",
+          "time": "23:59",
+          "zone": "AoE",
+          "sourceUrl": "https://sigir2027.org/pages/submit-dc.html"
+        },
+        "notification": "2027-04-05"
       }
     ],
     "mainAcceptanceRate": 18.3,
