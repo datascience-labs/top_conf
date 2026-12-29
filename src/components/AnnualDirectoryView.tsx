@@ -473,7 +473,7 @@ export const AnnualDirectoryView: React.FC<AnnualDirectoryViewProps> = ({
                             onClick={(e) => jumpDate(ms.notification, e)}
                             className="px-2 py-1 rounded-lg bg-[#e1f5fe]/80 hover:bg-[#e1f5fe] font-mono text-[11.5px] font-medium text-[#0277bd] cursor-pointer"
                           >
-                            {formatFullKoDate(ms.notification)}
+                            {formatFullKoDate(ms.notification)}{ms.notificationApproximate ? (locale === 'ko' ? ' (예정)' : ' (approx.)') : ''}
                           </button>
                         ) : (
                           <span className="text-[#9aa0a6] text-[12px]">-</span>

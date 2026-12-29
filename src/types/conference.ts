@@ -20,6 +20,15 @@ export type DateStatus = 'confirmed' | 'estimated';
 
 export type TrackType = 'demo' | 'short' | 'student' | 'special' | 'industry' | 'workshop';
 
+// Verified time on the publisher's calendar, separate from the app's KST planning date.
+export type DeadlineTiming = {
+  officialDate: string; // YYYY-MM-DD, published date
+  sourceUrl: string;
+} & (
+  | { time: '23:59'; zone: 'AoE' } // UTC-12
+  | { time: '17:00'; zone: 'Pacific Time' } // America/Los_Angeles, PST or PDT
+);
+
 export interface ExtraTrack {
   id: string;
   type: TrackType;
@@ -27,6 +36,8 @@ export interface ExtraTrack {
   nameEn: string;
   deadline: string; // YYYY-MM-DD
   abstractDeadline?: string;
+  deadlineTiming?: DeadlineTiming;
+  abstractTiming?: DeadlineTiming;
   notification?: string;
 }
 
@@ -35,6 +46,7 @@ export type EventType =
   | 'abstract'
   | 'rebuttal'
   | 'notification'
+  | 'camera-ready'
   | 'conference'
   | 'track'
   | 'custom';
@@ -42,9 +54,14 @@ export type EventType =
 export interface ConferenceMilestones {
   abstract?: string; // YYYY-MM-DD
   submission?: string; // YYYY-MM-DD
+  abstractTiming?: DeadlineTiming;
+  submissionTiming?: DeadlineTiming;
   rebuttalStart?: string; // YYYY-MM-DD
   rebuttalEnd?: string; // YYYY-MM-DD
   notification?: string; // YYYY-MM-DD
+  notificationApproximate?: boolean;
+  cameraReady?: string; // YYYY-MM-DD
+  cameraReadyTiming?: DeadlineTiming;
   conferenceStart?: string; // YYYY-MM-DD
   conferenceEnd?: string; // YYYY-MM-DD
 }
@@ -124,6 +141,7 @@ export interface CalendarEvent {
   coreRank?: CoreRank;
   ccfRank?: CcfRank;
   isEstimated?: boolean;
+  deadlineTiming?: DeadlineTiming;
   location?: string;
   note?: string;
 }
@@ -335,6 +353,16 @@ export const EVENT_TYPE_META: Record<EventType, EventTypeMeta> = {
     textColor: '#0277bd',
     borderColor: '#81d4fa',
   },
+  'camera-ready': {
+    id: 'camera-ready',
+    labelKo: '최종본 제출 마감 (Camera-ready)',
+    labelEn: 'Camera-ready Deadline',
+    shortTag: 'CR',
+    color: '#5e35b1',
+    bgSoft: '#ede7f6',
+    textColor: '#4527a0',
+    borderColor: '#b39ddb',
+  },
   conference: {
     id: 'conference',
     labelKo: '학회 행사 기간 (Conference)',
@@ -372,6 +400,7 @@ export const EVENT_TYPES_ORDER: EventType[] = [
   'abstract',
   'rebuttal',
   'notification',
+  'camera-ready',
   'conference',
   'track',
   'custom',

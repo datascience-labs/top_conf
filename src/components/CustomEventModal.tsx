@@ -115,6 +115,7 @@ export const CustomEventModal: React.FC<CustomEventModalProps> = ({
                   'conference',
                   'abstract',
                   'notification',
+                  'camera-ready',
                 ] as EventType[]
               ).map((et) => {
                 const meta = EVENT_TYPE_META[et];
