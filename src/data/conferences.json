@@ -1959,9 +1959,9 @@
     "bk21If": 4,
     "kiiseTier": "최우수",
     "dateStatus": "confirmed",
-    "basisNote": "2027 공식 CFP 확정 (Cycle 2)",
+    "basisNote": "2027 공식 Research CFP (Cycle 2, 마감 AoE)",
     "location": "San Jose, CA, USA",
-    "website": "https://kdd.org/",
+    "website": "https://kdd2027.kdd.org/research-track-call-for-papers/",
     "cycleNote": "Cycle 2 (Research Track)",
     "milestones": {
       "abstract": "2027-01-18",
@@ -1970,12 +1970,31 @@
       "rebuttalEnd": "2027-04-04",
       "notification": "2027-05-03",
       "conferenceStart": "2027-08-01",
-      "conferenceEnd": "2027-08-05"
+      "conferenceEnd": "2027-08-05",
+      "cameraReady": "2027-05-17",
+      "abstractTiming": {
+        "officialDate": "2027-01-18",
+        "time": "23:59",
+        "zone": "AoE",
+        "sourceUrl": "https://kdd2027.kdd.org/research-track-call-for-papers/"
+      },
+      "submissionTiming": {
+        "officialDate": "2027-01-25",
+        "time": "23:59",
+        "zone": "AoE",
+        "sourceUrl": "https://kdd2027.kdd.org/research-track-call-for-papers/"
+      },
+      "cameraReadyTiming": {
+        "officialDate": "2027-05-17",
+        "time": "23:59",
+        "zone": "AoE",
+        "sourceUrl": "https://kdd2027.kdd.org/research-track-call-for-papers/"
+      }
     },
     "coreRank": "A*",
     "ccfRank": "A",
-    "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "lastCheckedAt": "2026-12-29",
+    "basisNoteEn": "Official 2027 Research CFP (Cycle 2, AoE deadlines)",
     "extraTracks": [
       {
         "id": "kdd27-special",
@@ -2723,21 +2742,35 @@
     "bk21If": 3,
     "kiiseTier": "최우수",
     "dateStatus": "confirmed",
-    "basisNote": "2027 공식 일정 확정",
+    "basisNote": "2027 공식 Research 2차 일정 (17:00 Pacific Time, 통보일 예정)",
     "location": "Copenhagen, Denmark",
     "website": "https://icde2027.github.io/",
     "milestones": {
       "submission": "2026-11-11",
-      "rebuttalStart": "2027-01-18",
-      "rebuttalEnd": "2027-01-22",
-      "notification": "2027-02-15",
-      "conferenceStart": "2027-04-19",
-      "conferenceEnd": "2027-04-23"
+      "rebuttalStart": "2027-01-08",
+      "rebuttalEnd": "2027-01-15",
+      "notification": "2027-02-10",
+      "conferenceStart": "2027-05-17",
+      "conferenceEnd": "2027-05-21",
+      "notificationApproximate": true,
+      "cameraReady": "2027-03-10",
+      "submissionTiming": {
+        "officialDate": "2026-11-11",
+        "time": "17:00",
+        "zone": "Pacific Time",
+        "sourceUrl": "https://icde2027.github.io/cf-research-papers.html"
+      },
+      "cameraReadyTiming": {
+        "officialDate": "2027-03-10",
+        "time": "17:00",
+        "zone": "Pacific Time",
+        "sourceUrl": "https://icde2027.github.io/cf-research-papers.html"
+      }
     },
     "coreRank": "A*",
     "ccfRank": "A",
-    "lastCheckedAt": "2026-12-24",
-    "basisNoteEn": "Confirmed 2027 Official CFP",
+    "lastCheckedAt": "2026-12-29",
+    "basisNoteEn": "Official 2027 Research Round 2 (17:00 Pacific Time, approximate notification)",
     "mainAcceptanceRate": 23.5,
     "acceptanceRateYear": 2025,
     "acceptanceRateBasis": "typical",
@@ -2757,7 +2790,8 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "cycleNote": "Round 2 (Research Track)"
   },
   {
     "id": "icde-2028-r1",

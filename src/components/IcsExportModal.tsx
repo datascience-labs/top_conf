@@ -38,7 +38,7 @@ export const IcsExportModal: React.FC<IcsExportModalProps> = ({
   const [selectedIds, setSelectedIds] = useState<Set<string>>(new Set());
   const [listSearch, setListSearch] = useState('');
   const [selectedTypes, setSelectedTypes] = useState<Set<EventType>>(
-    new Set(['submission', 'abstract', 'rebuttal', 'notification', 'conference', 'track', 'custom'])
+    new Set(['submission', 'abstract', 'rebuttal', 'notification', 'camera-ready', 'conference', 'track', 'custom'])
   );
 
   useEffect(() => {

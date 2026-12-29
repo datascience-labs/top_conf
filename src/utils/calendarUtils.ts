@@ -151,12 +151,36 @@ export function projectConferenceEvents(
         acronym: conf.acronym,
         title:
           locale === 'ko'
-            ? `${conf.acronym} 합격 통보`
-            : `${conf.acronym} Author Notification`,
+            ? `${conf.acronym} 합격 통보${ms.notificationApproximate ? ' (예정)' : ''}`
+            : `${conf.acronym} Author Notification${ms.notificationApproximate ? ' (approx.)' : ''}`,
         shortLabel: `[NOTI] ${conf.acronym}`,
         type: 'notification',
         startDate: ms.notification,
         endDate: ms.notification,
+        domain: conf.domain,
+        bk21If: conf.bk21If,
+        kiiseTier: conf.kiiseTier,
+        coreRank: conf.coreRank,
+        ccfRank: conf.ccfRank,
+        isEstimated: isEst,
+        location: conf.location,
+        note: conf.cycleNote,
+      });
+    }
+
+    if (ms.cameraReady) {
+      events.push({
+        id: `${conf.id}-cr`,
+        conferenceId: conf.id,
+        acronym: conf.acronym,
+        title: locale === 'ko'
+          ? `${conf.acronym} 최종본 제출 마감`
+          : `${conf.acronym} Camera-ready Deadline`,
+        shortLabel: `[CR] ${conf.acronym}`,
+        type: 'camera-ready',
+        deadlineTiming: ms.cameraReadyTiming,
+        startDate: ms.cameraReady,
+        endDate: ms.cameraReady,
         domain: conf.domain,
         bk21If: conf.bk21If,
         kiiseTier: conf.kiiseTier,
@@ -326,9 +350,10 @@ export function layoutWeekEvents(
     rebuttal: 1,
     custom: 2,
     submission: 3,
-    track: 4,
-    abstract: 5,
-    notification: 6,
+    'camera-ready': 4,
+    track: 5,
+    abstract: 6,
+    notification: 7,
   };
 
   overlapping.sort((a, b) => {

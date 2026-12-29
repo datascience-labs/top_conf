@@ -1,8 +1,23 @@
 import type { Conference, DeadlineTiming } from '../types/conference';
 
-// An explicit UTC-12 offset avoids depending on the browser/host time zone.
+// Official AoE is fixed UTC-12. Pacific Time follows the Los Angeles DST rules.
+const pacificOffset = new Intl.DateTimeFormat('en-US', {
+  timeZone: 'America/Los_Angeles',
+  timeZoneName: 'longOffset',
+});
+
 export function deadlineInstant(timing: DeadlineTiming): Date {
-  return new Date(`${timing.officialDate}T${timing.time}:00-12:00`);
+  const wallTime = `${timing.officialDate}T${timing.time}:00`;
+  if (timing.zone === 'AoE') return new Date(`${wallTime}-12:00`);
+
+  // At the only supported Pacific deadline time (17:00), the UTC probe is
+  // already after any morning DST transition on that same local date.
+  const offset = pacificOffset.formatToParts(new Date(`${wallTime}Z`))
+    .find((part) => part.type === 'timeZoneName')?.value;
+  if (!offset || !/^GMT[+-]\d{2}:\d{2}$/.test(offset)) {
+    throw new Error('Unable to resolve the published Pacific deadline offset');
+  }
+  return new Date(`${wallTime}${offset.slice(3)}`);
 }
 
 export function deadlineKstDate(timing: DeadlineTiming): string {
@@ -31,6 +46,7 @@ export function withKstPlanningDates(conf: Conference): Conference {
       ...ms,
       ...(ms.abstractTiming && { abstract: deadlineKstDate(ms.abstractTiming) }),
       ...(ms.submissionTiming && { submission: deadlineKstDate(ms.submissionTiming) }),
+      ...(ms.cameraReadyTiming && { cameraReady: deadlineKstDate(ms.cameraReadyTiming) }),
     },
     ...(conf.extraTracks && {
       extraTracks: conf.extraTracks.map((tr) => ({

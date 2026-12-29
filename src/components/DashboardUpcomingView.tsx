@@ -36,7 +36,7 @@ interface DashboardUpcomingViewProps {
 interface UpcomingDeadlineItem {
   id: string;
   conference: Conference;
-  eventType: 'submission' | 'abstract' | 'rebuttal' | 'track';
+  eventType: 'submission' | 'abstract' | 'rebuttal' | 'camera-ready' | 'track';
   trackType?: TrackType;
   trackLabel?: string;
   dateIso: string;
@@ -98,6 +98,18 @@ export const DashboardUpcomingView: React.FC<DashboardUpcomingViewProps> = ({
             eventType: 'rebuttal',
             dateIso: ms.rebuttalStart,
             endDateIso: ms.rebuttalEnd,
+            dday: d,
+          });
+        }
+      }
+      if (includeAux && ms.cameraReady) {
+        const d = diffDays(referenceDate, ms.cameraReady);
+        if (d >= 0 && d <= 62) {
+          list.push({
+            id: `${conf.id}-cr`,
+            conference: conf,
+            eventType: 'camera-ready',
+            dateIso: ms.cameraReady,
             dday: d,
           });
         }
@@ -414,6 +426,8 @@ export const DashboardUpcomingView: React.FC<DashboardUpcomingViewProps> = ({
                         ? locale === 'ko'
                           ? '초록 마감'
                           : 'Abstract'
+                        : item.eventType === 'camera-ready'
+                        ? locale === 'ko' ? '최종본 마감' : 'Camera-ready'
                         : locale === 'ko'
                         ? '리버털'
                         : 'Rebuttal'

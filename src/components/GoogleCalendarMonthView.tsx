@@ -81,7 +81,7 @@ export const GoogleCalendarMonthView: React.FC<GoogleCalendarMonthViewProps> = (
 }) => {
   const t = UI_TEXT[locale];
   const [enabledTypes, setEnabledTypes] = useState<Set<EventType>>(
-    new Set(['submission', 'abstract', 'rebuttal', 'notification', 'conference', 'track', 'custom'])
+    new Set(['submission', 'abstract', 'rebuttal', 'notification', 'camera-ready', 'conference', 'track', 'custom'])
   );
   const [enabledDomains, setEnabledDomains] = useState<Set<DomainId>>(
     new Set(DOMAINS.map((d) => d.id))

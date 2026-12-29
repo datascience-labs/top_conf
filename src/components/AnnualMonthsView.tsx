@@ -32,7 +32,7 @@ export const AnnualMonthsView: React.FC<AnnualMonthsViewProps> = ({
 }) => {
   const t = UI_TEXT[locale];
   const [visibleTypes, setVisibleTypes] = useState<Set<EventType>>(
-    new Set(['submission', 'track', 'rebuttal', 'conference', 'notification', 'custom'])
+    new Set(['submission', 'track', 'rebuttal', 'conference', 'notification', 'camera-ready', 'custom'])
   );
   const [selectedDomain, setSelectedDomain] = useState<DomainId | 'ALL'>('ALL');
   const [onlyTopTier, setOnlyTopTier] = useState(false);
@@ -78,7 +78,8 @@ export const AnnualMonthsView: React.FC<AnnualMonthsViewProps> = ({
             rebuttal: 3,
             conference: 4,
             notification: 5,
-            custom: 6,
+            'camera-ready': 6,
+            custom: 7,
           };
           return order[a.type] - order[b.type];
         });

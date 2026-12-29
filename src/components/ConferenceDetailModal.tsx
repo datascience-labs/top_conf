@@ -71,7 +71,7 @@ export const ConferenceDetailModal: React.FC<ConferenceDetailModalProps> = ({
 
   const timelineRows: {
     key: string;
-    type: 'abstract' | 'submission' | 'rebuttal' | 'notification' | 'conference';
+    type: 'abstract' | 'submission' | 'rebuttal' | 'notification' | 'camera-ready' | 'conference';
     label: string;
     dateText: string;
     iso?: string;
@@ -108,10 +108,19 @@ export const ConferenceDetailModal: React.FC<ConferenceDetailModalProps> = ({
       key: 'noti',
       type: 'notification',
       label: locale === 'ko' ? '합격 통보 (Notification)' : 'Author Notification',
-      dateText: ms.notification ? formatFullKoDate(ms.notification) : '-',
+      dateText: ms.notification ? formatFullKoDate(ms.notification) + (ms.notificationApproximate ? (locale === 'ko' ? ' (예정)' : ' (approx.)') : '') : '-',
       iso: ms.notification,
       dday: ms.notification ? diffDays(referenceDate, ms.notification) : null,
     },
+    ...(ms.cameraReady ? [{
+      key: 'cr',
+      type: 'camera-ready' as const,
+      label: locale === 'ko' ? '최종본 제출 마감 (Camera-ready)' : 'Camera-ready Deadline',
+      dateText: formatFullKoDate(ms.cameraReady),
+      iso: ms.cameraReady,
+      timing: ms.cameraReadyTiming,
+      dday: diffDays(referenceDate, ms.cameraReady),
+    }] : []),
     {
       key: 'conf',
       type: 'conference',
