@@ -24,7 +24,7 @@ const STORAGE_STARRED_KEY = 'ai_conf_watch_starred_ids_v2';
 const STORAGE_CUSTOM_EVENTS_KEY = 'ai_conf_watch_custom_events_v2';
 const STORAGE_LOCALE_KEY = 'ai_conf_watch_locale_v1';
 
-const DEFAULT_REF_DATE = '2026-12-24';
+const DEFAULT_REF_DATE = '2026-12-30';
 
 export function App() {
   const [locale, setLocale] = useState<Locale>(() => {
@@ -117,7 +117,7 @@ export function App() {
         const tracks = (c.extraTracks || [])
           .map((tr) => `${tr.type} ${tr.nameKo} ${tr.nameEn}`)
           .join(' ');
-        const hay = `${c.acronym} ${c.fullName} ${c.domain} ${c.location} ${c.subTags.join(' ')} ${c.kiiseTier} IF${c.bk21If} CORE ${c.coreRank} CCF ${c.ccfRank} ${c.societyName || ''} ${tracks}`.toLowerCase();
+        const hay = `${c.acronym} ${c.fullName} ${c.domain} ${c.location} ${c.subTags.join(' ')} ${c.kiiseTier} ${c.kiise2026Id || ''} KIISE26 ${c.kiise2026Grade || ''} ${c.kiise2026Area || ''} ${c.kiise2026Subfield || ''} IF${c.bk21If} CORE ${c.coreRank} CCF ${c.ccfRank} ${c.societyName || ''} ${tracks}`.toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;

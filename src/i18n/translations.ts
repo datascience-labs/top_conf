@@ -1,4 +1,4 @@
-import type { KiiseTier, Locale } from '../types/conference';
+import type { Kiise2026Grade, KiiseTier, Locale } from '../types/conference';
 
 export const MONTH_NAMES: Record<Locale, string[]> = {
   ko: ['1월', '2월', '3월', '4월', '5월', '6월', '7월', '8월', '9월', '10월', '11월', '12월'],
@@ -18,17 +18,28 @@ export const MONTH_NAMES: Record<Locale, string[]> = {
   ],
 };
 
-export function formatKiiseTier(tier: KiiseTier, locale: Locale): string {
+export function formatKiiseTier(tier: KiiseTier, locale: Locale, grade2026?: Kiise2026Grade): string {
+  if (grade2026 && grade2026 !== 'N/A' && grade2026 !== '국내주요') {
+    return `KIISE26 ${grade2026}`;
+  }
   if (locale === 'ko') return `KIISE ${tier}`;
   if (tier === '최우수') return 'KIISE Top';
   if (tier === '우수') return 'KIISE High';
   return 'KR Domestic';
 }
 
+export function getKiise2026BadgeStyle(grade?: Kiise2026Grade): string {
+  if (grade === 'SS') return 'bg-[#c5221f] text-white';
+  if (grade === 'S') return 'bg-[#fce8e6] text-[#c5221f]';
+  if (grade === 'A') return 'bg-[#e6f4ea] text-[#137333]';
+  if (grade === 'B') return 'bg-[#fef7e0] text-[#b06000]';
+  return 'bg-[#eceff1] text-[#37474f]';
+}
+
 export const UI_TEXT = {
   ko: {
     brandName: 'AI Conference Watch',
-    brandSub: '2027 BK21 · CORE · CCF · 국내학회',
+    brandSub: '2027 BK21 · KIISE 2026 · CORE · CCF',
     navUpcoming: '마감 임박(2달)',
     navAnnual: '연간 월별',
     navMonth: '월간 캘린더',
@@ -59,7 +70,7 @@ export const UI_TEXT = {
     kpiKorea: '2027 한국 개최 & 국내 주요 학회',
     kpiKoreaUnit: '개 학회',
     kpiKoreaSub: 'ICRA·NDSS·UbiComp 서울 + 정보과학·콘텐츠·정보통신·멀티미디어',
-    domainSectionTitle: '카테고리 및 연구 분야별 필터 (11개 분야)',
+    domainSectionTitle: '카테고리 및 연구 분야별 필터 (12개 분야)',
     domainSectionSub: '분야를 클릭하면 아래 2달 이내 마감 임박 리스트가 즉시 필터링됩니다.',
     showAllDomains: '전체 분야 보기',
     openInDirectory: '전체 학회 리스트에서 보기',
@@ -102,7 +113,7 @@ export const UI_TEXT = {
     dirCountPrefix: '총',
     dirCountSuffix: '건 표시 중 · 날짜 배지를 클릭하면 해당 월의 구글 캘린더로 이동합니다.',
     dirSearchPlaceholder: '학회명, 분야, CORE/CCF, 트랙(Demo/Short), 도시 검색...',
-    filterAllDomains: '모든 분야 (11개)',
+    filterAllDomains: '모든 분야 (12개)',
     filterAllBk21: 'BK21 인정 IF 전체',
     filterAllCore: 'CORE 등급 전체',
     filterAllCcf: 'CCF 등급 전체',
@@ -151,7 +162,7 @@ export const UI_TEXT = {
   },
   en: {
     brandName: 'AI Conference Watch',
-    brandSub: '2027 BK21 · CORE · CCF · KR Societies',
+    brandSub: '2027 BK21 · KIISE 2026 · CORE · CCF',
     navUpcoming: 'Upcoming (2M)',
     navAnnual: 'Annual Months',
     navMonth: 'Month Calendar',
@@ -182,7 +193,7 @@ export const UI_TEXT = {
     kpiKorea: '2027 Korea-Hosted & Domestic',
     kpiKoreaUnit: 'events',
     kpiKoreaSub: 'ICRA·NDSS·UbiComp Seoul + KIISE·KOCONA·KIICE·KICS·KMMS',
-    domainSectionTitle: 'Research Categories & Domains (11 Areas)',
+    domainSectionTitle: 'Research Categories & Domains (12 Areas)',
     domainSectionSub: 'Click any domain card to filter upcoming deadlines below.',
     showAllDomains: 'Show all domains',
     openInDirectory: 'Open in Full Directory',
@@ -225,7 +236,7 @@ export const UI_TEXT = {
     dirCountPrefix: 'Showing',
     dirCountSuffix: 'entries · Click any date badge to jump to that month in Google Calendar view.',
     dirSearchPlaceholder: 'Search acronym, field, CORE/CCF, Demo/Short, city...',
-    filterAllDomains: 'All Domains (11)',
+    filterAllDomains: 'All Domains (12)',
     filterAllBk21: 'All BK21 IF',
     filterAllCore: 'All CORE Ranks',
     filterAllCcf: 'All CCF Ranks',

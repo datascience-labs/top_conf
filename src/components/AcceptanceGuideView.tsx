@@ -452,7 +452,7 @@ export const AcceptanceGuideView: React.FC<AcceptanceGuideViewProps> = ({
               onChange={(e) => setDomainFilter(e.target.value as DomainId | 'ALL')}
               className="px-3 py-1.5 rounded-full border border-[#dadce0] bg-white font-medium text-[#3c4043] outline-none cursor-pointer"
             >
-              <option value="ALL">{locale === 'ko' ? '모든 분야 (11개)' : 'All Domains (11)'}</option>
+              <option value="ALL">{locale === 'ko' ? '모든 분야 (12개)' : 'All Domains (12)'}</option>
               {DOMAINS.map((d) => (
                 <option key={d.id} value={d.id}>
                   {locale === 'ko' ? d.shortKo : d.shortEn}
@@ -648,7 +648,7 @@ export const AcceptanceGuideView: React.FC<AcceptanceGuideViewProps> = ({
                     )}
                   </div>
                   <span className="text-[#5f6368] shrink-0">
-                    {formatKiiseTier(conf.kiiseTier, locale)}
+                    {formatKiiseTier(conf.kiiseTier, locale, conf.kiise2026Grade)}
                   </span>
                 </div>
               </div>

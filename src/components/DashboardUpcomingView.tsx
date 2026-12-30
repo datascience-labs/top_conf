@@ -9,7 +9,7 @@ import {
   Sparkles,
   Star,
 } from 'lucide-react';
-import { formatKiiseTier, MONTH_NAMES, UI_TEXT } from '../i18n/translations';
+import { formatKiiseTier, getKiise2026BadgeStyle, MONTH_NAMES, UI_TEXT } from '../i18n/translations';
 import {
   DOMAINS,
   DOMAIN_MAP,
@@ -57,7 +57,7 @@ export const DashboardUpcomingView: React.FC<DashboardUpcomingViewProps> = ({
   const t = UI_TEXT[locale];
   const [selectedDomain, setSelectedDomain] = useState<DomainId | 'ALL'>('ALL');
   const [tierFilter, setTierFilter] = useState<
-    'ALL' | 'IF4' | 'CORE_ASTAR' | 'CCF_A' | 'DOMESTIC'
+    'ALL' | 'KIISE26_SS' | 'IF4' | 'CORE_ASTAR' | 'CCF_A' | 'DOMESTIC'
   >('ALL');
   const [includeAux, setIncludeAux] = useState(true);
 
@@ -125,6 +125,7 @@ export const DashboardUpcomingView: React.FC<DashboardUpcomingViewProps> = ({
   const filteredUpcoming = useMemo(() => {
     return upcomingItems.filter((item) => {
       if (selectedDomain !== 'ALL' && item.conference.domain !== selectedDomain) return false;
+      if (tierFilter === 'KIISE26_SS' && item.conference.kiise2026Grade !== 'SS') return false;
       if (tierFilter === 'IF4' && item.conference.bk21If !== 4) return false;
       if (tierFilter === 'CORE_ASTAR' && item.conference.coreRank !== 'A*') return false;
       if (tierFilter === 'CCF_A' && item.conference.ccfRank !== 'A') return false;
@@ -331,6 +332,7 @@ export const DashboardUpcomingView: React.FC<DashboardUpcomingViewProps> = ({
               {(
                 [
                   { id: 'ALL', label: t.allGrades },
+                  { id: 'KIISE26_SS', label: 'KIISE26 SS' },
                   { id: 'IF4', label: 'BK21 IF 4' },
                   { id: 'CORE_ASTAR', label: 'CORE A*' },
                   { id: 'CCF_A', label: 'CCF A' },
@@ -461,15 +463,11 @@ export const DashboardUpcomingView: React.FC<DashboardUpcomingViewProps> = ({
                         )}
 
                         <span
-                          className={`px-1.5 py-0.5 rounded-full text-[10px] font-semibold ${
-                            conf.kiiseTier === '최우수'
-                              ? 'bg-[#fce8e6] text-[#c5221f]'
-                              : conf.kiiseTier === '우수'
-                              ? 'bg-[#e6f4ea] text-[#137333]'
-                              : 'bg-[#eceff1] text-[#37474f]'
-                          }`}
+                          className={`px-1.5 py-0.5 rounded-full text-[10px] font-bold ${getKiise2026BadgeStyle(
+                            conf.kiise2026Grade
+                          )}`}
                         >
-                          {formatKiiseTier(conf.kiiseTier, locale)}
+                          {formatKiiseTier(conf.kiiseTier, locale, conf.kiise2026Grade)}
                         </span>
 
                         {conf.dateStatus === 'confirmed' ? (

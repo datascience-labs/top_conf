@@ -4,6 +4,7 @@ export type DomainId =
   | 'AI/ML'
   | 'CV'
   | 'NLP'
+  | 'Bio/Med'
   | 'DB/DM/Web'
   | 'Systems/Arch'
   | 'Network/Mobile'
@@ -14,6 +15,8 @@ export type DomainId =
   | 'Domestic';
 
 export type KiiseTier = '최우수' | '우수' | '국내주요';
+export type Kiise2026Grade = 'SS' | 'S' | 'A' | 'B' | '국내주요' | 'N/A';
+export type Kiise2026Area = 'AI' | 'CS' | 'Domestic';
 export type CoreRank = 'A*' | 'A' | 'B' | 'C' | 'N/A';
 export type CcfRank = 'A' | 'B' | 'C' | 'N/A';
 export type DateStatus = 'confirmed' | 'estimated';
@@ -78,6 +81,10 @@ export interface Conference {
   subTags: string[];
   bk21If: 4 | 3 | 2 | 1 | 0;
   kiiseTier: KiiseTier;
+  kiise2026Id?: string;
+  kiise2026Grade?: Kiise2026Grade;
+  kiise2026Area?: Kiise2026Area;
+  kiise2026Subfield?: string;
   coreRank: CoreRank;
   ccfRank: CcfRank;
   societyName?: string;
@@ -184,6 +191,17 @@ export const DOMAINS: DomainMeta[] = [
     bgLight: '#f3e8fd',
     textDark: '#681da8',
     border: '#d7aefb',
+  },
+  {
+    id: 'Bio/Med',
+    labelKo: '바이오 · 의료 AI',
+    labelEn: 'Bioinformatics & Med AI',
+    shortKo: 'Bio / Med AI',
+    shortEn: 'Bio / Med AI',
+    color: '#d81b60',
+    bgLight: '#fce4ec',
+    textDark: '#880e4f',
+    border: '#f48fb1',
   },
   {
     id: 'DB/DM/Web',

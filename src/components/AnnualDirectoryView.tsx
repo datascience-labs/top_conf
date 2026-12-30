@@ -8,7 +8,7 @@ import {
   Search,
   Star,
 } from 'lucide-react';
-import { formatKiiseTier, UI_TEXT } from '../i18n/translations';
+import { formatKiiseTier, getKiise2026BadgeStyle, UI_TEXT } from '../i18n/translations';
 import { getRateColor } from './AcceptanceGuideView';
 import {
   DOMAINS,
@@ -18,6 +18,7 @@ import {
   type Conference,
   type CoreRank,
   type DomainId,
+  type Kiise2026Grade,
   type Locale,
 } from '../types/conference';
 import {
@@ -57,6 +58,7 @@ export const AnnualDirectoryView: React.FC<AnnualDirectoryViewProps> = ({
 }) => {
   const t = UI_TEXT[locale];
   const [domainFilter, setDomainFilter] = useState<DomainId | 'ALL'>(initialDomainFilter);
+  const [kiise26Filter, setKiise26Filter] = useState<Kiise2026Grade | 'ALL'>('ALL');
   const [bk21Filter, setBk21Filter] = useState<number | 'ALL'>('ALL');
   const [coreFilter, setCoreFilter] = useState<CoreRank | 'ALL'>('ALL');
   const [ccfFilter, setCcfFilter] = useState<CcfRank | 'ALL'>('ALL');
@@ -73,6 +75,7 @@ export const AnnualDirectoryView: React.FC<AnnualDirectoryViewProps> = ({
     return conferences
       .filter((c) => {
         if (domainFilter !== 'ALL' && c.domain !== domainFilter) return false;
+        if (kiise26Filter !== 'ALL' && c.kiise2026Grade !== kiise26Filter) return false;
         if (bk21Filter !== 'ALL' && c.bk21If !== bk21Filter) return false;
         if (coreFilter !== 'ALL' && c.coreRank !== coreFilter) return false;
         if (ccfFilter !== 'ALL' && c.ccfRank !== ccfFilter) return false;
@@ -82,7 +85,7 @@ export const AnnualDirectoryView: React.FC<AnnualDirectoryViewProps> = ({
           const tracksText = (c.extraTracks || [])
             .map((tr) => `${tr.type} ${tr.nameKo} ${tr.nameEn}`)
             .join(' ');
-          const hay = `${c.acronym} ${c.fullName} ${c.domain} ${c.location} ${c.subTags.join(' ')} ${c.kiiseTier} IF${c.bk21If} CORE ${c.coreRank} CCF ${c.ccfRank} ${c.societyName || ''} ${tracksText}`.toLowerCase();
+          const hay = `${c.acronym} ${c.fullName} ${c.domain} ${c.location} ${c.subTags.join(' ')} ${c.kiiseTier} ${c.kiise2026Id || ''} KIISE26 ${c.kiise2026Grade || ''} ${c.kiise2026Area || ''} ${c.kiise2026Subfield || ''} IF${c.bk21If} CORE ${c.coreRank} CCF ${c.ccfRank} ${c.societyName || ''} ${tracksText}`.toLowerCase();
           if (!hay.includes(q)) return false;
         }
         return true;
@@ -110,6 +113,7 @@ export const AnnualDirectoryView: React.FC<AnnualDirectoryViewProps> = ({
   }, [
     conferences,
     domainFilter,
+    kiise26Filter,
     bk21Filter,
     coreFilter,
     ccfFilter,
@@ -163,6 +167,23 @@ export const AnnualDirectoryView: React.FC<AnnualDirectoryViewProps> = ({
                 {locale === 'ko' ? `${d.shortKo} · ${d.labelKo}` : d.labelEn}
               </option>
             ))}
+          </select>
+
+          <select
+            value={kiise26Filter}
+            onChange={(e) => setKiise26Filter(e.target.value as Kiise2026Grade | 'ALL')}
+            className="px-3 py-1.5 rounded-full border border-[#f6aea9] bg-[#fce8e6]/40 font-semibold text-[#b31412] outline-none cursor-pointer"
+          >
+            <option value="ALL">
+              {locale === 'ko' ? '정보과학회 2026 등급 전체' : 'All KIISE 2026 Grades'}
+            </option>
+            <option value="SS">KIISE 2026 SS (최고 · 52)</option>
+            <option value="S">KIISE 2026 S (20)</option>
+            <option value="A">KIISE 2026 A (90)</option>
+            <option value="B">KIISE 2026 B (48)</option>
+            <option value="국내주요">
+              {locale === 'ko' ? '국내 주요 학회' : 'KR Domestic Societies'}
+            </option>
           </select>
 
           <select
@@ -398,9 +419,20 @@ export const AnnualDirectoryView: React.FC<AnnualDirectoryViewProps> = ({
                               </span>
                             )}
                           </div>
-                          <div className="flex items-center gap-1.5">
-                            <span className="text-[10px] font-medium text-[#5f6368]">
-                              {conf.societyName || formatKiiseTier(conf.kiiseTier, locale)}
+                          <div className="flex items-center gap-1.5 flex-wrap justify-center">
+                            <span
+                              className={`px-1.5 py-0.2 rounded-full text-[10px] font-bold ${getKiise2026BadgeStyle(
+                                conf.kiise2026Grade
+                              )}`}
+                              title={
+                                conf.kiise2026Id
+                                  ? `KIISE 2026 ID: ${conf.kiise2026Id} (${conf.kiise2026Area}/${conf.kiise2026Subfield})`
+                                  : undefined
+                              }
+                            >
+                              {conf.societyName ||
+                                formatKiiseTier(conf.kiiseTier, locale, conf.kiise2026Grade)}
+                              {conf.kiise2026Id ? ` · ${conf.kiise2026Id}` : ''}
                             </span>
                             {conf.mainAcceptanceRate !== undefined && (
                               <span

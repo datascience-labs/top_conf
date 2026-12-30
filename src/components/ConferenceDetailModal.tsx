@@ -14,7 +14,7 @@ import {
   X,
 } from 'lucide-react';
 import { getRateColor } from './AcceptanceGuideView';
-import { formatKiiseTier, UI_TEXT } from '../i18n/translations';
+import { formatKiiseTier, getKiise2026BadgeStyle, UI_TEXT } from '../i18n/translations';
 import {
   DOMAIN_MAP,
   EVENT_TYPE_META,
@@ -165,15 +165,12 @@ export const ConferenceDetailModal: React.FC<ConferenceDetailModalProps> = ({
               </span>
             )}
             <span
-              className={`px-2 py-0.5 rounded-full text-[11px] font-semibold ${
-                conference.kiiseTier === '최우수'
-                  ? 'bg-[#fce8e6] text-[#c5221f]'
-                  : conference.kiiseTier === '우수'
-                  ? 'bg-[#e6f4ea] text-[#137333]'
-                  : 'bg-[#eceff1] text-[#37474f]'
-              }`}
+              className={`px-2 py-0.5 rounded-full text-[11px] font-bold ${getKiise2026BadgeStyle(
+                conference.kiise2026Grade
+              )}`}
             >
-              {formatKiiseTier(conference.kiiseTier, locale)}
+              {formatKiiseTier(conference.kiiseTier, locale, conference.kiise2026Grade)}
+              {conference.kiise2026Id ? ` (${conference.kiise2026Id})` : ''}
             </span>
           </div>
 

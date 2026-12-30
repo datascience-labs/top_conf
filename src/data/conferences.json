@@ -59,7 +59,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "ML-01",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "AI",
+    "kiise2026Subfield": "ML"
   },
   {
     "id": "aaai-2028",
@@ -154,7 +158,11 @@
     "audienceTags": [
       "grad-top",
       "undergrad-global"
-    ]
+    ],
+    "kiise2026Id": "ML-01",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "AI",
+    "kiise2026Subfield": "ML"
   },
   {
     "id": "iclr-2027",
@@ -219,7 +227,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "ML-02",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "AI",
+    "kiise2026Subfield": "ML"
   },
   {
     "id": "iclr-2028",
@@ -290,7 +302,11 @@
     },
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "ML-02",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "AI",
+    "kiise2026Subfield": "ML"
   },
   {
     "id": "icml-2027",
@@ -378,7 +394,11 @@
     },
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "ML-03",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "AI",
+    "kiise2026Subfield": "ML"
   },
   {
     "id": "neurips-2027",
@@ -472,7 +492,11 @@
     },
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "ML-04",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "AI",
+    "kiise2026Subfield": "ML"
   },
   {
     "id": "ijcai-2027",
@@ -486,7 +510,7 @@
       "Agents"
     ],
     "bk21If": 4,
-    "kiiseTier": "최우수",
+    "kiiseTier": "우수",
     "dateStatus": "confirmed",
     "basisNote": "2027 공식 CFP 확정",
     "location": "Kyoto, Japan / Hengqin, China",
@@ -559,7 +583,11 @@
     "audienceTags": [
       "grad-top",
       "undergrad-global"
-    ]
+    ],
+    "kiise2026Id": "ML-06",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "AI",
+    "kiise2026Subfield": "ML"
   },
   {
     "id": "aistats-2027",
@@ -608,7 +636,11 @@
     ],
     "audienceTags": [
       "grad-strategic"
-    ]
+    ],
+    "kiise2026Id": "ML-09",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "AI",
+    "kiise2026Subfield": "ML"
   },
   {
     "id": "aistats-2028",
@@ -657,7 +689,11 @@
     ],
     "audienceTags": [
       "grad-strategic"
-    ]
+    ],
+    "kiise2026Id": "ML-09",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "AI",
+    "kiise2026Subfield": "ML"
   },
   {
     "id": "aamas-2027",
@@ -712,7 +748,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "ML-08",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "AI",
+    "kiise2026Subfield": "ML"
   },
   {
     "id": "aamas-2028",
@@ -767,7 +807,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "ML-08",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "AI",
+    "kiise2026Subfield": "ML"
   },
   {
     "id": "uai-2027",
@@ -811,7 +855,11 @@
     ],
     "audienceTags": [
       "grad-strategic"
-    ]
+    ],
+    "kiise2026Id": "ML-07",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "AI",
+    "kiise2026Subfield": "ML"
   },
   {
     "id": "colt-2027",
@@ -825,7 +873,7 @@
       "Optimization"
     ],
     "bk21If": 3,
-    "kiiseTier": "최우수",
+    "kiiseTier": "우수",
     "dateStatus": "confirmed",
     "basisNote": "2027 공식 CFP 확정",
     "location": "Tokyo, Japan",
@@ -853,7 +901,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "ML-05",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "AI",
+    "kiise2026Subfield": "ML"
   },
   {
     "id": "kr-2027",
@@ -904,7 +956,9 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Grade": "N/A",
+    "kiise2026Area": "AI"
   },
   {
     "id": "ecml-pkdd-2027",
@@ -961,7 +1015,11 @@
     ],
     "audienceTags": [
       "grad-strategic"
-    ]
+    ],
+    "kiise2026Id": "DM-10",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "DM"
   },
   {
     "id": "cvpr-2027",
@@ -1049,7 +1107,11 @@
     },
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "CV-01",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "AI",
+    "kiise2026Subfield": "CV"
   },
   {
     "id": "cvpr-2028",
@@ -1110,7 +1172,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "CV-01",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "AI",
+    "kiise2026Subfield": "CV"
   },
   {
     "id": "iccv-2027",
@@ -1185,7 +1251,11 @@
     "audienceTags": [
       "grad-top",
       "undergrad-global"
-    ]
+    ],
+    "kiise2026Id": "CV-02",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "AI",
+    "kiise2026Subfield": "CV"
   },
   {
     "id": "wacv-2027",
@@ -1233,7 +1303,11 @@
     ],
     "audienceTags": [
       "grad-strategic"
-    ]
+    ],
+    "kiise2026Id": "CV-04",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "AI",
+    "kiise2026Subfield": "CV"
   },
   {
     "id": "wacv-2028",
@@ -1289,7 +1363,11 @@
     },
     "audienceTags": [
       "grad-strategic"
-    ]
+    ],
+    "kiise2026Id": "CV-04",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "AI",
+    "kiise2026Subfield": "CV"
   },
   {
     "id": "miccai-2027",
@@ -1297,7 +1375,7 @@
     "shortName": "MICCAI",
     "edition": 2027,
     "fullName": "International Conference on Medical Image Computing and Computer Assisted Intervention",
-    "domain": "CV",
+    "domain": "Bio/Med",
     "subTags": [
       "Medical Imaging",
       "Healthcare AI"
@@ -1340,7 +1418,11 @@
     ],
     "audienceTags": [
       "grad-strategic"
-    ]
+    ],
+    "kiise2026Id": "BIO-02",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "AI",
+    "kiise2026Subfield": "Bio"
   },
   {
     "id": "bmvc-2027",
@@ -1384,7 +1466,11 @@
     ],
     "audienceTags": [
       "grad-strategic"
-    ]
+    ],
+    "kiise2026Id": "CV-03",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "AI",
+    "kiise2026Subfield": "CV"
   },
   {
     "id": "acl-2027",
@@ -1494,7 +1580,11 @@
     "audienceTags": [
       "grad-top",
       "undergrad-global"
-    ]
+    ],
+    "kiise2026Id": "NLP-01",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "AI",
+    "kiise2026Subfield": "NLP"
   },
   {
     "id": "emnlp-2027",
@@ -1583,7 +1673,11 @@
     },
     "audienceTags": [
       "grad-strategic"
-    ]
+    ],
+    "kiise2026Id": "NLP-02",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "AI",
+    "kiise2026Subfield": "NLP"
   },
   {
     "id": "naacl-2027",
@@ -1597,7 +1691,7 @@
       "Computational Linguistics"
     ],
     "bk21If": 3,
-    "kiiseTier": "우수",
+    "kiiseTier": "최우수",
     "dateStatus": "confirmed",
     "basisNote": "2027 공식 일정 확정 (Commitment 12/23)",
     "location": "San Francisco, CA, USA",
@@ -1663,7 +1757,11 @@
     "audienceTags": [
       "grad-strategic",
       "undergrad-global"
-    ]
+    ],
+    "kiise2026Id": "NLP-03",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "AI",
+    "kiise2026Subfield": "NLP"
   },
   {
     "id": "eacl-2027",
@@ -1710,7 +1808,11 @@
     ],
     "audienceTags": [
       "grad-strategic"
-    ]
+    ],
+    "kiise2026Id": "NLP-06",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "AI",
+    "kiise2026Subfield": "NLP"
   },
   {
     "id": "coling-2027",
@@ -1758,7 +1860,11 @@
     ],
     "audienceTags": [
       "grad-strategic"
-    ]
+    ],
+    "kiise2026Id": "NLP-05",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "AI",
+    "kiise2026Subfield": "NLP"
   },
   {
     "id": "colm-2027",
@@ -1803,7 +1909,9 @@
     ],
     "audienceTags": [
       "grad-strategic"
-    ]
+    ],
+    "kiise2026Grade": "N/A",
+    "kiise2026Area": "AI"
   },
   {
     "id": "interspeech-2027",
@@ -1860,7 +1968,11 @@
     },
     "audienceTags": [
       "grad-strategic"
-    ]
+    ],
+    "kiise2026Id": "NLP-11",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "AI",
+    "kiise2026Subfield": "NLP"
   },
   {
     "id": "icassp-2027",
@@ -1902,7 +2014,11 @@
     ],
     "audienceTags": [
       "grad-strategic"
-    ]
+    ],
+    "kiise2026Id": "NLP-10",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "AI",
+    "kiise2026Subfield": "NLP"
   },
   {
     "id": "icassp-2028",
@@ -1942,7 +2058,11 @@
     ],
     "audienceTags": [
       "grad-strategic"
-    ]
+    ],
+    "kiise2026Id": "NLP-10",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "AI",
+    "kiise2026Subfield": "NLP"
   },
   {
     "id": "kdd-2027",
@@ -2039,7 +2159,11 @@
     },
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "DM-01",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "DM"
   },
   {
     "id": "kdd-2028-c1",
@@ -2103,7 +2227,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "DM-01",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "DM"
   },
   {
     "id": "www-2027",
@@ -2193,7 +2321,11 @@
     "audienceTags": [
       "grad-top",
       "undergrad-global"
-    ]
+    ],
+    "kiise2026Id": "DM-04",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "DM"
   },
   {
     "id": "www-2028",
@@ -2254,7 +2386,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "DM-04",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "DM"
   },
   {
     "id": "sigir-2027",
@@ -2355,7 +2491,11 @@
     "audienceTags": [
       "grad-top",
       "undergrad-global"
-    ]
+    ],
+    "kiise2026Id": "DM-02",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "DM"
   },
   {
     "id": "sigmod-2027",
@@ -2428,7 +2568,11 @@
     "audienceTags": [
       "grad-top",
       "undergrad-global"
-    ]
+    ],
+    "kiise2026Id": "DB-01",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "DB"
   },
   {
     "id": "sigmod-2027-r2",
@@ -2482,7 +2626,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "DB-01",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "DB"
   },
   {
     "id": "vldb-2027",
@@ -2568,7 +2716,11 @@
     "audienceTags": [
       "grad-top",
       "undergrad-global"
-    ]
+    ],
+    "kiise2026Id": "DB-02",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "DB"
   },
   {
     "id": "icde-2027",
@@ -2618,7 +2770,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "DB-03",
+    "kiise2026Grade": "S",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "DB"
   },
   {
     "id": "icde-2028-r1",
@@ -2667,7 +2823,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "DB-03",
+    "kiise2026Grade": "S",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "DB"
   },
   {
     "id": "cikm-2027",
@@ -2682,7 +2842,7 @@
       "Data Mining"
     ],
     "bk21If": 3,
-    "kiiseTier": "우수",
+    "kiiseTier": "최우수",
     "dateStatus": "estimated",
     "basisNote": "개최지(시드니)·행사일 확정 / 마감일은 2026년 5월 패턴 예상",
     "location": "Sydney, Australia",
@@ -2755,7 +2915,11 @@
     "audienceTags": [
       "grad-strategic",
       "undergrad-global"
-    ]
+    ],
+    "kiise2026Id": "DM-05",
+    "kiise2026Grade": "S",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "DM"
   },
   {
     "id": "wsdm-2027",
@@ -2803,7 +2967,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "DM-03",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "DM"
   },
   {
     "id": "wsdm-2028",
@@ -2851,7 +3019,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "DM-03",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "DM"
   },
   {
     "id": "icdm-2027",
@@ -2865,7 +3037,7 @@
       "Analytics"
     ],
     "bk21If": 3,
-    "kiiseTier": "우수",
+    "kiiseTier": "최우수",
     "dateStatus": "confirmed",
     "basisNote": "2027 공식 CFP 확정",
     "location": "Brisbane, Australia",
@@ -2901,7 +3073,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "DM-06",
+    "kiise2026Grade": "S",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "DM"
   },
   {
     "id": "recsys-2027",
@@ -2988,7 +3164,11 @@
     "audienceTags": [
       "grad-strategic",
       "undergrad-global"
-    ]
+    ],
+    "kiise2026Id": "DM-11",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "DM"
   },
   {
     "id": "pods-2027",
@@ -3029,7 +3209,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "DB-04",
+    "kiise2026Grade": "S",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "DB"
   },
   {
     "id": "edbt-2027",
@@ -3070,7 +3254,11 @@
     ],
     "audienceTags": [
       "grad-strategic"
-    ]
+    ],
+    "kiise2026Id": "DB-06",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "DB"
   },
   {
     "id": "ecir-2027",
@@ -3118,7 +3306,9 @@
     ],
     "audienceTags": [
       "grad-strategic"
-    ]
+    ],
+    "kiise2026Grade": "N/A",
+    "kiise2026Area": "CS"
   },
   {
     "id": "pakdd-2027",
@@ -3160,7 +3350,11 @@
     ],
     "audienceTags": [
       "grad-strategic"
-    ]
+    ],
+    "kiise2026Id": "DM-09",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "DM"
   },
   {
     "id": "osdi-2027",
@@ -3205,7 +3399,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "OS-04",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "OS"
   },
   {
     "id": "osdi-2028",
@@ -3246,7 +3444,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "OS-04",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "OS"
   },
   {
     "id": "sosp-2027",
@@ -3291,7 +3493,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "OS-03",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "OS"
   },
   {
     "id": "asplos-2027",
@@ -3333,7 +3539,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "OS-01",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "OS"
   },
   {
     "id": "asplos-2028",
@@ -3374,7 +3584,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "OS-01",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "OS"
   },
   {
     "id": "isca-2027",
@@ -3419,7 +3633,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "ARCH-02",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Arch"
   },
   {
     "id": "isca-2028",
@@ -3460,7 +3678,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "ARCH-02",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Arch"
   },
   {
     "id": "micro-2027",
@@ -3505,7 +3727,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "ARCH-03",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Arch"
   },
   {
     "id": "hpca-2027",
@@ -3547,7 +3773,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "ARCH-01",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Arch"
   },
   {
     "id": "hpca-2028",
@@ -3591,7 +3821,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "ARCH-01",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Arch"
   },
   {
     "id": "usenix-atc-2027",
@@ -3636,7 +3870,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "OS-08",
+    "kiise2026Grade": "S",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "OS"
   },
   {
     "id": "fast-2027",
@@ -3677,7 +3915,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "OS-09",
+    "kiise2026Grade": "S",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "OS"
   },
   {
     "id": "eurosys-2027",
@@ -3718,7 +3960,11 @@
     ],
     "audienceTags": [
       "grad-strategic"
-    ]
+    ],
+    "kiise2026Id": "OS-05",
+    "kiise2026Grade": "S",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "OS"
   },
   {
     "id": "ppopp-2027",
@@ -3759,7 +4005,11 @@
     ],
     "audienceTags": [
       "grad-strategic"
-    ]
+    ],
+    "kiise2026Id": "HPC-01",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "HPC"
   },
   {
     "id": "rtss-2027",
@@ -3803,7 +4053,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "OS-02",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "OS"
   },
   {
     "id": "dac-2027",
@@ -3846,7 +4100,11 @@
     ],
     "audienceTags": [
       "grad-strategic"
-    ]
+    ],
+    "kiise2026Id": "ARCH-04",
+    "kiise2026Grade": "S",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Arch"
   },
   {
     "id": "sc-2027",
@@ -3891,7 +4149,11 @@
     ],
     "audienceTags": [
       "grad-strategic"
-    ]
+    ],
+    "kiise2026Id": "HPC-02",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "HPC"
   },
   {
     "id": "iccad-2027",
@@ -3935,7 +4197,11 @@
     ],
     "audienceTags": [
       "grad-strategic"
-    ]
+    ],
+    "kiise2026Id": "ARCH-09",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Arch"
   },
   {
     "id": "sigcomm-2027",
@@ -3984,7 +4250,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "NET-03",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Net"
   },
   {
     "id": "nsdi-2027",
@@ -4025,7 +4295,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "NET-04",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Net"
   },
   {
     "id": "nsdi-2028",
@@ -4066,7 +4340,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "NET-04",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Net"
   },
   {
     "id": "mobicom-2027",
@@ -4114,7 +4392,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "NET-02",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Net"
   },
   {
     "id": "infocom-2027",
@@ -4156,7 +4438,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "NET-01",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Net"
   },
   {
     "id": "infocom-2028",
@@ -4198,7 +4484,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "NET-01",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Net"
   },
   {
     "id": "mobisys-2027",
@@ -4247,7 +4537,11 @@
     ],
     "audienceTags": [
       "grad-strategic"
-    ]
+    ],
+    "kiise2026Id": "NET-06",
+    "kiise2026Grade": "S",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Net"
   },
   {
     "id": "sensys-2027",
@@ -4262,7 +4556,7 @@
       "Embedded AI"
     ],
     "bk21If": 3,
-    "kiiseTier": "최우수",
+    "kiiseTier": "우수",
     "dateStatus": "confirmed",
     "basisNote": "2027 공식 일정 확정",
     "location": "Boulder, CO, USA",
@@ -4291,7 +4585,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "NET-11",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Net"
   },
   {
     "id": "sigmetrics-2027",
@@ -4335,7 +4633,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "OS-07",
+    "kiise2026Grade": "S",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "OS"
   },
   {
     "id": "imc-2027",
@@ -4349,7 +4651,7 @@
       "Networking"
     ],
     "bk21If": 3,
-    "kiiseTier": "최우수",
+    "kiiseTier": "우수",
     "dateStatus": "confirmed",
     "basisNote": "2027 공식 CFP 확정 (Cycle 2)",
     "location": "Atlanta, GA, USA",
@@ -4379,7 +4681,11 @@
     ],
     "audienceTags": [
       "grad-strategic"
-    ]
+    ],
+    "kiise2026Id": "NET-08",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Net"
   },
   {
     "id": "conext-2027",
@@ -4393,7 +4699,7 @@
       "Protocols"
     ],
     "bk21If": 3,
-    "kiiseTier": "우수",
+    "kiiseTier": "최우수",
     "dateStatus": "estimated",
     "basisNote": "2026년 6월 Summer Round 패턴 기반 예상",
     "location": "Rio de Janeiro, Brazil",
@@ -4421,7 +4727,11 @@
     ],
     "audienceTags": [
       "grad-strategic"
-    ]
+    ],
+    "kiise2026Id": "NET-05",
+    "kiise2026Grade": "S",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Net"
   },
   {
     "id": "percom-2027",
@@ -4468,7 +4778,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "NET-10",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Net"
   },
   {
     "id": "sp-2027",
@@ -4513,7 +4827,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "SEC-03",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Sec"
   },
   {
     "id": "sp-2028-c1",
@@ -4556,7 +4874,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "SEC-03",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Sec"
   },
   {
     "id": "ccs-2027-c1",
@@ -4610,7 +4932,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "SEC-01",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Sec"
   },
   {
     "id": "ccs-2027-c2",
@@ -4662,7 +4988,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "SEC-01",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Sec"
   },
   {
     "id": "usenix-sec-2027",
@@ -4711,7 +5041,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "SEC-04",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Sec"
   },
   {
     "id": "ndss-2027",
@@ -4759,7 +5093,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "SEC-06",
+    "kiise2026Grade": "S",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Sec"
   },
   {
     "id": "ndss-2028-s",
@@ -4808,7 +5146,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "SEC-06",
+    "kiise2026Grade": "S",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Sec"
   },
   {
     "id": "crypto-2027",
@@ -4852,7 +5194,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "SEC-02",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Sec"
   },
   {
     "id": "eurocrypt-2027",
@@ -4894,7 +5240,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "SEC-05",
+    "kiise2026Grade": "S",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Sec"
   },
   {
     "id": "asiacrypt-2027",
@@ -4938,7 +5288,11 @@
     ],
     "audienceTags": [
       "grad-strategic"
-    ]
+    ],
+    "kiise2026Id": "SEC-09",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Sec"
   },
   {
     "id": "asiaccs-2027",
@@ -4980,7 +5334,11 @@
     ],
     "audienceTags": [
       "grad-strategic"
-    ]
+    ],
+    "kiise2026Id": "SEC-08",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Sec"
   },
   {
     "id": "acsac-2027",
@@ -5021,7 +5379,11 @@
     ],
     "audienceTags": [
       "grad-strategic"
-    ]
+    ],
+    "kiise2026Id": "SEC-07",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Sec"
   },
   {
     "id": "pets-2027",
@@ -5064,7 +5426,11 @@
     ],
     "audienceTags": [
       "grad-strategic"
-    ]
+    ],
+    "kiise2026Id": "SEC-20",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Sec"
   },
   {
     "id": "icse-2027",
@@ -5126,7 +5492,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "SE-03",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "SE"
   },
   {
     "id": "icse-2028",
@@ -5190,7 +5560,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "SE-03",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "SE"
   },
   {
     "id": "fse-2027",
@@ -5268,7 +5642,11 @@
     "audienceTags": [
       "grad-top",
       "undergrad-global"
-    ]
+    ],
+    "kiise2026Id": "SE-02",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "SE"
   },
   {
     "id": "ase-2027",
@@ -5342,7 +5720,11 @@
     "audienceTags": [
       "grad-top",
       "undergrad-global"
-    ]
+    ],
+    "kiise2026Id": "SE-01",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "SE"
   },
   {
     "id": "issta-2027",
@@ -5416,7 +5798,11 @@
     "audienceTags": [
       "grad-strategic",
       "undergrad-global"
-    ]
+    ],
+    "kiise2026Id": "SE-04",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "SE"
   },
   {
     "id": "popl-2027",
@@ -5457,7 +5843,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "PL-04",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "PL"
   },
   {
     "id": "popl-2028",
@@ -5500,7 +5890,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "PL-04",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "PL"
   },
   {
     "id": "pldi-2027",
@@ -5544,7 +5938,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "PL-03",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "PL"
   },
   {
     "id": "oopsla-2027",
@@ -5590,7 +5988,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "PL-02",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "PL"
   },
   {
     "id": "icfp-2027",
@@ -5634,7 +6036,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "PL-05",
+    "kiise2026Grade": "S",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "PL"
   },
   {
     "id": "ecoop-2027",
@@ -5679,7 +6085,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "PL-09",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "PL"
   },
   {
     "id": "cav-2027",
@@ -5723,7 +6133,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "PL-01",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "PL"
   },
   {
     "id": "chi-2027",
@@ -5812,7 +6226,11 @@
     "audienceTags": [
       "grad-top",
       "undergrad-global"
-    ]
+    ],
+    "kiise2026Id": "CGI-01",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "CGI"
   },
   {
     "id": "chi-2028",
@@ -5877,7 +6295,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "CGI-01",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "CGI"
   },
   {
     "id": "siggraph-2027",
@@ -5951,7 +6373,11 @@
     "audienceTags": [
       "grad-top",
       "undergrad-global"
-    ]
+    ],
+    "kiise2026Id": "CGI-02",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "CGI"
   },
   {
     "id": "acmmm-2027",
@@ -5965,7 +6391,7 @@
       "Vision & Audio"
     ],
     "bk21If": 4,
-    "kiiseTier": "최우수",
+    "kiiseTier": "우수",
     "dateStatus": "estimated",
     "basisNote": "개최지(홍콩)·행사일 확정 / 마감일은 4월 초 패턴 예상",
     "location": "Hong Kong SAR, China",
@@ -6038,7 +6464,11 @@
     "audienceTags": [
       "grad-top",
       "undergrad-global"
-    ]
+    ],
+    "kiise2026Id": "CGI-13",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "CGI"
   },
   {
     "id": "uist-2027",
@@ -6112,7 +6542,11 @@
     "audienceTags": [
       "grad-top",
       "undergrad-global"
-    ]
+    ],
+    "kiise2026Id": "CGI-04",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "CGI"
   },
   {
     "id": "cscw-2027",
@@ -6126,7 +6560,7 @@
       "HCI"
     ],
     "bk21If": 3,
-    "kiiseTier": "최우수",
+    "kiiseTier": "우수",
     "dateStatus": "confirmed",
     "basisNote": "2027 공식 행사일 확정 (PACM HCI 롤링 사이클)",
     "location": "Philadelphia, PA, USA",
@@ -6155,7 +6589,11 @@
     ],
     "audienceTags": [
       "grad-strategic"
-    ]
+    ],
+    "kiise2026Id": "CGI-09",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "CGI"
   },
   {
     "id": "ubicomp-2027",
@@ -6213,7 +6651,11 @@
     "audienceTags": [
       "grad-strategic",
       "undergrad-global"
-    ]
+    ],
+    "kiise2026Id": "CGI-08",
+    "kiise2026Grade": "S",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "CGI"
   },
   {
     "id": "ieee-vis-2027",
@@ -6262,7 +6704,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "CGI-05",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "CGI"
   },
   {
     "id": "ieee-vr-2027",
@@ -6276,7 +6722,7 @@
       "3D UI"
     ],
     "bk21If": 3,
-    "kiiseTier": "우수",
+    "kiiseTier": "최우수",
     "dateStatus": "confirmed",
     "basisNote": "2027 공식 일정 확정",
     "location": "Melbourne, Australia",
@@ -6311,7 +6757,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "CGI-06",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "CGI"
   },
   {
     "id": "stoc-2027",
@@ -6353,7 +6803,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "ALG-04",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Alg"
   },
   {
     "id": "focs-2027",
@@ -6395,7 +6849,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "ALG-01",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Alg"
   },
   {
     "id": "soda-2027",
@@ -6436,7 +6894,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "ALG-03",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Alg"
   },
   {
     "id": "lics-2027",
@@ -6479,7 +6941,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "PL-06",
+    "kiise2026Grade": "S",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "PL"
   },
   {
     "id": "icra-2027",
@@ -6494,7 +6960,7 @@
       "Embodied AI"
     ],
     "bk21If": 3,
-    "kiiseTier": "최우수",
+    "kiiseTier": "우수",
     "dateStatus": "confirmed",
     "basisNote": "2027 서울 COEX 개최 확정",
     "location": "Seoul, South Korea 🇰🇷",
@@ -6545,7 +7011,11 @@
     "audienceTags": [
       "grad-strategic",
       "undergrad-global"
-    ]
+    ],
+    "kiise2026Id": "RB-02",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "AI",
+    "kiise2026Subfield": "Robot"
   },
   {
     "id": "icra-2028",
@@ -6559,7 +7029,7 @@
       "2028 투고"
     ],
     "bk21If": 3,
-    "kiiseTier": "최우수",
+    "kiiseTier": "우수",
     "dateStatus": "estimated",
     "basisNote": "2026년 9월 중순 마감 패턴 기반 예상",
     "location": "TBD (May 2028)",
@@ -6591,7 +7061,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "RB-02",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "AI",
+    "kiise2026Subfield": "Robot"
   },
   {
     "id": "iros-2027",
@@ -6633,7 +7107,11 @@
     ],
     "audienceTags": [
       "grad-strategic"
-    ]
+    ],
+    "kiise2026Id": "RB-03",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "AI",
+    "kiise2026Subfield": "Robot"
   },
   {
     "id": "rss-2027",
@@ -6647,7 +7125,7 @@
       "Embodied AI"
     ],
     "bk21If": 3,
-    "kiiseTier": "최우수",
+    "kiiseTier": "우수",
     "dateStatus": "confirmed",
     "basisNote": "2027 공식 일정 확정 (Stage 2 최종 4/16)",
     "location": "Athens, Greece",
@@ -6677,7 +7155,11 @@
     ],
     "audienceTags": [
       "grad-top"
-    ]
+    ],
+    "kiise2026Id": "RB-04",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "AI",
+    "kiise2026Subfield": "Robot"
   },
   {
     "id": "corl-2027",
@@ -6721,7 +7203,11 @@
     ],
     "audienceTags": [
       "grad-strategic"
-    ]
+    ],
+    "kiise2026Id": "RB-01",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "AI",
+    "kiise2026Subfield": "Robot"
   },
   {
     "id": "kcse-2027",
@@ -6769,7 +7255,10 @@
     ],
     "audienceTags": [
       "undergrad-domestic"
-    ]
+    ],
+    "kiise2026Grade": "국내주요",
+    "kiise2026Area": "Domestic",
+    "kiise2026Subfield": "Domestic"
   },
   {
     "id": "kcc-2027",
@@ -6841,7 +7330,10 @@
     "audienceTags": [
       "undergrad-domestic",
       "grad-strategic"
-    ]
+    ],
+    "kiise2026Grade": "국내주요",
+    "kiise2026Area": "Domestic",
+    "kiise2026Subfield": "Domestic"
   },
   {
     "id": "ksc-2027",
@@ -6898,7 +7390,10 @@
     "audienceTags": [
       "undergrad-domestic",
       "grad-strategic"
-    ]
+    ],
+    "kiise2026Grade": "국내주요",
+    "kiise2026Area": "Domestic",
+    "kiise2026Subfield": "Domestic"
   },
   {
     "id": "kocona-2027-spring",
@@ -6967,7 +7462,10 @@
     },
     "audienceTags": [
       "undergrad-domestic"
-    ]
+    ],
+    "kiise2026Grade": "국내주요",
+    "kiise2026Area": "Domestic",
+    "kiise2026Subfield": "Domestic"
   },
   {
     "id": "iccc-2027-kocona",
@@ -7013,7 +7511,10 @@
     ],
     "audienceTags": [
       "undergrad-domestic"
-    ]
+    ],
+    "kiise2026Grade": "국내주요",
+    "kiise2026Area": "Domestic",
+    "kiise2026Subfield": "Domestic"
   },
   {
     "id": "kiice-2027-spring",
@@ -7081,7 +7582,10 @@
     },
     "audienceTags": [
       "undergrad-domestic"
-    ]
+    ],
+    "kiise2026Grade": "국내주요",
+    "kiise2026Area": "Domestic",
+    "kiise2026Subfield": "Domestic"
   },
   {
     "id": "kiice-2027-fall",
@@ -7133,7 +7637,10 @@
     ],
     "audienceTags": [
       "undergrad-domestic"
-    ]
+    ],
+    "kiise2026Grade": "국내주요",
+    "kiise2026Area": "Domestic",
+    "kiise2026Subfield": "Domestic"
   },
   {
     "id": "kics-2027-winter",
@@ -7202,7 +7709,10 @@
     "audienceTags": [
       "undergrad-domestic",
       "grad-strategic"
-    ]
+    ],
+    "kiise2026Grade": "국내주요",
+    "kiise2026Area": "Domestic",
+    "kiise2026Subfield": "Domestic"
   },
   {
     "id": "kics-2027-summer",
@@ -7254,7 +7764,10 @@
     ],
     "audienceTags": [
       "undergrad-domestic"
-    ]
+    ],
+    "kiise2026Grade": "국내주요",
+    "kiise2026Area": "Domestic",
+    "kiise2026Subfield": "Domestic"
   },
   {
     "id": "kics-2027-fall",
@@ -7306,7 +7819,10 @@
     ],
     "audienceTags": [
       "undergrad-domestic"
-    ]
+    ],
+    "kiise2026Grade": "국내주요",
+    "kiise2026Area": "Domestic",
+    "kiise2026Subfield": "Domestic"
   },
   {
     "id": "kmms-2027-spring",
@@ -7374,7 +7890,10 @@
     },
     "audienceTags": [
       "undergrad-domestic"
-    ]
+    ],
+    "kiise2026Grade": "국내주요",
+    "kiise2026Area": "Domestic",
+    "kiise2026Subfield": "Domestic"
   },
   {
     "id": "kmms-2027-fall",
@@ -7426,6 +7945,5332 @@
     ],
     "audienceTags": [
       "undergrad-domestic"
+    ],
+    "kiise2026Grade": "국내주요",
+    "kiise2026Area": "Domestic",
+    "kiise2026Subfield": "Domestic"
+  },
+  {
+    "id": "kiise26-nlp-04",
+    "acronym": "ACL Findings 2027",
+    "shortName": "ACL Findings",
+    "edition": 2027,
+    "fullName": "Annual Meeting of the Association for Computational Linguistics",
+    "domain": "NLP",
+    "subTags": [
+      "KIISE26-A",
+      "NLP",
+      "AI"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "NLP-04",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "AI",
+    "kiise2026Subfield": "NLP",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(NLP-04, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (NLP-04, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=ACL%20Findings%202027%20Annual%20Meeting%20of%20the%20Association%20for%20Computational%20Linguistics%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-01-04",
+      "conferenceStart": "2027-08-17",
+      "conferenceEnd": "2027-08-20"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-nlp-07",
+    "acronym": "EMNLP Findings 2027",
+    "shortName": "EMNLP Findings",
+    "edition": 2027,
+    "fullName": "Conference on Empirical Methods in Natural Language Processing",
+    "domain": "NLP",
+    "subTags": [
+      "KIISE26-A",
+      "NLP",
+      "AI"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "NLP-07",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "AI",
+    "kiise2026Subfield": "NLP",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(NLP-07, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (NLP-07, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=EMNLP%20Findings%202027%20Conference%20on%20Empirical%20Methods%20in%20Natural%20Language%20Processing%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-05-25",
+      "conferenceStart": "2027-11-08",
+      "conferenceEnd": "2027-11-11"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-nlp-08",
+    "acronym": "IJCNLP 2027",
+    "shortName": "IJCNLP",
+    "edition": 2027,
+    "fullName": "International Joint Conference on Natural Language Processing",
+    "domain": "NLP",
+    "subTags": [
+      "KIISE26-A",
+      "NLP",
+      "AI"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "NLP-08",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "AI",
+    "kiise2026Subfield": "NLP",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(NLP-08, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (NLP-08, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=IJCNLP%202027%20International%20Joint%20Conference%20on%20Natural%20Language%20Processing%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-06-15",
+      "conferenceStart": "2027-11-15",
+      "conferenceEnd": "2027-11-18"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-nlp-09",
+    "acronym": "NAACL Findings 2027",
+    "shortName": "NAACL Findings",
+    "edition": 2027,
+    "fullName": "Annual Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics",
+    "domain": "NLP",
+    "subTags": [
+      "KIISE26-A",
+      "NLP",
+      "AI"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "NLP-09",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "AI",
+    "kiise2026Subfield": "NLP",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(NLP-09, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (NLP-09, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=NAACL%20Findings%202027%20Annual%20Conference%20of%20the%20Nations%20of%20the%20Americas%20Chapter%20of%20the%20Association%20for%20Computational%20Linguistics%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2026-12-24",
+      "conferenceStart": "2027-06-06",
+      "conferenceEnd": "2027-06-09"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-cv-05",
+    "acronym": "ACCV 2027",
+    "shortName": "ACCV",
+    "edition": 2027,
+    "fullName": "Asian Conference on Computer Vision",
+    "domain": "CV",
+    "subTags": [
+      "KIISE26-B",
+      "CV",
+      "AI"
+    ],
+    "bk21If": 1,
+    "kiiseTier": "우수",
+    "kiise2026Id": "CV-05",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "AI",
+    "kiise2026Subfield": "CV",
+    "coreRank": "B",
+    "ccfRank": "C",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(CV-05, B등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (CV-05, Grade B) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=ACCV%202027%20Asian%20Conference%20on%20Computer%20Vision%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-07-10",
+      "conferenceStart": "2027-12-05",
+      "conferenceEnd": "2027-12-08"
+    },
+    "mainAcceptanceRate": 33.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 33.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-bio-01",
+    "acronym": "ISMB 2027",
+    "shortName": "ISMB",
+    "edition": 2027,
+    "fullName": "Conference on Intelligent Systems for Molecular Biology",
+    "domain": "Bio/Med",
+    "subTags": [
+      "KIISE26-SS",
+      "Bio",
+      "AI"
+    ],
+    "bk21If": 4,
+    "kiiseTier": "최우수",
+    "kiise2026Id": "BIO-01",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "AI",
+    "kiise2026Subfield": "Bio",
+    "coreRank": "A*",
+    "ccfRank": "A",
+    "dateStatus": "confirmed",
+    "basisNote": "2027 공식 일정 확정 (ISMB/ECCB 2027 코펜하겐)",
+    "basisNoteEn": "Confirmed ISMB/ECCB 2027 Official CFP (Copenhagen)",
+    "location": "Copenhagen, Denmark",
+    "website": "https://www.iscb.org/ismbeccb2027",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-01-14",
+      "notification": "2027-03-02",
+      "conferenceStart": "2027-07-18",
+      "conferenceEnd": "2027-07-22"
+    },
+    "mainAcceptanceRate": 22.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 22.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ],
+    "extraTracks": [
+      {
+        "id": "ismb27-poster",
+        "type": "short",
+        "nameKo": "Talks & Posters 초록 마감",
+        "nameEn": "Talks & Posters Abstracts",
+        "deadline": "2027-04-08"
+      },
+      {
+        "id": "ismb27-lbr",
+        "type": "workshop",
+        "nameKo": "Late-Breaking Posters 마감",
+        "nameEn": "Late-Breaking Posters",
+        "deadline": "2027-05-06"
+      }
+    ]
+  },
+  {
+    "id": "kiise26-bio-03",
+    "acronym": "RECOMB 2027",
+    "shortName": "RECOMB",
+    "edition": 2027,
+    "fullName": "International Conference on Research in Computational Molecular Biology",
+    "domain": "Bio/Med",
+    "subTags": [
+      "KIISE26-A",
+      "Bio",
+      "AI"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "BIO-03",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "AI",
+    "kiise2026Subfield": "Bio",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(BIO-03, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (BIO-03, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=RECOMB%202027%20International%20Conference%20on%20Research%20in%20Computational%20Molecular%20Biology%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2026-11-10",
+      "conferenceStart": "2027-04-26",
+      "conferenceEnd": "2027-04-28"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-bio-04",
+    "acronym": "IPMI 2027",
+    "shortName": "IPMI",
+    "edition": 2027,
+    "fullName": "International Conference on Information Processing in Medical Imaging",
+    "domain": "Bio/Med",
+    "subTags": [
+      "KIISE26-A",
+      "Bio",
+      "AI"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "BIO-04",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "AI",
+    "kiise2026Subfield": "Bio",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(BIO-04, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (BIO-04, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=IPMI%202027%20International%20Conference%20on%20Information%20Processing%20in%20Medical%20Imaging%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2026-11-15",
+      "conferenceStart": "2027-06-20",
+      "conferenceEnd": "2027-06-23"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-bio-05",
+    "acronym": "ECCB 2027",
+    "shortName": "ECCB",
+    "edition": 2027,
+    "fullName": "European Conference on Computational Biology",
+    "domain": "Bio/Med",
+    "subTags": [
+      "KIISE26-A",
+      "Bio",
+      "AI"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "BIO-05",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "AI",
+    "kiise2026Subfield": "Bio",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(BIO-05, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (BIO-05, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=ECCB%202027%20European%20Conference%20on%20Computational%20Biology%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-03-15",
+      "conferenceStart": "2027-07-18",
+      "conferenceEnd": "2027-07-21"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-bio-06",
+    "acronym": "PSB 2027",
+    "shortName": "PSB",
+    "edition": 2027,
+    "fullName": "Pacific Symposium on Biocomputing",
+    "domain": "Bio/Med",
+    "subTags": [
+      "KIISE26-A",
+      "Bio",
+      "AI"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "BIO-06",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "AI",
+    "kiise2026Subfield": "Bio",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(BIO-06, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (BIO-06, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=PSB%202027%20Pacific%20Symposium%20on%20Biocomputing%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2026-08-01",
+      "conferenceStart": "2027-01-04",
+      "conferenceEnd": "2027-01-07"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-bio-07",
+    "acronym": "BCB 2027",
+    "shortName": "BCB",
+    "edition": 2027,
+    "fullName": "ACM Conference on Bioinformatics, Computational Biology, and Health Informatics",
+    "domain": "Bio/Med",
+    "subTags": [
+      "KIISE26-B",
+      "Bio",
+      "AI"
+    ],
+    "bk21If": 1,
+    "kiiseTier": "우수",
+    "kiise2026Id": "BIO-07",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "AI",
+    "kiise2026Subfield": "Bio",
+    "coreRank": "B",
+    "ccfRank": "C",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(BIO-07, B등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (BIO-07, Grade B) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=BCB%202027%20ACM%20Conference%20on%20Bioinformatics%2C%20Computational%20Biology%2C%20and%20Health%20Informatics%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-05-15",
+      "conferenceStart": "2027-09-20",
+      "conferenceEnd": "2027-09-23"
+    },
+    "mainAcceptanceRate": 33.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 33.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-bio-08",
+    "acronym": "BIBM 2027",
+    "shortName": "BIBM",
+    "edition": 2027,
+    "fullName": "IEEE International Conference on Bioinformatics and Biomedicine",
+    "domain": "Bio/Med",
+    "subTags": [
+      "KIISE26-B",
+      "Bio",
+      "AI"
+    ],
+    "bk21If": 1,
+    "kiiseTier": "우수",
+    "kiise2026Id": "BIO-08",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "AI",
+    "kiise2026Subfield": "Bio",
+    "coreRank": "B",
+    "ccfRank": "C",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(BIO-08, B등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (BIO-08, Grade B) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=BIBM%202027%20IEEE%20International%20Conference%20on%20Bioinformatics%20and%20Biomedicine%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-08-25",
+      "conferenceStart": "2027-12-06",
+      "conferenceEnd": "2027-12-09"
+    },
+    "mainAcceptanceRate": 33.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 33.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-alg-02",
+    "acronym": "SoCG 2027",
+    "shortName": "SoCG",
+    "edition": 2027,
+    "fullName": "International Symposium on Computational Geometry",
+    "domain": "Theory/Robotics",
+    "subTags": [
+      "KIISE26-SS",
+      "Alg",
+      "CS"
+    ],
+    "bk21If": 3,
+    "kiiseTier": "최우수",
+    "kiise2026Id": "ALG-02",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Alg",
+    "coreRank": "A*",
+    "ccfRank": "B",
+    "dateStatus": "confirmed",
+    "basisNote": "2027 공식 일정 확정 (인도 벵갈루루 IISc)",
+    "basisNoteEn": "Confirmed SoCG 2027 (IISc Bengaluru, India)",
+    "location": "Bengaluru, India",
+    "website": "https://www.computational-geometry.org/",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "abstract": "2026-11-25",
+      "submission": "2026-12-02",
+      "notification": "2027-02-05",
+      "conferenceStart": "2027-06-21",
+      "conferenceEnd": "2027-06-25"
+    },
+    "mainAcceptanceRate": 30.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 30.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
+  },
+  {
+    "id": "kiise26-alg-05",
+    "acronym": "CCC 2027",
+    "shortName": "CCC",
+    "edition": 2027,
+    "fullName": "Computational Complexity Conference",
+    "domain": "Theory/Robotics",
+    "subTags": [
+      "KIISE26-A",
+      "Alg",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "ALG-05",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Alg",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(ALG-05, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (ALG-05, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=CCC%202027%20Computational%20Complexity%20Conference%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-02-10",
+      "conferenceStart": "2027-07-19",
+      "conferenceEnd": "2027-07-22"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-alg-06",
+    "acronym": "ESA 2027",
+    "shortName": "ESA",
+    "edition": 2027,
+    "fullName": "European Symposium on Algorithms",
+    "domain": "Theory/Robotics",
+    "subTags": [
+      "KIISE26-A",
+      "Alg",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "ALG-06",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Alg",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(ALG-06, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (ALG-06, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=ESA%202027%20European%20Symposium%20on%20Algorithms%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-04-20",
+      "conferenceStart": "2027-09-06",
+      "conferenceEnd": "2027-09-09"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-alg-07",
+    "acronym": "ICALP 2027",
+    "shortName": "ICALP",
+    "edition": 2027,
+    "fullName": "International Colloquium on Automata, Languages and Programming",
+    "domain": "Theory/Robotics",
+    "subTags": [
+      "KIISE26-A",
+      "Alg",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "ALG-07",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Alg",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(ALG-07, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (ALG-07, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=ICALP%202027%20International%20Colloquium%20on%20Automata%2C%20Languages%20and%20Programming%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-02-14",
+      "conferenceStart": "2027-07-05",
+      "conferenceEnd": "2027-07-08"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-alg-08",
+    "acronym": "ISAAC 2027",
+    "shortName": "ISAAC",
+    "edition": 2027,
+    "fullName": "International Symposium on Algorithms and Computation",
+    "domain": "Theory/Robotics",
+    "subTags": [
+      "KIISE26-A",
+      "Alg",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "ALG-08",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Alg",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(ALG-08, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (ALG-08, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=ISAAC%202027%20International%20Symposium%20on%20Algorithms%20and%20Computation%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-07-10",
+      "conferenceStart": "2027-12-06",
+      "conferenceEnd": "2027-12-09"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-alg-09",
+    "acronym": "STACS 2027",
+    "shortName": "STACS",
+    "edition": 2027,
+    "fullName": "International Symposium on Theoretical Aspects of Computer Science",
+    "domain": "Theory/Robotics",
+    "subTags": [
+      "KIISE26-A",
+      "Alg",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "ALG-09",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Alg",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(ALG-09, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (ALG-09, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=STACS%202027%20International%20Symposium%20on%20Theoretical%20Aspects%20of%20Computer%20Science%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2026-09-25",
+      "conferenceStart": "2027-03-09",
+      "conferenceEnd": "2027-03-12"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-alg-10",
+    "acronym": "WADS/SWAT 2027",
+    "shortName": "WADS/SWAT",
+    "edition": 2027,
+    "fullName": "Algorithms and Data Structures Symposium, Scandinavian Symposium on Algorithm Theory (통합표기 (격년개최))",
+    "domain": "Theory/Robotics",
+    "subTags": [
+      "KIISE26-A",
+      "Alg",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "ALG-10",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Alg",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(ALG-10, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (ALG-10, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=WADS/SWAT%202027%20Algorithms%20and%20Data%20Structures%20Symposium%2C%20Scandinavian%20Symposium%20on%20Algorithm%20Theory%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-02-18",
+      "conferenceStart": "2027-08-09",
+      "conferenceEnd": "2027-08-12"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-alg-11",
+    "acronym": "CPM 2027",
+    "shortName": "CPM",
+    "edition": 2027,
+    "fullName": "Annual Symposium on Combinatorial Pattern Matching",
+    "domain": "Theory/Robotics",
+    "subTags": [
+      "KIISE26-B",
+      "Alg",
+      "CS"
+    ],
+    "bk21If": 1,
+    "kiiseTier": "우수",
+    "kiise2026Id": "ALG-11",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Alg",
+    "coreRank": "B",
+    "ccfRank": "C",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(ALG-11, B등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (ALG-11, Grade B) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=CPM%202027%20Annual%20Symposium%20on%20Combinatorial%20Pattern%20Matching%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-02-05",
+      "conferenceStart": "2027-06-28",
+      "conferenceEnd": "2027-06-28"
+    },
+    "mainAcceptanceRate": 33.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 33.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-alg-12",
+    "acronym": "DLT 2027",
+    "shortName": "DLT",
+    "edition": 2027,
+    "fullName": "International Conference on Developments in Language Theory",
+    "domain": "Theory/Robotics",
+    "subTags": [
+      "KIISE26-B",
+      "Alg",
+      "CS"
+    ],
+    "bk21If": 1,
+    "kiiseTier": "우수",
+    "kiise2026Id": "ALG-12",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Alg",
+    "coreRank": "B",
+    "ccfRank": "C",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(ALG-12, B등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (ALG-12, Grade B) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=DLT%202027%20International%20Conference%20on%20Developments%20in%20Language%20Theory%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-03-20",
+      "conferenceStart": "2027-09-13",
+      "conferenceEnd": "2027-09-16"
+    },
+    "mainAcceptanceRate": 33.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 33.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-alg-13",
+    "acronym": "MFCS 2027",
+    "shortName": "MFCS",
+    "edition": 2027,
+    "fullName": "International Symposium on Mathematical Foundations of Computer Science",
+    "domain": "Theory/Robotics",
+    "subTags": [
+      "KIISE26-B",
+      "Alg",
+      "CS"
+    ],
+    "bk21If": 1,
+    "kiiseTier": "우수",
+    "kiise2026Id": "ALG-13",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Alg",
+    "coreRank": "B",
+    "ccfRank": "C",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(ALG-13, B등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (ALG-13, Grade B) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=MFCS%202027%20International%20Symposium%20on%20Mathematical%20Foundations%20of%20Computer%20Science%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-04-24",
+      "conferenceStart": "2027-08-23",
+      "conferenceEnd": "2027-08-26"
+    },
+    "mainAcceptanceRate": 33.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 33.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-arch-05",
+    "acronym": "PACT 2027",
+    "shortName": "PACT",
+    "edition": 2027,
+    "fullName": "International Conference on Parallel Architectures and Compilation Techniques",
+    "domain": "Systems/Arch",
+    "subTags": [
+      "KIISE26-S",
+      "Arch",
+      "CS"
+    ],
+    "bk21If": 3,
+    "kiiseTier": "최우수",
+    "kiise2026Id": "ARCH-05",
+    "kiise2026Grade": "S",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Arch",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026년 일정 기반 예상 (4월 마감 / 10월 개최)",
+    "basisNoteEn": "Estimated from 2026 schedule (Apr deadline / Oct conf)",
+    "location": "TBD (Oct 2027)",
+    "website": "https://pactconf.org/",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "abstract": "2027-04-16",
+      "submission": "2027-04-23",
+      "notification": "2027-07-09",
+      "conferenceStart": "2027-10-11",
+      "conferenceEnd": "2027-10-15"
+    },
+    "mainAcceptanceRate": 24.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 24.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-arch-06",
+    "acronym": "DATE 2027",
+    "shortName": "DATE",
+    "edition": 2027,
+    "fullName": "Design, Automation and Test in Europe Conference",
+    "domain": "Systems/Arch",
+    "subTags": [
+      "KIISE26-A",
+      "Arch",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "ARCH-06",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Arch",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(ARCH-06, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (ARCH-06, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=DATE%202027%20Design%2C%20Automation%20and%20Test%20in%20Europe%20Conference%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2026-09-15",
+      "conferenceStart": "2027-04-12",
+      "conferenceEnd": "2027-04-15"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-arch-07",
+    "acronym": "FCCM 2027",
+    "shortName": "FCCM",
+    "edition": 2027,
+    "fullName": "IEEE International Symposium on Field- Programmable Custom Computing Machines",
+    "domain": "Systems/Arch",
+    "subTags": [
+      "KIISE26-A",
+      "Arch",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "ARCH-07",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Arch",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(ARCH-07, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (ARCH-07, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=FCCM%202027%20IEEE%20International%20Symposium%20on%20Field-%20Programmable%20Custom%20Computing%20Machines%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-01-18",
+      "conferenceStart": "2027-05-03",
+      "conferenceEnd": "2027-05-06"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-arch-08",
+    "acronym": "FPGA 2027",
+    "shortName": "FPGA",
+    "edition": 2027,
+    "fullName": "International Symposium on Field- Programmable Gate Arrays",
+    "domain": "Systems/Arch",
+    "subTags": [
+      "KIISE26-A",
+      "Arch",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "ARCH-08",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Arch",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(ARCH-08, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (ARCH-08, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=FPGA%202027%20International%20Symposium%20on%20Field-%20Programmable%20Gate%20Arrays%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2026-09-22",
+      "conferenceStart": "2027-02-21",
+      "conferenceEnd": "2027-02-24"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-arch-10",
+    "acronym": "FPL 2027",
+    "shortName": "FPL",
+    "edition": 2027,
+    "fullName": "International Conference on Field- Programmable Logic and Applications",
+    "domain": "Systems/Arch",
+    "subTags": [
+      "KIISE26-B",
+      "Arch",
+      "CS"
+    ],
+    "bk21If": 1,
+    "kiiseTier": "우수",
+    "kiise2026Id": "ARCH-10",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Arch",
+    "coreRank": "B",
+    "ccfRank": "C",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(ARCH-10, B등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (ARCH-10, Grade B) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=FPL%202027%20International%20Conference%20on%20Field-%20Programmable%20Logic%20and%20Applications%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-03-28",
+      "conferenceStart": "2027-09-06",
+      "conferenceEnd": "2027-09-09"
+    },
+    "mainAcceptanceRate": 33.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 33.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-arch-11",
+    "acronym": "ICCD 2027",
+    "shortName": "ICCD",
+    "edition": 2027,
+    "fullName": "IEEE International Conference on Computer Design",
+    "domain": "Systems/Arch",
+    "subTags": [
+      "KIISE26-B",
+      "Arch",
+      "CS"
+    ],
+    "bk21If": 1,
+    "kiiseTier": "우수",
+    "kiise2026Id": "ARCH-11",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Arch",
+    "coreRank": "B",
+    "ccfRank": "C",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(ARCH-11, B등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (ARCH-11, Grade B) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=ICCD%202027%20IEEE%20International%20Conference%20on%20Computer%20Design%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-06-18",
+      "conferenceStart": "2027-11-01",
+      "conferenceEnd": "2027-11-04"
+    },
+    "mainAcceptanceRate": 33.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 33.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-arch-12",
+    "acronym": "IISWC 2027",
+    "shortName": "IISWC",
+    "edition": 2027,
+    "fullName": "IEEE International Symposium on Workload Characterization",
+    "domain": "Systems/Arch",
+    "subTags": [
+      "KIISE26-B",
+      "Arch",
+      "CS"
+    ],
+    "bk21If": 1,
+    "kiiseTier": "우수",
+    "kiise2026Id": "ARCH-12",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Arch",
+    "coreRank": "B",
+    "ccfRank": "C",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(ARCH-12, B등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (ARCH-12, Grade B) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=IISWC%202027%20IEEE%20International%20Symposium%20on%20Workload%20Characterization%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-06-10",
+      "conferenceStart": "2027-11-07",
+      "conferenceEnd": "2027-11-10"
+    },
+    "mainAcceptanceRate": 33.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 33.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-arch-13",
+    "acronym": "ISLPED 2027",
+    "shortName": "ISLPED",
+    "edition": 2027,
+    "fullName": "ACM/IEEE International Symposium on Low Power Electronics and Design",
+    "domain": "Systems/Arch",
+    "subTags": [
+      "KIISE26-B",
+      "Arch",
+      "CS"
+    ],
+    "bk21If": 1,
+    "kiiseTier": "우수",
+    "kiise2026Id": "ARCH-13",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Arch",
+    "coreRank": "B",
+    "ccfRank": "C",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(ARCH-13, B등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (ARCH-13, Grade B) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=ISLPED%202027%20ACM/IEEE%20International%20Symposium%20on%20Low%20Power%20Electronics%20and%20Design%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-03-12",
+      "conferenceStart": "2027-08-02",
+      "conferenceEnd": "2027-08-05"
+    },
+    "mainAcceptanceRate": 33.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 33.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-arch-14",
+    "acronym": "ISPASS 2027",
+    "shortName": "ISPASS",
+    "edition": 2027,
+    "fullName": "IEEE International Symposium on Performance Analysis of Systems and Software",
+    "domain": "Systems/Arch",
+    "subTags": [
+      "KIISE26-B",
+      "Arch",
+      "CS"
+    ],
+    "bk21If": 1,
+    "kiiseTier": "우수",
+    "kiise2026Id": "ARCH-14",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Arch",
+    "coreRank": "B",
+    "ccfRank": "C",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(ARCH-14, B등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (ARCH-14, Grade B) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=ISPASS%202027%20IEEE%20International%20Symposium%20on%20Performance%20Analysis%20of%20Systems%20and%20Software%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2026-11-20",
+      "conferenceStart": "2027-04-25",
+      "conferenceEnd": "2027-04-28"
+    },
+    "mainAcceptanceRate": 33.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 33.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-hpc-03",
+    "acronym": "HPDC 2027",
+    "shortName": "HPDC",
+    "edition": 2027,
+    "fullName": "ACM International Symposium on High- Performance Parallel and Distributed Computing",
+    "domain": "Systems/Arch",
+    "subTags": [
+      "KIISE26-A",
+      "HPC",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "HPC-03",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "HPC",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(HPC-03, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (HPC-03, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=HPDC%202027%20ACM%20International%20Symposium%20on%20High-%20Performance%20Parallel%20and%20Distributed%20Computing%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-01-28",
+      "conferenceStart": "2027-06-21",
+      "conferenceEnd": "2027-06-24"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-hpc-04",
+    "acronym": "IPDPS 2027",
+    "shortName": "IPDPS",
+    "edition": 2027,
+    "fullName": "IEEE International Parallel and Distributed Processing Symposium",
+    "domain": "Systems/Arch",
+    "subTags": [
+      "KIISE26-A",
+      "HPC",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "HPC-04",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "HPC",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(HPC-04, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (HPC-04, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=IPDPS%202027%20IEEE%20International%20Parallel%20and%20Distributed%20Processing%20Symposium%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2026-10-10",
+      "conferenceStart": "2027-05-24",
+      "conferenceEnd": "2027-05-27"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-hpc-05",
+    "acronym": "PODC 2027",
+    "shortName": "PODC",
+    "edition": 2027,
+    "fullName": "ACM Symposium on Principles of Distributed Computing",
+    "domain": "Systems/Arch",
+    "subTags": [
+      "KIISE26-S",
+      "HPC",
+      "CS"
+    ],
+    "bk21If": 3,
+    "kiiseTier": "최우수",
+    "kiise2026Id": "HPC-05",
+    "kiise2026Grade": "S",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "HPC",
+    "coreRank": "A*",
+    "ccfRank": "B",
+    "dateStatus": "confirmed",
+    "basisNote": "2027 공식 CFP 확정 (레이캬비크)",
+    "basisNoteEn": "Confirmed ACM PODC 2027 (Reykjavik, Iceland)",
+    "location": "Reykjavík, Iceland",
+    "website": "https://www.podc.org/",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "abstract": "2027-02-02",
+      "submission": "2027-02-08",
+      "notification": "2027-04-16",
+      "conferenceStart": "2027-06-21",
+      "conferenceEnd": "2027-06-25"
+    },
+    "mainAcceptanceRate": 26.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 26.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-hpc-06",
+    "acronym": "DISC 2027",
+    "shortName": "DISC",
+    "edition": 2027,
+    "fullName": "International Symposium on Distributed Computing",
+    "domain": "Systems/Arch",
+    "subTags": [
+      "KIISE26-A",
+      "HPC",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "HPC-06",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "HPC",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(HPC-06, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (HPC-06, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=DISC%202027%20International%20Symposium%20on%20Distributed%20Computing%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-05-14",
+      "conferenceStart": "2027-10-25",
+      "conferenceEnd": "2027-10-28"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-hpc-07",
+    "acronym": "ICDCS 2027",
+    "shortName": "ICDCS",
+    "edition": 2027,
+    "fullName": "IEEE International Conference on Distributed Computing Systems",
+    "domain": "Systems/Arch",
+    "subTags": [
+      "KIISE26-A",
+      "HPC",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "HPC-07",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "HPC",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(HPC-07, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (HPC-07, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=ICDCS%202027%20IEEE%20International%20Conference%20on%20Distributed%20Computing%20Systems%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-01-20",
+      "conferenceStart": "2027-07-19",
+      "conferenceEnd": "2027-07-22"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-hpc-08",
+    "acronym": "ICPP 2027",
+    "shortName": "ICPP",
+    "edition": 2027,
+    "fullName": "International Conference on Parallel Processing",
+    "domain": "Systems/Arch",
+    "subTags": [
+      "KIISE26-A",
+      "HPC",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "HPC-08",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "HPC",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(HPC-08, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (HPC-08, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=ICPP%202027%20International%20Conference%20on%20Parallel%20Processing%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-04-12",
+      "conferenceStart": "2027-08-16",
+      "conferenceEnd": "2027-08-19"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-hpc-09",
+    "acronym": "ICS 2027",
+    "shortName": "ICS",
+    "edition": 2027,
+    "fullName": "ACM International Conference on Supercomputing",
+    "domain": "Systems/Arch",
+    "subTags": [
+      "KIISE26-A",
+      "HPC",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "HPC-09",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "HPC",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(HPC-09, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (HPC-09, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=ICS%202027%20ACM%20International%20Conference%20on%20Supercomputing%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-01-30",
+      "conferenceStart": "2027-06-14",
+      "conferenceEnd": "2027-06-17"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-hpc-10",
+    "acronym": "SPAA 2027",
+    "shortName": "SPAA",
+    "edition": 2027,
+    "fullName": "ACM Symposium on Parallelism in Algorithms and Architectures",
+    "domain": "Systems/Arch",
+    "subTags": [
+      "KIISE26-A",
+      "HPC",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "HPC-10",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "HPC",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(HPC-10, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (HPC-10, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=SPAA%202027%20ACM%20Symposium%20on%20Parallelism%20in%20Algorithms%20and%20Architectures%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-02-12",
+      "conferenceStart": "2027-07-12",
+      "conferenceEnd": "2027-07-15"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-hpc-11",
+    "acronym": "CCGrid 2027",
+    "shortName": "CCGrid",
+    "edition": 2027,
+    "fullName": "IEEE International Symposium on Cluster, Cloud, and Internet Computing",
+    "domain": "Systems/Arch",
+    "subTags": [
+      "KIISE26-B",
+      "HPC",
+      "CS"
+    ],
+    "bk21If": 1,
+    "kiiseTier": "우수",
+    "kiise2026Id": "HPC-11",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "HPC",
+    "coreRank": "B",
+    "ccfRank": "C",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(HPC-11, B등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (HPC-11, Grade B) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=CCGrid%202027%20IEEE%20International%20Symposium%20on%20Cluster%2C%20Cloud%2C%20and%20Internet%20Computing%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2026-11-15",
+      "conferenceStart": "2027-05-10",
+      "conferenceEnd": "2027-05-13"
+    },
+    "mainAcceptanceRate": 33.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 33.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-hpc-12",
+    "acronym": "CLOUD 2027",
+    "shortName": "CLOUD",
+    "edition": 2027,
+    "fullName": "IEEE International Conference on Cloud Computing",
+    "domain": "Systems/Arch",
+    "subTags": [
+      "KIISE26-B",
+      "HPC",
+      "CS"
+    ],
+    "bk21If": 1,
+    "kiiseTier": "우수",
+    "kiise2026Id": "HPC-12",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "HPC",
+    "coreRank": "B",
+    "ccfRank": "C",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(HPC-12, B등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (HPC-12, Grade B) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=CLOUD%202027%20IEEE%20International%20Conference%20on%20Cloud%20Computing%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-03-15",
+      "conferenceStart": "2027-07-12",
+      "conferenceEnd": "2027-07-15"
+    },
+    "mainAcceptanceRate": 33.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 33.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-hpc-13",
+    "acronym": "CLUSTER 2027",
+    "shortName": "CLUSTER",
+    "edition": 2027,
+    "fullName": "IEEE International Conference on Cluster Computing",
+    "domain": "Systems/Arch",
+    "subTags": [
+      "KIISE26-B",
+      "HPC",
+      "CS"
+    ],
+    "bk21If": 1,
+    "kiiseTier": "우수",
+    "kiise2026Id": "HPC-13",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "HPC",
+    "coreRank": "B",
+    "ccfRank": "C",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(HPC-13, B등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (HPC-13, Grade B) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=CLUSTER%202027%20IEEE%20International%20Conference%20on%20Cluster%20Computing%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-04-25",
+      "conferenceStart": "2027-09-20",
+      "conferenceEnd": "2027-09-23"
+    },
+    "mainAcceptanceRate": 33.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 33.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-hpc-14",
+    "acronym": "Euro-Par 2027",
+    "shortName": "Euro-Par",
+    "edition": 2027,
+    "fullName": "International European Conference on Parallel and Distributed Computing",
+    "domain": "Systems/Arch",
+    "subTags": [
+      "KIISE26-B",
+      "HPC",
+      "CS"
+    ],
+    "bk21If": 1,
+    "kiiseTier": "우수",
+    "kiise2026Id": "HPC-14",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "HPC",
+    "coreRank": "B",
+    "ccfRank": "C",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(HPC-14, B등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (HPC-14, Grade B) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=Euro-Par%202027%20International%20European%20Conference%20on%20Parallel%20and%20Distributed%20Computing%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-03-05",
+      "conferenceStart": "2027-08-23",
+      "conferenceEnd": "2027-08-26"
+    },
+    "mainAcceptanceRate": 33.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 33.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-hpc-15",
+    "acronym": "SoCC 2027",
+    "shortName": "SoCC",
+    "edition": 2027,
+    "fullName": "ACM Symposium on Cloud Computing",
+    "domain": "Systems/Arch",
+    "subTags": [
+      "KIISE26-B",
+      "HPC",
+      "CS"
+    ],
+    "bk21If": 1,
+    "kiiseTier": "우수",
+    "kiise2026Id": "HPC-15",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "HPC",
+    "coreRank": "B",
+    "ccfRank": "C",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(HPC-15, B등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (HPC-15, Grade B) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=SoCC%202027%20ACM%20Symposium%20on%20Cloud%20Computing%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-05-20",
+      "conferenceStart": "2027-11-15",
+      "conferenceEnd": "2027-11-18"
+    },
+    "mainAcceptanceRate": 33.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 33.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-os-06",
+    "acronym": "RTAS 2027",
+    "shortName": "RTAS",
+    "edition": 2027,
+    "fullName": "IEEE Real-Time and Embedded Technology and Applications Symposium",
+    "domain": "Systems/Arch",
+    "subTags": [
+      "KIISE26-S",
+      "OS",
+      "CS"
+    ],
+    "bk21If": 3,
+    "kiiseTier": "최우수",
+    "kiise2026Id": "OS-06",
+    "kiise2026Grade": "S",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "OS",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "confirmed",
+    "basisNote": "2027 공식 일정 확정 (Boulder, CO · 리버털 1/11-15)",
+    "basisNoteEn": "Confirmed IEEE RTAS 2027 (Boulder, CO)",
+    "location": "Boulder, CO, USA",
+    "website": "https://rtas.org/",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2026-11-05",
+      "rebuttalStart": "2027-01-11",
+      "rebuttalEnd": "2027-01-15",
+      "notification": "2027-01-28",
+      "conferenceStart": "2027-05-17",
+      "conferenceEnd": "2027-05-20"
+    },
+    "mainAcceptanceRate": 24.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 24.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-os-10",
+    "acronym": "CASES 2027",
+    "shortName": "CASES",
+    "edition": 2027,
+    "fullName": "International Conference on Compilers, Architecture, and Synthesis for Embedded Systems",
+    "domain": "Systems/Arch",
+    "subTags": [
+      "KIISE26-A",
+      "OS",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "OS-10",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "OS",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(OS-10, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (OS-10, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=CASES%202027%20International%20Conference%20on%20Compilers%2C%20Architecture%2C%20and%20Synthesis%20for%20Embedded%20Systems%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-04-15",
+      "conferenceStart": "2027-10-04",
+      "conferenceEnd": "2027-10-07"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-os-11",
+    "acronym": "CODES+ISSS 2027",
+    "shortName": "CODES+ISSS",
+    "edition": 2027,
+    "fullName": "International Conference on Hardware/ Software Codesign and System Synthesis",
+    "domain": "Systems/Arch",
+    "subTags": [
+      "KIISE26-A",
+      "OS",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "OS-11",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "OS",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(OS-11, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (OS-11, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=CODES%2BISSS%202027%20International%20Conference%20on%20Hardware/%20Software%20Codesign%20and%20System%20Synthesis%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-04-15",
+      "conferenceStart": "2027-10-04",
+      "conferenceEnd": "2027-10-07"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-os-12",
+    "acronym": "EMSOFT 2027",
+    "shortName": "EMSOFT",
+    "edition": 2027,
+    "fullName": "International Conference on Embedded Software",
+    "domain": "Systems/Arch",
+    "subTags": [
+      "KIISE26-A",
+      "OS",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "OS-12",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "OS",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(OS-12, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (OS-12, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=EMSOFT%202027%20International%20Conference%20on%20Embedded%20Software%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-04-15",
+      "conferenceStart": "2027-10-04",
+      "conferenceEnd": "2027-10-07"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-os-13",
+    "acronym": "MASCOTS 2027",
+    "shortName": "MASCOTS",
+    "edition": 2027,
+    "fullName": "International Symposium on the Modeling, Analysis, and Simulation of Computer and Telecommunication Systems",
+    "domain": "Systems/Arch",
+    "subTags": [
+      "KIISE26-A",
+      "OS",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "OS-13",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "OS",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(OS-13, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (OS-13, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=MASCOTS%202027%20International%20Symposium%20on%20the%20Modeling%2C%20Analysis%2C%20and%20Simulation%20of%20Computer%20and%20Telecommunication%20Systems%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-06-15",
+      "conferenceStart": "2027-10-18",
+      "conferenceEnd": "2027-10-21"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-os-14",
+    "acronym": "MIDDLEWARE 2027",
+    "shortName": "MIDDLEWARE",
+    "edition": 2027,
+    "fullName": "ACM/IFIP International Middleware Conference",
+    "domain": "Systems/Arch",
+    "subTags": [
+      "KIISE26-A",
+      "OS",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "OS-14",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "OS",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(OS-14, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (OS-14, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=MIDDLEWARE%202027%20ACM/IFIP%20International%20Middleware%20Conference%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-05-15",
+      "conferenceStart": "2027-12-06",
+      "conferenceEnd": "2027-12-09"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-os-15",
+    "acronym": "MLSys 2027",
+    "shortName": "MLSys",
+    "edition": 2027,
+    "fullName": "Conference on Machine Learning and Systems",
+    "domain": "Systems/Arch",
+    "subTags": [
+      "KIISE26-A",
+      "OS",
+      "CS"
+    ],
+    "bk21If": 3,
+    "kiiseTier": "우수",
+    "kiise2026Id": "OS-15",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "OS",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "confirmed",
+    "basisNote": "2027 공식 일정 확정 (Bellevue, WA · 리버털 1/21 마감)",
+    "basisNoteEn": "Confirmed MLSys 2027 (Bellevue, WA)",
+    "location": "Bellevue, WA, USA",
+    "website": "https://mlsys.org/",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2026-10-30",
+      "rebuttalStart": "2027-01-14",
+      "rebuttalEnd": "2027-01-21",
+      "notification": "2027-02-28",
+      "conferenceStart": "2027-06-21",
+      "conferenceEnd": "2027-06-25"
+    },
+    "mainAcceptanceRate": 22.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 22.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-os-16",
+    "acronym": "MMSys 2027",
+    "shortName": "MMSys",
+    "edition": 2027,
+    "fullName": "ACM Multimedia Systems Conference",
+    "domain": "Systems/Arch",
+    "subTags": [
+      "KIISE26-A",
+      "OS",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "OS-16",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "OS",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(OS-16, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (OS-16, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=MMSys%202027%20ACM%20Multimedia%20Systems%20Conference%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-01-25",
+      "conferenceStart": "2027-06-07",
+      "conferenceEnd": "2027-06-10"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-os-17",
+    "acronym": "ECRTS 2027",
+    "shortName": "ECRTS",
+    "edition": 2027,
+    "fullName": "European Conference on Real-Time Systems",
+    "domain": "Systems/Arch",
+    "subTags": [
+      "KIISE26-B",
+      "OS",
+      "CS"
+    ],
+    "bk21If": 1,
+    "kiiseTier": "우수",
+    "kiise2026Id": "OS-17",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "OS",
+    "coreRank": "B",
+    "ccfRank": "C",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(OS-17, B등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (OS-17, Grade B) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=ECRTS%202027%20European%20Conference%20on%20Real-Time%20Systems%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-02-05",
+      "conferenceStart": "2027-07-06",
+      "conferenceEnd": "2027-07-09"
+    },
+    "mainAcceptanceRate": 33.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 33.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-os-18",
+    "acronym": "ICCPS 2027",
+    "shortName": "ICCPS",
+    "edition": 2027,
+    "fullName": "ACM/IEEE International Conference on Cyber- Physical Systems",
+    "domain": "Systems/Arch",
+    "subTags": [
+      "KIISE26-B",
+      "OS",
+      "CS"
+    ],
+    "bk21If": 1,
+    "kiiseTier": "우수",
+    "kiise2026Id": "OS-18",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "OS",
+    "coreRank": "B",
+    "ccfRank": "C",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(OS-18, B등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (OS-18, Grade B) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=ICCPS%202027%20ACM/IEEE%20International%20Conference%20on%20Cyber-%20Physical%20Systems%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2026-10-25",
+      "conferenceStart": "2027-05-17",
+      "conferenceEnd": "2027-05-20"
+    },
+    "mainAcceptanceRate": 33.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 33.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-os-19",
+    "acronym": "MSST 2027",
+    "shortName": "MSST",
+    "edition": 2027,
+    "fullName": "International Conference on Massive Storage Systems and Technology",
+    "domain": "Systems/Arch",
+    "subTags": [
+      "KIISE26-B",
+      "OS",
+      "CS"
+    ],
+    "bk21If": 1,
+    "kiiseTier": "우수",
+    "kiise2026Id": "OS-19",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "OS",
+    "coreRank": "B",
+    "ccfRank": "C",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(OS-19, B등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (OS-19, Grade B) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=MSST%202027%20International%20Conference%20on%20Massive%20Storage%20Systems%20and%20Technology%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-02-20",
+      "conferenceStart": "2027-06-14",
+      "conferenceEnd": "2027-06-17"
+    },
+    "mainAcceptanceRate": 33.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 33.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-os-20",
+    "acronym": "SRDS 2027",
+    "shortName": "SRDS",
+    "edition": 2027,
+    "fullName": "International Symposium on Reliable Distributed Systems",
+    "domain": "Systems/Arch",
+    "subTags": [
+      "KIISE26-B",
+      "OS",
+      "CS"
+    ],
+    "bk21If": 1,
+    "kiiseTier": "우수",
+    "kiise2026Id": "OS-20",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "OS",
+    "coreRank": "B",
+    "ccfRank": "C",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(OS-20, B등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (OS-20, Grade B) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=SRDS%202027%20International%20Symposium%20on%20Reliable%20Distributed%20Systems%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-04-28",
+      "conferenceStart": "2027-09-27",
+      "conferenceEnd": "2027-09-28"
+    },
+    "mainAcceptanceRate": 33.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 33.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-os-21",
+    "acronym": "SYSTOR 2027",
+    "shortName": "SYSTOR",
+    "edition": 2027,
+    "fullName": "ACM International Systems and Storage Conference",
+    "domain": "Systems/Arch",
+    "subTags": [
+      "KIISE26-B",
+      "OS",
+      "CS"
+    ],
+    "bk21If": 1,
+    "kiiseTier": "우수",
+    "kiise2026Id": "OS-21",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "OS",
+    "coreRank": "B",
+    "ccfRank": "C",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(OS-21, B등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (OS-21, Grade B) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=SYSTOR%202027%20ACM%20International%20Systems%20and%20Storage%20Conference%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-03-15",
+      "conferenceStart": "2027-06-21",
+      "conferenceEnd": "2027-06-24"
+    },
+    "mainAcceptanceRate": 33.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 33.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-net-07",
+    "acronym": "ICNP 2027",
+    "shortName": "ICNP",
+    "edition": 2027,
+    "fullName": "IEEE International Conference on Network Protocols",
+    "domain": "Network/Mobile",
+    "subTags": [
+      "KIISE26-A",
+      "Net",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "NET-07",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Net",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(NET-07, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (NET-07, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=ICNP%202027%20IEEE%20International%20Conference%20on%20Network%20Protocols%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-05-18",
+      "conferenceStart": "2027-10-18",
+      "conferenceEnd": "2027-10-21"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-net-09",
+    "acronym": "MobiHoc 2027",
+    "shortName": "MobiHoc",
+    "edition": 2027,
+    "fullName": "International Symposium on Theory, Algorithmic Foundations, and Protocol Design for Mobile Networks and Mobile Computing",
+    "domain": "Network/Mobile",
+    "subTags": [
+      "KIISE26-A",
+      "Net",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "NET-09",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Net",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(NET-09, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (NET-09, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=MobiHoc%202027%20International%20Symposium%20on%20Theory%2C%20Algorithmic%20Foundations%2C%20and%20Protocol%20Design%20for%20Mobile%20Networks%20and%20Mobile%20Computing%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-04-20",
+      "conferenceStart": "2027-10-11",
+      "conferenceEnd": "2027-10-14"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-net-12",
+    "acronym": "MASS 2027",
+    "shortName": "MASS",
+    "edition": 2027,
+    "fullName": "IEEE International Conference on Mobile Ad- Hoc and Smart Systems",
+    "domain": "Network/Mobile",
+    "subTags": [
+      "KIISE26-B",
+      "Net",
+      "CS"
+    ],
+    "bk21If": 1,
+    "kiiseTier": "우수",
+    "kiise2026Id": "NET-12",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Net",
+    "coreRank": "B",
+    "ccfRank": "C",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(NET-12, B등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (NET-12, Grade B) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=MASS%202027%20IEEE%20International%20Conference%20on%20Mobile%20Ad-%20Hoc%20and%20Smart%20Systems%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-05-10",
+      "conferenceStart": "2027-10-04",
+      "conferenceEnd": "2027-10-07"
+    },
+    "mainAcceptanceRate": 33.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 33.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-net-13",
+    "acronym": "NOMS 2027",
+    "shortName": "NOMS",
+    "edition": 2027,
+    "fullName": "IEEE/IFIP Network Operations and Management Symposium",
+    "domain": "Network/Mobile",
+    "subTags": [
+      "KIISE26-B",
+      "Net",
+      "CS"
+    ],
+    "bk21If": 1,
+    "kiiseTier": "우수",
+    "kiise2026Id": "NET-13",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Net",
+    "coreRank": "B",
+    "ccfRank": "C",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(NET-13, B등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (NET-13, Grade B) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=NOMS%202027%20IEEE/IFIP%20Network%20Operations%20and%20Management%20Symposium%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2026-10-15",
+      "conferenceStart": "2027-05-10",
+      "conferenceEnd": "2027-05-13"
+    },
+    "mainAcceptanceRate": 33.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 33.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-net-14",
+    "acronym": "PAM 2027",
+    "shortName": "PAM",
+    "edition": 2027,
+    "fullName": "Passive and Active Measurement Conference",
+    "domain": "Network/Mobile",
+    "subTags": [
+      "KIISE26-B",
+      "Net",
+      "CS"
+    ],
+    "bk21If": 1,
+    "kiiseTier": "우수",
+    "kiise2026Id": "NET-14",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Net",
+    "coreRank": "B",
+    "ccfRank": "C",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(NET-14, B등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (NET-14, Grade B) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=PAM%202027%20Passive%20and%20Active%20Measurement%20Conference%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2026-10-20",
+      "conferenceStart": "2027-03-22",
+      "conferenceEnd": "2027-03-25"
+    },
+    "mainAcceptanceRate": 33.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 33.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-net-15",
+    "acronym": "SECON 2027",
+    "shortName": "SECON",
+    "edition": 2027,
+    "fullName": "IEEE International Conference on Sensing, Communication, and Networking",
+    "domain": "Network/Mobile",
+    "subTags": [
+      "KIISE26-B",
+      "Net",
+      "CS"
+    ],
+    "bk21If": 1,
+    "kiiseTier": "우수",
+    "kiise2026Id": "NET-15",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Net",
+    "coreRank": "B",
+    "ccfRank": "C",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(NET-15, B등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (NET-15, Grade B) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=SECON%202027%20IEEE%20International%20Conference%20on%20Sensing%2C%20Communication%2C%20and%20Networking%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-04-10",
+      "conferenceStart": "2027-09-20",
+      "conferenceEnd": "2027-09-23"
+    },
+    "mainAcceptanceRate": 33.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 33.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-net-16",
+    "acronym": "WiOpt 2027",
+    "shortName": "WiOpt",
+    "edition": 2027,
+    "fullName": "IEEE International Symposium on Modeling and Optimization in Mobile, Ad hoc, and Wireless Networks",
+    "domain": "Network/Mobile",
+    "subTags": [
+      "KIISE26-B",
+      "Net",
+      "CS"
+    ],
+    "bk21If": 1,
+    "kiiseTier": "우수",
+    "kiise2026Id": "NET-16",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Net",
+    "coreRank": "B",
+    "ccfRank": "C",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(NET-16, B등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (NET-16, Grade B) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=WiOpt%202027%20IEEE%20International%20Symposium%20on%20Modeling%20and%20Optimization%20in%20Mobile%2C%20Ad%20hoc%2C%20and%20Wireless%20Networks%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-01-20",
+      "conferenceStart": "2027-05-24",
+      "conferenceEnd": "2027-05-27"
+    },
+    "mainAcceptanceRate": 33.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 33.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-net-17",
+    "acronym": "WoWMoM 2027",
+    "shortName": "WoWMoM",
+    "edition": 2027,
+    "fullName": "IEEE Symposium on a World of Wireless Mobility, IoT and Machine Learning",
+    "domain": "Network/Mobile",
+    "subTags": [
+      "KIISE26-B",
+      "Net",
+      "CS"
+    ],
+    "bk21If": 1,
+    "kiiseTier": "우수",
+    "kiise2026Id": "NET-17",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Net",
+    "coreRank": "B",
+    "ccfRank": "C",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(NET-17, B등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (NET-17, Grade B) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=WoWMoM%202027%20IEEE%20Symposium%20on%20a%20World%20of%20Wireless%20Mobility%2C%20IoT%20and%20Machine%20Learning%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-02-10",
+      "conferenceStart": "2027-06-14",
+      "conferenceEnd": "2027-06-17"
+    },
+    "mainAcceptanceRate": 33.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 33.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-sec-10",
+    "acronym": "CHES 2027",
+    "shortName": "CHES",
+    "edition": 2027,
+    "fullName": "Conference on Cryptographic Hardware and Embedded Systems",
+    "domain": "Security/Crypto",
+    "subTags": [
+      "KIISE26-A",
+      "Sec",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "SEC-10",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Sec",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(SEC-10, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (SEC-10, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=CHES%202027%20Conference%20on%20Cryptographic%20Hardware%20and%20Embedded%20Systems%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-04-15",
+      "conferenceStart": "2027-09-13",
+      "conferenceEnd": "2027-09-16"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-sec-11",
+    "acronym": "DSN 2027",
+    "shortName": "DSN",
+    "edition": 2027,
+    "fullName": "IEEE/IFIP International Conference on Dependable Systems and Networks",
+    "domain": "Security/Crypto",
+    "subTags": [
+      "KIISE26-A",
+      "Sec",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "SEC-11",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Sec",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(SEC-11, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (SEC-11, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=DSN%202027%20IEEE/IFIP%20International%20Conference%20on%20Dependable%20Systems%20and%20Networks%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2026-12-05",
+      "conferenceStart": "2027-06-21",
+      "conferenceEnd": "2027-06-24"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-sec-12",
+    "acronym": "ESORICS 2027",
+    "shortName": "ESORICS",
+    "edition": 2027,
+    "fullName": "European Symposium on Research in Computer Security",
+    "domain": "Security/Crypto",
+    "subTags": [
+      "KIISE26-A",
+      "Sec",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "SEC-12",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Sec",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(SEC-12, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (SEC-12, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=ESORICS%202027%20European%20Symposium%20on%20Research%20in%20Computer%20Security%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-04-22",
+      "conferenceStart": "2027-09-20",
+      "conferenceEnd": "2027-09-23"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-sec-13",
+    "acronym": "EuroS&P 2027",
+    "shortName": "EuroS&P",
+    "edition": 2027,
+    "fullName": "IEEE European Symposium on Security and Privacy",
+    "domain": "Security/Crypto",
+    "subTags": [
+      "KIISE26-A",
+      "Sec",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "SEC-13",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Sec",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(SEC-13, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (SEC-13, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=EuroS%26P%202027%20IEEE%20European%20Symposium%20on%20Security%20and%20Privacy%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-02-15",
+      "conferenceStart": "2027-07-05",
+      "conferenceEnd": "2027-07-08"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-sec-14",
+    "acronym": "RAID 2027",
+    "shortName": "RAID",
+    "edition": 2027,
+    "fullName": "International Symposium on Research in Attacks, Intrusions and Defenses",
+    "domain": "Security/Crypto",
+    "subTags": [
+      "KIISE26-A",
+      "Sec",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "SEC-14",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Sec",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(SEC-14, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (SEC-14, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=RAID%202027%20International%20Symposium%20on%20Research%20in%20Attacks%2C%20Intrusions%20and%20Defenses%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-04-18",
+      "conferenceStart": "2027-10-18",
+      "conferenceEnd": "2027-10-21"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-sec-15",
+    "acronym": "ACNS 2027",
+    "shortName": "ACNS",
+    "edition": 2027,
+    "fullName": "International Conference on Applied Cryptography and Network Security",
+    "domain": "Security/Crypto",
+    "subTags": [
+      "KIISE26-B",
+      "Sec",
+      "CS"
+    ],
+    "bk21If": 1,
+    "kiiseTier": "우수",
+    "kiise2026Id": "SEC-15",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Sec",
+    "coreRank": "B",
+    "ccfRank": "C",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(SEC-15, B등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (SEC-15, Grade B) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=ACNS%202027%20International%20Conference%20on%20Applied%20Cryptography%20and%20Network%20Security%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-01-15",
+      "conferenceStart": "2027-06-21",
+      "conferenceEnd": "2027-06-24"
+    },
+    "mainAcceptanceRate": 33.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 33.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-sec-16",
+    "acronym": "CODASPY 2027",
+    "shortName": "CODASPY",
+    "edition": 2027,
+    "fullName": "ACM Conference on Data and Application Security and Privacy",
+    "domain": "Security/Crypto",
+    "subTags": [
+      "KIISE26-B",
+      "Sec",
+      "CS"
+    ],
+    "bk21If": 1,
+    "kiiseTier": "우수",
+    "kiise2026Id": "SEC-16",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Sec",
+    "coreRank": "B",
+    "ccfRank": "C",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(SEC-16, B등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (SEC-16, Grade B) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=CODASPY%202027%20ACM%20Conference%20on%20Data%20and%20Application%20Security%20and%20Privacy%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2026-11-20",
+      "conferenceStart": "2027-06-14",
+      "conferenceEnd": "2027-06-17"
+    },
+    "mainAcceptanceRate": 33.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 33.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-sec-17",
+    "acronym": "CSF 2027",
+    "shortName": "CSF",
+    "edition": 2027,
+    "fullName": "IEEE Computer Security Foundations Symposium",
+    "domain": "Security/Crypto",
+    "subTags": [
+      "KIISE26-B",
+      "Sec",
+      "CS"
+    ],
+    "bk21If": 1,
+    "kiiseTier": "우수",
+    "kiise2026Id": "SEC-17",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Sec",
+    "coreRank": "B",
+    "ccfRank": "C",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(SEC-17, B등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (SEC-17, Grade B) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=CSF%202027%20IEEE%20Computer%20Security%20Foundations%20Symposium%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-01-30",
+      "conferenceStart": "2027-07-12",
+      "conferenceEnd": "2027-07-15"
+    },
+    "mainAcceptanceRate": 33.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 33.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-sec-18",
+    "acronym": "FC 2027",
+    "shortName": "FC",
+    "edition": 2027,
+    "fullName": "Financial Cryptography and Data Security",
+    "domain": "Security/Crypto",
+    "subTags": [
+      "KIISE26-B",
+      "Sec",
+      "CS"
+    ],
+    "bk21If": 1,
+    "kiiseTier": "우수",
+    "kiise2026Id": "SEC-18",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Sec",
+    "coreRank": "B",
+    "ccfRank": "C",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(SEC-18, B등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (SEC-18, Grade B) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=FC%202027%20Financial%20Cryptography%20and%20Data%20Security%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2026-09-15",
+      "conferenceStart": "2027-03-08",
+      "conferenceEnd": "2027-03-11"
+    },
+    "mainAcceptanceRate": 33.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 33.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-sec-19",
+    "acronym": "FSE 2027",
+    "shortName": "FSE",
+    "edition": 2027,
+    "fullName": "Conference on Fast Software Encryption",
+    "domain": "Security/Crypto",
+    "subTags": [
+      "KIISE26-B",
+      "Sec",
+      "CS"
+    ],
+    "bk21If": 1,
+    "kiiseTier": "우수",
+    "kiise2026Id": "SEC-19",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Sec",
+    "coreRank": "B",
+    "ccfRank": "C",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(SEC-19, B등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (SEC-19, Grade B) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=FSE%202027%20Conference%20on%20Fast%20Software%20Encryption%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-02-10",
+      "conferenceStart": "2027-05-24",
+      "conferenceEnd": "2027-05-27"
+    },
+    "mainAcceptanceRate": 33.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 33.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-sec-21",
+    "acronym": "PKC 2027",
+    "shortName": "PKC",
+    "edition": 2027,
+    "fullName": "International Conference on Practice and Theory of Public Key Cryptography",
+    "domain": "Security/Crypto",
+    "subTags": [
+      "KIISE26-B",
+      "Sec",
+      "CS"
+    ],
+    "bk21If": 1,
+    "kiiseTier": "우수",
+    "kiise2026Id": "SEC-21",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Sec",
+    "coreRank": "B",
+    "ccfRank": "C",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(SEC-21, B등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (SEC-21, Grade B) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=PKC%202027%20International%20Conference%20on%20Practice%20and%20Theory%20of%20Public%20Key%20Cryptography%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2026-10-10",
+      "conferenceStart": "2027-05-17",
+      "conferenceEnd": "2027-05-20"
+    },
+    "mainAcceptanceRate": 33.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 33.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-sec-22",
+    "acronym": "SOUPS 2027",
+    "shortName": "SOUPS",
+    "edition": 2027,
+    "fullName": "Symposium on Usable Privacy and Security",
+    "domain": "Security/Crypto",
+    "subTags": [
+      "KIISE26-B",
+      "Sec",
+      "CS"
+    ],
+    "bk21If": 1,
+    "kiiseTier": "우수",
+    "kiise2026Id": "SEC-22",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Sec",
+    "coreRank": "B",
+    "ccfRank": "C",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(SEC-22, B등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (SEC-22, Grade B) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=SOUPS%202027%20Symposium%20on%20Usable%20Privacy%20and%20Security%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-02-18",
+      "conferenceStart": "2027-08-08",
+      "conferenceEnd": "2027-08-11"
+    },
+    "mainAcceptanceRate": 33.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 33.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-sec-23",
+    "acronym": "WiSec 2027",
+    "shortName": "WiSec",
+    "edition": 2027,
+    "fullName": "ACM Conference on Security and Privacy in Wireless and Mobile Networks",
+    "domain": "Security/Crypto",
+    "subTags": [
+      "KIISE26-B",
+      "Sec",
+      "CS"
+    ],
+    "bk21If": 1,
+    "kiiseTier": "우수",
+    "kiise2026Id": "SEC-23",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "Sec",
+    "coreRank": "B",
+    "ccfRank": "C",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(SEC-23, B등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (SEC-23, Grade B) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=WiSec%202027%20ACM%20Conference%20on%20Security%20and%20Privacy%20in%20Wireless%20and%20Mobile%20Networks%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-02-22",
+      "conferenceStart": "2027-06-28",
+      "conferenceEnd": "2027-06-28"
+    },
+    "mainAcceptanceRate": 33.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 33.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-db-05",
+    "acronym": "CIDR 2027",
+    "shortName": "CIDR",
+    "edition": 2027,
+    "fullName": "Conference on Innovative Data Systems Research",
+    "domain": "DB/DM/Web",
+    "subTags": [
+      "KIISE26-A",
+      "DB",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "DB-05",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "DB",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(DB-05, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (DB-05, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=CIDR%202027%20Conference%20on%20Innovative%20Data%20Systems%20Research%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2026-08-25",
+      "conferenceStart": "2027-01-10",
+      "conferenceEnd": "2027-01-13"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-db-07",
+    "acronym": "BIGDATA 2027",
+    "shortName": "BIGDATA",
+    "edition": 2027,
+    "fullName": "IEEE International Conference on Big Data",
+    "domain": "DB/DM/Web",
+    "subTags": [
+      "KIISE26-B",
+      "DB",
+      "CS"
+    ],
+    "bk21If": 1,
+    "kiiseTier": "우수",
+    "kiise2026Id": "DB-07",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "DB",
+    "coreRank": "B",
+    "ccfRank": "C",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(DB-07, B등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (DB-07, Grade B) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=BIGDATA%202027%20IEEE%20International%20Conference%20on%20Big%20Data%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-08-28",
+      "conferenceStart": "2027-12-13",
+      "conferenceEnd": "2027-12-16"
+    },
+    "mainAcceptanceRate": 33.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 33.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-db-08",
+    "acronym": "DASFAA 2027",
+    "shortName": "DASFAA",
+    "edition": 2027,
+    "fullName": "International Conference on Database Systems for Advanced Applications",
+    "domain": "DB/DM/Web",
+    "subTags": [
+      "KIISE26-B",
+      "DB",
+      "CS"
+    ],
+    "bk21If": 1,
+    "kiiseTier": "우수",
+    "kiise2026Id": "DB-08",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "DB",
+    "coreRank": "B",
+    "ccfRank": "C",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(DB-08, B등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (DB-08, Grade B) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=DASFAA%202027%20International%20Conference%20on%20Database%20Systems%20for%20Advanced%20Applications%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2026-11-10",
+      "conferenceStart": "2027-05-17",
+      "conferenceEnd": "2027-05-20"
+    },
+    "mainAcceptanceRate": 33.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 33.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-dm-07",
+    "acronym": "ICWSM 2027",
+    "shortName": "ICWSM",
+    "edition": 2027,
+    "fullName": "International AAAI Conference on Web and Social Media",
+    "domain": "DB/DM/Web",
+    "subTags": [
+      "KIISE26-A",
+      "DM",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "DM-07",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "DM",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(DM-07, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (DM-07, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=ICWSM%202027%20International%20AAAI%20Conference%20on%20Web%20and%20Social%20Media%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-01-15",
+      "conferenceStart": "2027-06-07",
+      "conferenceEnd": "2027-06-10"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-dm-08",
+    "acronym": "ISWC 2027",
+    "shortName": "ISWC",
+    "edition": 2027,
+    "fullName": "International Semantic Web Conference",
+    "domain": "DB/DM/Web",
+    "subTags": [
+      "KIISE26-A",
+      "DM",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "DM-08",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "DM",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(DM-08, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (DM-08, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=ISWC%202027%20International%20Semantic%20Web%20Conference%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-04-28",
+      "conferenceStart": "2027-11-01",
+      "conferenceEnd": "2027-11-04"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-dm-12",
+    "acronym": "SDM 2027",
+    "shortName": "SDM",
+    "edition": 2027,
+    "fullName": "SIAM International Conference on Data Mining",
+    "domain": "DB/DM/Web",
+    "subTags": [
+      "KIISE26-A",
+      "DM",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "DM-12",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "DM",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(DM-12, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (DM-12, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=SDM%202027%20SIAM%20International%20Conference%20on%20Data%20Mining%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2026-10-15",
+      "conferenceStart": "2027-05-06",
+      "conferenceEnd": "2027-05-09"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-dm-13",
+    "acronym": "ASONAM 2027",
+    "shortName": "ASONAM",
+    "edition": 2027,
+    "fullName": "International Conference on Advances in Social Networks Analysis and Mining",
+    "domain": "DB/DM/Web",
+    "subTags": [
+      "KIISE26-B",
+      "DM",
+      "CS"
+    ],
+    "bk21If": 1,
+    "kiiseTier": "우수",
+    "kiise2026Id": "DM-13",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "DM",
+    "coreRank": "B",
+    "ccfRank": "C",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(DM-13, B등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (DM-13, Grade B) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=ASONAM%202027%20International%20Conference%20on%20Advances%20in%20Social%20Networks%20Analysis%20and%20Mining%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-05-15",
+      "conferenceStart": "2027-08-23",
+      "conferenceEnd": "2027-08-26"
+    },
+    "mainAcceptanceRate": 33.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 33.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-se-05",
+    "acronym": "FM 2027",
+    "shortName": "FM",
+    "edition": 2027,
+    "fullName": "International Symposium on Formal Methods",
+    "domain": "SE/PL",
+    "subTags": [
+      "KIISE26-A",
+      "SE",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "SE-05",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "SE",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(SE-05, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (SE-05, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=FM%202027%20International%20Symposium%20on%20Formal%20Methods%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-04-20",
+      "conferenceStart": "2027-09-13",
+      "conferenceEnd": "2027-09-16"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-se-06",
+    "acronym": "ICSME 2027",
+    "shortName": "ICSME",
+    "edition": 2027,
+    "fullName": "IEEE International Conference on Software Maintenance and Evolution",
+    "domain": "SE/PL",
+    "subTags": [
+      "KIISE26-A",
+      "SE",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "SE-06",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "SE",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(SE-06, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (SE-06, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=ICSME%202027%20IEEE%20International%20Conference%20on%20Software%20Maintenance%20and%20Evolution%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-04-10",
+      "conferenceStart": "2027-10-04",
+      "conferenceEnd": "2027-10-07"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-se-07",
+    "acronym": "ICST 2027",
+    "shortName": "ICST",
+    "edition": 2027,
+    "fullName": "IEEE International Conference on Software Testing, Verification and Validation",
+    "domain": "SE/PL",
+    "subTags": [
+      "KIISE26-A",
+      "SE",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "SE-07",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "SE",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(SE-07, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (SE-07, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=ICST%202027%20IEEE%20International%20Conference%20on%20Software%20Testing%2C%20Verification%20and%20Validation%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2026-10-15",
+      "conferenceStart": "2027-04-12",
+      "conferenceEnd": "2027-04-15"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-se-08",
+    "acronym": "ICWS 2027",
+    "shortName": "ICWS",
+    "edition": 2027,
+    "fullName": "IEEE International Conference on Web Services",
+    "domain": "SE/PL",
+    "subTags": [
+      "KIISE26-A",
+      "SE",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "SE-08",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "SE",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(SE-08, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (SE-08, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=ICWS%202027%20IEEE%20International%20Conference%20on%20Web%20Services%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-03-15",
+      "conferenceStart": "2027-07-12",
+      "conferenceEnd": "2027-07-15"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-se-09",
+    "acronym": "ISSRE 2027",
+    "shortName": "ISSRE",
+    "edition": 2027,
+    "fullName": "IEEE International Symposium on Software Reliability Engineering",
+    "domain": "SE/PL",
+    "subTags": [
+      "KIISE26-A",
+      "SE",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "SE-09",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "SE",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(SE-09, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (SE-09, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=ISSRE%202027%20IEEE%20International%20Symposium%20on%20Software%20Reliability%20Engineering%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-05-12",
+      "conferenceStart": "2027-10-18",
+      "conferenceEnd": "2027-10-21"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-se-10",
+    "acronym": "MODELS 2027",
+    "shortName": "MODELS",
+    "edition": 2027,
+    "fullName": "ACM/IEEE International Conference on Model Driven Engineering Languages and Systems",
+    "domain": "SE/PL",
+    "subTags": [
+      "KIISE26-A",
+      "SE",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "SE-10",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "SE",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(SE-10, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (SE-10, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=MODELS%202027%20ACM/IEEE%20International%20Conference%20on%20Model%20Driven%20Engineering%20Languages%20and%20Systems%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-04-25",
+      "conferenceStart": "2027-10-04",
+      "conferenceEnd": "2027-10-07"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-se-11",
+    "acronym": "RE 2027",
+    "shortName": "RE",
+    "edition": 2027,
+    "fullName": "IEEE International Requirements Engineering Conference",
+    "domain": "SE/PL",
+    "subTags": [
+      "KIISE26-A",
+      "SE",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "SE-11",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "SE",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(SE-11, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (SE-11, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=RE%202027%20IEEE%20International%20Requirements%20Engineering%20Conference%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-03-20",
+      "conferenceStart": "2027-09-06",
+      "conferenceEnd": "2027-09-09"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-se-12",
+    "acronym": "SANER 2027",
+    "shortName": "SANER",
+    "edition": 2027,
+    "fullName": "IEEE International Conference on Software Analysis, Evolution and Reengineering",
+    "domain": "SE/PL",
+    "subTags": [
+      "KIISE26-A",
+      "SE",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "SE-12",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "SE",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(SE-12, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (SE-12, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=SANER%202027%20IEEE%20International%20Conference%20on%20Software%20Analysis%2C%20Evolution%20and%20Reengineering%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2026-10-20",
+      "conferenceStart": "2027-03-15",
+      "conferenceEnd": "2027-03-18"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-se-13",
+    "acronym": "ICSOC 2027",
+    "shortName": "ICSOC",
+    "edition": 2027,
+    "fullName": "International Conference on Service-Oriented Computing",
+    "domain": "SE/PL",
+    "subTags": [
+      "KIISE26-B",
+      "SE",
+      "CS"
+    ],
+    "bk21If": 1,
+    "kiiseTier": "우수",
+    "kiise2026Id": "SE-13",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "SE",
+    "coreRank": "B",
+    "ccfRank": "C",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(SE-13, B등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (SE-13, Grade B) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=ICSOC%202027%20International%20Conference%20on%20Service-Oriented%20Computing%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-06-10",
+      "conferenceStart": "2027-12-01",
+      "conferenceEnd": "2027-12-04"
+    },
+    "mainAcceptanceRate": 33.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 33.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-se-14",
+    "acronym": "iFS 2027",
+    "shortName": "iFS",
+    "edition": 2027,
+    "fullName": "International Conference on Foundations and Formal Methods for Software and Systems (2026년 이전은 FASE)",
+    "domain": "SE/PL",
+    "subTags": [
+      "KIISE26-B",
+      "SE",
+      "CS"
+    ],
+    "bk21If": 1,
+    "kiiseTier": "우수",
+    "kiise2026Id": "SE-14",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "SE",
+    "coreRank": "B",
+    "ccfRank": "C",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(SE-14, B등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (SE-14, Grade B) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=iFS%202027%20International%20Conference%20on%20Foundations%20and%20Formal%20Methods%20for%20Software%20and%20Systems%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2026-10-15",
+      "conferenceStart": "2027-04-12",
+      "conferenceEnd": "2027-04-15"
+    },
+    "mainAcceptanceRate": 33.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 33.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-se-15",
+    "acronym": "MSR 2027",
+    "shortName": "MSR",
+    "edition": 2027,
+    "fullName": "International Conference on Mining Software Repositories",
+    "domain": "SE/PL",
+    "subTags": [
+      "KIISE26-B",
+      "SE",
+      "CS"
+    ],
+    "bk21If": 1,
+    "kiiseTier": "우수",
+    "kiise2026Id": "SE-15",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "SE",
+    "coreRank": "B",
+    "ccfRank": "C",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(SE-15, B등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (SE-15, Grade B) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=MSR%202027%20International%20Conference%20on%20Mining%20Software%20Repositories%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2026-11-15",
+      "conferenceStart": "2027-04-26",
+      "conferenceEnd": "2027-04-28"
+    },
+    "mainAcceptanceRate": 33.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 33.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-pl-07",
+    "acronym": "CC 2027",
+    "shortName": "CC",
+    "edition": 2027,
+    "fullName": "International Conference on Compiler Construction",
+    "domain": "SE/PL",
+    "subTags": [
+      "KIISE26-A",
+      "PL",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "PL-07",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "PL",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(PL-07, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (PL-07, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=CC%202027%20International%20Conference%20on%20Compiler%20Construction%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2026-11-05",
+      "conferenceStart": "2027-02-27",
+      "conferenceEnd": "2027-02-28"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-pl-08",
+    "acronym": "CGO 2027",
+    "shortName": "CGO",
+    "edition": 2027,
+    "fullName": "International Symposium on Code Generation and Optimization",
+    "domain": "SE/PL",
+    "subTags": [
+      "KIISE26-A",
+      "PL",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "PL-08",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "PL",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(PL-08, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (PL-08, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=CGO%202027%20International%20Symposium%20on%20Code%20Generation%20and%20Optimization%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2026-09-15",
+      "conferenceStart": "2027-02-27",
+      "conferenceEnd": "2027-02-28"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-pl-10",
+    "acronym": "ESOP 2027",
+    "shortName": "ESOP",
+    "edition": 2027,
+    "fullName": "European Symposium on Programming",
+    "domain": "SE/PL",
+    "subTags": [
+      "KIISE26-A",
+      "PL",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "PL-10",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "PL",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(PL-10, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (PL-10, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=ESOP%202027%20European%20Symposium%20on%20Programming%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2026-10-15",
+      "conferenceStart": "2027-04-12",
+      "conferenceEnd": "2027-04-15"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-pl-11",
+    "acronym": "LCTES 2027",
+    "shortName": "LCTES",
+    "edition": 2027,
+    "fullName": "ACM SIGPLAN Conference on Languages, Compilers and Tools for Embedded Systems",
+    "domain": "SE/PL",
+    "subTags": [
+      "KIISE26-A",
+      "PL",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "PL-11",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "PL",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(PL-11, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (PL-11, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=LCTES%202027%20ACM%20SIGPLAN%20Conference%20on%20Languages%2C%20Compilers%20and%20Tools%20for%20Embedded%20Systems%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-02-20",
+      "conferenceStart": "2027-06-07",
+      "conferenceEnd": "2027-06-10"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-pl-12",
+    "acronym": "TACAS 2027",
+    "shortName": "TACAS",
+    "edition": 2027,
+    "fullName": "International Conference on Tools and Algorithms for the Construction and Analysis of Systems",
+    "domain": "SE/PL",
+    "subTags": [
+      "KIISE26-A",
+      "PL",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "PL-12",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "PL",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(PL-12, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (PL-12, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=TACAS%202027%20International%20Conference%20on%20Tools%20and%20Algorithms%20for%20the%20Construction%20and%20Analysis%20of%20Systems%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2026-10-15",
+      "conferenceStart": "2027-04-12",
+      "conferenceEnd": "2027-04-15"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-pl-13",
+    "acronym": "CONCUR 2027",
+    "shortName": "CONCUR",
+    "edition": 2027,
+    "fullName": "International Conference on Concurrency Theory",
+    "domain": "SE/PL",
+    "subTags": [
+      "KIISE26-B",
+      "PL",
+      "CS"
+    ],
+    "bk21If": 1,
+    "kiiseTier": "우수",
+    "kiise2026Id": "PL-13",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "PL",
+    "coreRank": "B",
+    "ccfRank": "C",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(PL-13, B등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (PL-13, Grade B) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=CONCUR%202027%20International%20Conference%20on%20Concurrency%20Theory%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-04-22",
+      "conferenceStart": "2027-08-30",
+      "conferenceEnd": "2027-08-28"
+    },
+    "mainAcceptanceRate": 33.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 33.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-pl-14",
+    "acronym": "SAS 2027",
+    "shortName": "SAS",
+    "edition": 2027,
+    "fullName": "International Static Analysis Symposium",
+    "domain": "SE/PL",
+    "subTags": [
+      "KIISE26-B",
+      "PL",
+      "CS"
+    ],
+    "bk21If": 1,
+    "kiiseTier": "우수",
+    "kiise2026Id": "PL-14",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "PL",
+    "coreRank": "B",
+    "ccfRank": "C",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(PL-14, B등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (PL-14, Grade B) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=SAS%202027%20International%20Static%20Analysis%20Symposium%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-05-10",
+      "conferenceStart": "2027-10-11",
+      "conferenceEnd": "2027-10-14"
+    },
+    "mainAcceptanceRate": 33.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 33.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-pl-15",
+    "acronym": "VMCAI 2027",
+    "shortName": "VMCAI",
+    "edition": 2027,
+    "fullName": "International Conference on Verification, Model Checking, and Abstract Interpretation",
+    "domain": "SE/PL",
+    "subTags": [
+      "KIISE26-B",
+      "PL",
+      "CS"
+    ],
+    "bk21If": 1,
+    "kiiseTier": "우수",
+    "kiise2026Id": "PL-15",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "PL",
+    "coreRank": "B",
+    "ccfRank": "C",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(PL-15, B등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (PL-15, Grade B) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=VMCAI%202027%20International%20Conference%20on%20Verification%2C%20Model%20Checking%2C%20and%20Abstract%20Interpretation%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2026-09-15",
+      "conferenceStart": "2027-01-11",
+      "conferenceEnd": "2027-01-14"
+    },
+    "mainAcceptanceRate": 33.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 33.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-cgi-03",
+    "acronym": "SIGGRAPH ASIA 2027",
+    "shortName": "SIGGRAPH ASIA",
+    "edition": 2027,
+    "fullName": "ACM SIGGRAPH Conference and Exhibition on Computer Graphics and Interactive Techniques in Asia",
+    "domain": "HCI/Graphics/MM",
+    "subTags": [
+      "KIISE26-SS",
+      "CGI",
+      "CS"
+    ],
+    "bk21If": 4,
+    "kiiseTier": "최우수",
+    "kiise2026Id": "CGI-03",
+    "kiise2026Grade": "SS",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "CGI",
+    "coreRank": "A*",
+    "ccfRank": "A",
+    "dateStatus": "estimated",
+    "basisNote": "개최지(도쿄)·행사일 확정 / 논문 마감은 예년 5월 하순 예상",
+    "basisNoteEn": "Venue & dates confirmed (Tokyo); deadline estimated late May",
+    "location": "Tokyo, Japan",
+    "website": "https://asia.siggraph.org/2027/",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "abstract": "2027-05-18",
+      "submission": "2027-05-25",
+      "notification": "2027-08-15",
+      "conferenceStart": "2027-11-30",
+      "conferenceEnd": "2027-12-03"
+    },
+    "mainAcceptanceRate": 26.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 26.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-top"
+    ]
+  },
+  {
+    "id": "kiise26-cgi-07",
+    "acronym": "ISMAR 2027",
+    "shortName": "ISMAR",
+    "edition": 2027,
+    "fullName": "IEEE International Symposium on Mixed and Augmented Reality",
+    "domain": "HCI/Graphics/MM",
+    "subTags": [
+      "KIISE26-S",
+      "CGI",
+      "CS"
+    ],
+    "bk21If": 3,
+    "kiiseTier": "최우수",
+    "kiise2026Id": "CGI-07",
+    "kiise2026Grade": "S",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "CGI",
+    "coreRank": "A*",
+    "ccfRank": "B",
+    "dateStatus": "confirmed",
+    "basisNote": "2027 고베 개최 확정 (초록 3/8, 본논문 3/15)",
+    "basisNoteEn": "Confirmed IEEE ISMAR 2027 (Kobe, Japan)",
+    "location": "Kobe, Japan",
+    "website": "https://ieeeismar.org/",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "abstract": "2027-03-08",
+      "submission": "2027-03-15",
+      "notification": "2027-06-15",
+      "conferenceStart": "2027-10-11",
+      "conferenceEnd": "2027-10-15"
+    },
+    "mainAcceptanceRate": 24.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track",
+        "trackEn": "Main Track",
+        "rate": 24.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-cgi-10",
+    "acronym": "EG 2027",
+    "shortName": "EG",
+    "edition": 2027,
+    "fullName": "Eurographics",
+    "domain": "HCI/Graphics/MM",
+    "subTags": [
+      "KIISE26-A",
+      "CGI",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "CGI-10",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "CGI",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(CGI-10, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (CGI-10, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=EG%202027%20Eurographics%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2026-10-05",
+      "conferenceStart": "2027-05-03",
+      "conferenceEnd": "2027-05-06"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-cgi-11",
+    "acronym": "EuroVis 2027",
+    "shortName": "EuroVis",
+    "edition": 2027,
+    "fullName": "Eurographics Conference on Visualization",
+    "domain": "HCI/Graphics/MM",
+    "subTags": [
+      "KIISE26-A",
+      "CGI",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "CGI-11",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "CGI",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(CGI-11, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (CGI-11, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=EuroVis%202027%20Eurographics%20Conference%20on%20Visualization%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2026-12-05",
+      "conferenceStart": "2027-06-14",
+      "conferenceEnd": "2027-06-17"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-cgi-12",
+    "acronym": "IUI 2027",
+    "shortName": "IUI",
+    "edition": 2027,
+    "fullName": "International Conference on Intelligent User Interfaces",
+    "domain": "HCI/Graphics/MM",
+    "subTags": [
+      "KIISE26-A",
+      "CGI",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "CGI-12",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "CGI",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(CGI-12, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (CGI-12, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=IUI%202027%20International%20Conference%20on%20Intelligent%20User%20Interfaces%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2026-10-10",
+      "conferenceStart": "2027-03-22",
+      "conferenceEnd": "2027-03-25"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-cgi-14",
+    "acronym": "PG 2027",
+    "shortName": "PG",
+    "edition": 2027,
+    "fullName": "Pacific Conference on Computer Graphics and Applications",
+    "domain": "HCI/Graphics/MM",
+    "subTags": [
+      "KIISE26-A",
+      "CGI",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "CGI-14",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "CGI",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(CGI-14, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (CGI-14, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=PG%202027%20Pacific%20Conference%20on%20Computer%20Graphics%20and%20Applications%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-06-10",
+      "conferenceStart": "2027-10-18",
+      "conferenceEnd": "2027-10-21"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-cgi-15",
+    "acronym": "SCA 2027",
+    "shortName": "SCA",
+    "edition": 2027,
+    "fullName": "ACM SIGGRAPH / Eurographics Symposium on Computer Animation",
+    "domain": "HCI/Graphics/MM",
+    "subTags": [
+      "KIISE26-A",
+      "CGI",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "CGI-15",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "CGI",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(CGI-15, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (CGI-15, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=SCA%202027%20ACM%20SIGGRAPH%20/%20Eurographics%20Symposium%20on%20Computer%20Animation%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-04-25",
+      "conferenceStart": "2027-08-02",
+      "conferenceEnd": "2027-08-05"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-cgi-16",
+    "acronym": "SGP 2027",
+    "shortName": "SGP",
+    "edition": 2027,
+    "fullName": "Eurographics Symposium on Geometry Processing",
+    "domain": "HCI/Graphics/MM",
+    "subTags": [
+      "KIISE26-A",
+      "CGI",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "CGI-16",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "CGI",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(CGI-16, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (CGI-16, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=SGP%202027%20Eurographics%20Symposium%20on%20Geometry%20Processing%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-04-10",
+      "conferenceStart": "2027-07-05",
+      "conferenceEnd": "2027-07-08"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-cgi-17",
+    "acronym": "VRST 2027",
+    "shortName": "VRST",
+    "edition": 2027,
+    "fullName": "ACM Symposium on Virtual Reality Software and Technology",
+    "domain": "HCI/Graphics/MM",
+    "subTags": [
+      "KIISE26-A",
+      "CGI",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "CGI-17",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "CGI",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(CGI-17, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (CGI-17, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=VRST%202027%20ACM%20Symposium%20on%20Virtual%20Reality%20Software%20and%20Technology%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-07-15",
+      "conferenceStart": "2027-11-08",
+      "conferenceEnd": "2027-11-11"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-cgi-18",
+    "acronym": "WHC 2027",
+    "shortName": "WHC",
+    "edition": 2027,
+    "fullName": "IEEE World Haptics Conference",
+    "domain": "HCI/Graphics/MM",
+    "subTags": [
+      "KIISE26-A",
+      "CGI",
+      "CS"
+    ],
+    "bk21If": 2,
+    "kiiseTier": "우수",
+    "kiise2026Id": "CGI-18",
+    "kiise2026Grade": "A",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "CGI",
+    "coreRank": "A",
+    "ccfRank": "B",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(CGI-18, A등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (CGI-18, Grade A) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=WHC%202027%20IEEE%20World%20Haptics%20Conference%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2027-02-15",
+      "conferenceStart": "2027-07-12",
+      "conferenceEnd": "2027-07-15"
+    },
+    "mainAcceptanceRate": 28.5,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 28.5,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
+    ]
+  },
+  {
+    "id": "kiise26-cgi-19",
+    "acronym": "I3D 2027",
+    "shortName": "I3D",
+    "edition": 2027,
+    "fullName": "ACM SIGGRAPH Symposium on Interactive 3D Graphics and Games",
+    "domain": "HCI/Graphics/MM",
+    "subTags": [
+      "KIISE26-B",
+      "CGI",
+      "CS"
+    ],
+    "bk21If": 1,
+    "kiiseTier": "우수",
+    "kiise2026Id": "CGI-19",
+    "kiise2026Grade": "B",
+    "kiise2026Area": "CS",
+    "kiise2026Subfield": "CGI",
+    "coreRank": "B",
+    "ccfRank": "C",
+    "dateStatus": "estimated",
+    "basisNote": "2026 한국정보과학회 우수학술대회(CGI-19, B등급) · 예년 일정 기반 예상",
+    "basisNoteEn": "KIISE 2026 Official List (CGI-19, Grade B) · Estimated from historical cycle",
+    "location": "TBD (2027)",
+    "website": "https://www.google.com/search?q=I3D%202027%20ACM%20SIGGRAPH%20Symposium%20on%20Interactive%203D%20Graphics%20and%20Games%20CFP",
+    "lastCheckedAt": "2026-12-30",
+    "milestones": {
+      "submission": "2026-12-10",
+      "conferenceStart": "2027-05-10",
+      "conferenceEnd": "2027-05-13"
+    },
+    "mainAcceptanceRate": 33.0,
+    "acceptanceRateYear": 2025,
+    "acceptanceRateBasis": "typical",
+    "acceptanceRates": [
+      {
+        "trackKo": "Main Track (예년 평균)",
+        "trackEn": "Main Track (Typical)",
+        "rate": 33.0,
+        "year": 2025
+      }
+    ],
+    "audienceTags": [
+      "grad-strategic"
     ]
   }
 ]
